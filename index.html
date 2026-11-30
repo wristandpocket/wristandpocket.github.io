@@ -104,8 +104,8 @@ is_home: true
             <h2>{{ copy.tool_title }}</h2>
             <p class="text-secondary">{{ copy.tool_text }}</p>
             <div class="bio__actions">
-                <a {% static_href %}href="/wearview/"{% endstatic_href %} class="bio__cta bio__cta--primary" data-event="tool_open">{{ copy.tool_cta }} &rarr;</a>
-                <a href="{{ '/tools/wearview/' | relative_url }}" class="bio__cta bio__cta--secondary">{{ copy.tool_more }}</a>
+                <a {% static_href %}href="/wearview/"{% endstatic_href %} class="bio__cta bio__cta--primary" data-event="tool_open" data-goatcounter-click="tool-open-home">{{ copy.tool_cta }} &rarr;</a>
+                <a href="{{ '/tools/wearview/' | relative_url }}" class="bio__cta bio__cta--secondary" data-goatcounter-click="tool-more-home">{{ copy.tool_more }}</a>
             </div>
         </div>
     </section>

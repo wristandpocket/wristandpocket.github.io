@@ -1,10 +1,10 @@
 ---
 layout: "post"
 title: "Wear OS Safe Zones, 14mm Touch Targets & AOD <10% OPR: A Practical Ergonomics Guide with WearView"
-seo_title: "Wear OS Safe Zones, Touch Targets & AOD: WearView Guide"
-description: "Avoid round-corner clipping, bezel overlap, cramped 14 mm touch targets and AOD over 10% OPR on Wear OS by checking your screen in 3D with WearView."
+seo_title: "Wear OS Safe Area & Safe Zones: 14mm Touch & AOD Guide"
+description: "Check Wear OS circular safe area (80%/90%), raised bezel clipping, 14 mm touch targets & <10% AOD OPR at true 1:1 3D scale in WearView."
 date: "2026-11-15T12:00:00.000Z"
-last_modified_at: "2026-11-15T12:00:00.000Z"
+last_modified_at: "2026-11-30T07:30:00.000Z"
 lang: "en"
 page_id: "wearos-safe-zones-aod-opr-ergonomics"
 permalink: "/blog/wearos-safe-zones-aod-opr-ergonomics/"
