@@ -1,5 +1,5 @@
 {% assign game = include.game %}
-<a href="{{ game.url | relative_url }}" class="game-item">
+<a href="{{ game.url | relative_url }}" class="game-item" data-goatcounter-click="game-card-{{ game.page_id }}">
     <div class="game-item__media">
         <img
             src="{{ game.thumbnail | relative_url }}"
