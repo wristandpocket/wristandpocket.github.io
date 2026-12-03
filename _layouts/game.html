@@ -33,6 +33,6 @@ layout: default
 <img id="media-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
 </dialog>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"CreativeWork","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"inLanguage":{{ site.active_lang | jsonify }},"url":"{{ site.url }}{% if site.active_lang != site.default_lang %}/{{ site.active_lang }}{% endif %}{{ page.url }}","image":"{{ page.banner | absolute_url }}","creativeWorkStatus":{{ copy.status | jsonify }},"creator":{"@type":"Organization","name":"Wrist & Pocket Studio"}}
+{"@context":"https://schema.org","@type":"CreativeWork","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"inLanguage":{{ site.active_lang | jsonify }},"url":"{{ site.url }}{% if site.active_lang != site.default_lang %}/{{ site.active_lang }}{% endif %}{{ page.url }}","image":"{{ page.banner | absolute_url }}","creativeWorkStatus":{{ page.status_label | default: copy.status | jsonify }},"creator":{"@type":"Organization","name":"Wrist & Pocket Studio"}}
 </script>
 {% include metadata/json-ld.html breadcrumbs_only=true %}

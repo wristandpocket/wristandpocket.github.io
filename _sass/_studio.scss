@@ -9,7 +9,16 @@ html[lang="ko"] { word-break: keep-all; overflow-wrap: anywhere; }
 .skip-link { position: fixed; top: -100px; left: 20px; z-index: 2000; padding: 12px 20px; color: $wp-bg-app; background: $wp-accent; }
 .skip-link:focus { top: 12px; }
 
-.catalog-intro { max-width: 760px; margin: 0 auto 36px; color: $wp-text-secondary; font-size: 1.1rem; }
+.catalog-intro {
+  max-width: 780px;
+  color: $wp-text-secondary;
+  font-size: 0.98rem;
+  line-height: 1.75;
+
+  p + p {
+    margin-top: 14px;
+  }
+}
 
 .project-hero {
   display: grid;

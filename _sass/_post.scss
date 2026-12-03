@@ -132,10 +132,22 @@
 
 /* ---------- Blog Feed Page ---------- */
 .blog-header {
+  position: relative;
   text-align: center;
-  margin-bottom: 40px;
-  padding-bottom: 20px;
-  border-bottom: 1px solid $border-card;
+  margin-bottom: 36px;
+  padding-bottom: 34px;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 18px;
+    background: url(/assets/images/brand/ruler.svg) center top / 450px 18px repeat-x;
+    opacity: 0.75;
+    pointer-events: none;
+  }
 
   h1 {
     font-size: clamp(1.75rem, 4.5vw, 2.2rem);

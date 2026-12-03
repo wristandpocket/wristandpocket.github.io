@@ -1,6 +1,6 @@
 # Wrist & Pocket Studio
 
-> Indie game development studio building micro-games and interactive tools for Wear OS smartwatches and mobile devices.
+> Indie game development studio building games and developer tools for Wear OS smartwatches.
 
 ## Studio
 
@@ -16,8 +16,8 @@
 ## Games
 
 - [Games Catalog](https://wristandpocket.dev/games/): All games developed by Wrist & Pocket Studio.
-- [Feed Me, Loser!](https://wristandpocket.dev/games/feed-me-loser/): Arcade micro-game for Wear OS and mobile.
-- [Cyberpunk 3D](https://wristandpocket.dev/games/cyberpunk-3d/): 3D cyberpunk game for Wear OS.
+- [Cyberpunk 3D](https://wristandpocket.dev/games/cyberpunk-3d/): Real-time 3D Wear OS game set in a neon city (pilot project, in testing).
+- [Feed Me, Loser!](https://wristandpocket.dev/games/feed-me-loser/): Satirical virtual pet concept for Wear OS (legacy maintenance).
 
 ## Devlog
 
