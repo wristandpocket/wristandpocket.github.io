@@ -64,6 +64,7 @@ default_lang: "en"
 exclude_from_localization:
   - security.txt
   - favicon.ico
+  - manifest.json
   - assets
   - sw.js
   - css
