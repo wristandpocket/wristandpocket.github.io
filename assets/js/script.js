@@ -1,6 +1,7 @@
-// Progressive enhancement; no analytics transport is installed.
+// Progressive enhancement (click events are handled by first-party GoatCounter at /m/v1.js).
 (function () {
     'use strict';
+    var openLangMenu = null;
     document.querySelectorAll('.lang-switch-wrapper').forEach(function (wrapper) {
         var button = wrapper.querySelector('.lang-switch-btn');
         var menu = wrapper.querySelector('.lang-menu');
@@ -8,25 +9,32 @@
         function setOpen(open) {
             button.setAttribute('aria-expanded', open ? 'true' : 'false');
             menu.hidden = !open;
+            if (open) {
+                if (openLangMenu && openLangMenu.wrapper !== wrapper) openLangMenu.close();
+                openLangMenu = { wrapper: wrapper, button: button, close: function () { setOpen(false); } };
+            } else if (openLangMenu && openLangMenu.wrapper === wrapper) {
+                openLangMenu = null;
+            }
         }
         button.addEventListener('click', function (event) {
             event.stopPropagation();
             setOpen(menu.hidden);
-        });
-        document.addEventListener('click', function (event) {
-            if (!menu.hidden && !wrapper.contains(event.target)) setOpen(false);
-        });
-        document.addEventListener('keydown', function (event) {
-            if (event.key === 'Escape' && !menu.hidden) {
-                setOpen(false);
-                button.focus();
-            }
         });
         menu.querySelectorAll('.lang-menu__item[data-lang]').forEach(function (link) {
             link.addEventListener('click', function () {
                 try { localStorage.setItem('preferred_lang', link.dataset.lang); } catch (_) { /* Optional storage. */ }
             });
         });
+    });
+    document.addEventListener('click', function (event) {
+        if (openLangMenu && !openLangMenu.wrapper.contains(event.target)) openLangMenu.close();
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && openLangMenu) {
+            var btn = openLangMenu.button;
+            openLangMenu.close();
+            btn.focus();
+        }
     });
     var filters = document.querySelectorAll('.btn-filter');
     filters.forEach(function (button) {

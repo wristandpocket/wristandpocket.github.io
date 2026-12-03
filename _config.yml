@@ -27,7 +27,6 @@ exclude:
   - scripts/
   - qa-evidence/
   - ci-results/
-  - service-worker.js
   - README.md
   - AGENTS.md
   - CLAUDE.md

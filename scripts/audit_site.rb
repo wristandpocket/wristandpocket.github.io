@@ -63,13 +63,21 @@ docs.each do |file, doc|
         check.call(objects.none? { |object| object['@type'] == 'BreadcrumbList' }, route, 'homepage emits self-referential BreadcrumbList')
       end
       objects.each do |object|
-        next unless %w[CreativeWork BlogPosting CollectionPage].include?(object['@type'])
-        identity = object['url'] || object.dig('mainEntityOfPage', '@id')
-        check.call(identity == url, route, 'JSON-LD identity differs from canonical')
+        if %w[CreativeWork BlogPosting CollectionPage WebPage].include?(object['@type'])
+          identity = object['url'] || object.dig('mainEntityOfPage', '@id')
+          check.call(identity == url, route, 'JSON-LD identity differs from canonical')
+        elsif object['@type'] == 'SoftwareApplication'
+          check.call(object['@id'].to_s.start_with?("#{url}#"), route, 'SoftwareApplication @id differs from canonical')
+        end
       end
     rescue JSON::ParserError => e
       errors << "#{route}: invalid JSON-LD #{e.message}"
     end
+  end
+  unless is_404
+    og_desc = doc.at_css('meta[property="og:description"]')&.[]('content')
+    tw_desc = doc.at_css('meta[name="twitter:description"]')&.[]('content')
+    check.call(og_desc && og_desc == tw_desc, route, 'og:description differs from twitter:description')
   end
   doc.css('a[href],link[href],img[src],script[src],iframe[src],source[src],video[src],video[poster],source[data-src],[data-full-src],[data-video-src],meta[property="og:image"]').each do |node|
     values = %w[href src poster data-src data-full-src data-video-src].filter_map { |attr| node[attr] }

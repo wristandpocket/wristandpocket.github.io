@@ -9,7 +9,7 @@ layout: default
 <header class="project-hero tool-hero">
 <img src="{{ page.banner | relative_url }}" alt="{{ page.banner_alt }}" width="1600" height="1000" fetchpriority="high">
 <div><p class="card-label">{{ page.badge }}</p><h1>{{ page.title }}</h1><p>{{ page.description }}</p>
-<div class="bio__actions"><a class="bio__cta bio__cta--primary" {% static_href %}href="{{ page.app_url }}"{% endstatic_href %} data-event="tool_open" data-goatcounter-click="tool-open-{{ page.page_id }}">{{ page.cta }} &rarr;</a><a class="bio__cta bio__cta--secondary" href="{{ page.source_url }}" target="_blank" rel="noopener noreferrer" data-goatcounter-click="tool-source-{{ page.page_id }}">{{ page.source_cta }}</a></div>
+<div class="bio__actions"><a class="bio__cta bio__cta--primary" {% static_href %}href="{{ page.app_url }}"{% endstatic_href %} data-goatcounter-click="tool-open-{{ page.page_id }}">{{ page.cta }} &rarr;</a><a class="bio__cta bio__cta--secondary" href="{{ page.source_url }}" target="_blank" rel="noopener noreferrer" data-goatcounter-click="tool-source-{{ page.page_id }}">{{ page.source_cta }}</a></div>
 <p class="tool-hero__note">{{ page.cta_note }}</p></div></header>
 <div class="project-prose">{{ content }}</div>
 {% if page.screenshots %}<section class="game-gallery-section" aria-labelledby="gallery-title">
@@ -21,7 +21,7 @@ layout: default
 <h2 id="faq-title">{{ strings.faq_title }}</h2>
 {% for item in page.faq %}<details><summary>{{ item.question }}</summary><p>{{ item.answer }}</p></details>{% endfor %}
 </section>{% endif %}
-<p class="tool-cta-end"><a class="bio__cta bio__cta--primary" {% static_href %}href="{{ page.app_url }}"{% endstatic_href %} data-event="tool_open" data-goatcounter-click="tool-open-bottom-{{ page.page_id }}">{{ page.cta }} &rarr;</a></p>
+<p class="tool-cta-end"><a class="bio__cta bio__cta--primary" {% static_href %}href="{{ page.app_url }}"{% endstatic_href %} data-goatcounter-click="tool-open-bottom-{{ page.page_id }}">{{ page.cta }} &rarr;</a></p>
 </article>
 <dialog id="media-dialog" aria-label="{{ page.gallery_title | default: copy.gallery }}">
 <div class="dialog-toolbar"><button type="button" id="media-prev" aria-label="{{ copy.prev }}">&larr;</button><button type="button" id="media-close">{{ copy.close }} &times;</button><button type="button" id="media-next" aria-label="{{ copy.next }}">&rarr;</button></div>

@@ -11,7 +11,7 @@ sitemap: false
   {%- for doc in docs -%}
     {%- if doc.url -%}
       {%- if doc.lang and doc.lang != site.default_lang -%}{%- continue -%}{%- endif -%}
-      {%- if doc.url contains '/uk/' or doc.url contains '/ru/' or doc.url contains '/ko/' -%}{%- continue -%}{%- endif -%}
+      {%- if doc.url contains '/uk/' or doc.url contains '/ru/' or doc.url contains '/ko/' or doc.url contains '/pl/' -%}{%- continue -%}{%- endif -%}
       {%- comment -%} Use permalink or url as a unique identifier for the logical content {%- endcomment -%}
       {%- assign unique_id = doc.permalink | default: doc.url -%}
       {%- assign check_id = unique_id | prepend: '|' | append: '|' -%}
