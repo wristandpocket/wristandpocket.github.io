@@ -117,6 +117,7 @@
   var count = dlg.querySelector(".pm-lb__count");
   var items = [];
   var index = 0;
+  var opener = null;
 
   function show(i) {
     index = (i + items.length) % items.length;
@@ -138,6 +139,7 @@
     links.forEach(function (a, i) {
       a.addEventListener("click", function (e) {
         e.preventDefault();
+        opener = a;
         items = links;
         show(i);
         root.classList.add("pm-lb-open");
@@ -161,6 +163,10 @@
   dlg.addEventListener("close", function () {
     img.removeAttribute("src");
     root.classList.remove("pm-lb-open");
+    if (opener) {
+      opener.focus();
+      opener = null;
+    }
   });
 
   var startX = null;

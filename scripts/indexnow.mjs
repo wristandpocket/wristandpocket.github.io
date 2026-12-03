@@ -55,7 +55,7 @@ function fileFor(site, url) {
 function pageHash(file) {
   const html = readFileSync(file, "utf8")
     .replace(/\?v=\d{9,11}/g, "?v=")
-    .replace(/&copy;\s*\d{4}/g, "&copy;");
+    .replace(/(?:&copy;|©)\s*\d{4}/g, "©");
   return createHash("sha256").update(html).digest("hex");
 }
 

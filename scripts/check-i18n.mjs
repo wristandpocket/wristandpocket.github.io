@@ -139,7 +139,7 @@ for (const lang of LANGS) {
 checkParity('_data/*/strings.yml', stringsByLang);
 checkParity('_data/*/glossary.yml', glossaryByLang);
 
-// 3. Localized markdown pages (privacy, games, tools)
+// 3. Localized markdown pages (privacy, games, tools, posts)
 for (const lang of NON_UK_LANGS) {
   const candidates = [
     `privacy-${lang}.md`,
@@ -148,7 +148,10 @@ for (const lang of NON_UK_LANGS) {
       .map((f) => `games/${f}`),
     ...fs.readdirSync(path.join(ROOT, 'tools'))
       .filter((f) => f.endsWith(`-${lang}.md`))
-      .map((f) => `tools/${f}`)
+      .map((f) => `tools/${f}`),
+    ...fs.readdirSync(path.join(ROOT, '_posts'))
+      .filter((f) => f.endsWith(`-${lang}.md`))
+      .map((f) => `_posts/${f}`)
   ];
   for (const relPath of candidates) {
     if (fs.existsSync(path.join(ROOT, relPath))) {

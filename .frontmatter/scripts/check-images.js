@@ -20,7 +20,6 @@ if (!fs.existsSync(folderPath)) {
 const ALLOWED_EXT = new Set(['.webp', '.svg']);
 const IMAGE_EXTS = new Set(['.png', '.jpg', '.jpeg', '.gif', '.bmp', '.tiff', '.avif']);
 const ALLOWED_PNG_PATTERNS = [
-    /^flags\/[^/]+\.png$/,
     /^icons\/[^/]+\.png$/,
     /^pwa\/pwa(-maskable)?-\d+\.png$/
 ];
