@@ -1,7 +1,8 @@
 ---
 layout: "post"
 title: "Dlaczego przestałem ufać zrzutom ekranu moich gier na Wear OS"
-description: "Zrzut ekranu z monitora nie pokazuje gry na zegarek tak, jak widzi ją gracz. Dlaczego stworzyłem WearView — darmowe narzędzie pokazujące ekran na zegarku 3D w realnym rozmiarze."
+seo_title: "Dlaczego nie ufam zrzutom ekranu gier na Wear OS"
+description: "Zrzut z monitora nie pokazuje gry na zegarek tak, jak widzi ją gracz. Dlaczego stworzyłem WearView — darmowy podgląd na zegarku 3D w skali 1:1."
 date: "2026-10-15T12:00:00.000Z"
 last_modified_at: "2026-11-15T12:00:00.000Z"
 lang: "pl"

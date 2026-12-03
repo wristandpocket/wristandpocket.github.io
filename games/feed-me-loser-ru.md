@@ -1,10 +1,11 @@
 ---
 layout: game
 title: "Feed Me, Loser!"
+seo_title: "Feed Me, Loser! — питомец Wear OS"
 badge: "Тамагочи"
 badge_style: tamagotchi
 banner: "/assets/images/games/feedmeloser-banner.webp"
-image: "/assets/images/games/feedmeloser-banner.webp"
+image: "/assets/images/games/feedmeloser-og.webp"
 thumbnail: "/assets/images/games/feedmeloser-screen2-thumb.webp"
 game_icon: "/assets/images/icons/game-pet.png"
 description: "Концепция виртуального питомца для Wear OS: заботьтесь о капризном монстрике."

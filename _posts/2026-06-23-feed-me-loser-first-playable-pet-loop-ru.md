@@ -9,7 +9,7 @@ permalink: "/blog/feed-me-loser-first-playable-pet-loop/"
 tags: ["Feed Me Loser", "Devlog"]
 author: "ihor"
 seo_type: "BlogPosting"
-image: "/assets/images/games/feedmeloser-banner.webp"
+image: "/assets/images/games/feedmeloser-og.webp"
 image_alt: "Feed Me, Loser! Wear OS devlog о виртуальном питомце"
 focus_keyword: "Wear OS pet game"
 sitemap: true

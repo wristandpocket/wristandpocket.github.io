@@ -1,7 +1,8 @@
 ---
 layout: "post"
 title: "Archiwum devloga Feed Me, Loser!: pierwsza grywalna pętla zwierzaka"
-description: "Archiwalny devlog Feed Me, Loser! z czerwca 2026 roku o pierwszej grywalnej pętli zwierzaka na Wear OS, powiadomieniach, symulacji offline i czytelności dla testerów."
+seo_title: "Feed Me, Loser! Devlog: pierwsza grywalna pętla"
+description: "Archiwalny devlog Feed Me, Loser! (czerwiec 2026) o pierwszej pętli zwierzaka na Wear OS, powiadomieniach, symulacji offline i czytelności dla testerów."
 date: "2026-06-23T00:00:00.000Z"
 lang: "pl"
 page_id: "feed-me-loser-first-playable-pet-loop"
@@ -9,7 +10,7 @@ permalink: "/blog/feed-me-loser-first-playable-pet-loop/"
 tags: ["Feed Me Loser", "Devlog"]
 author: "ihor"
 seo_type: "BlogPosting"
-image: "/assets/images/games/feedmeloser-banner.webp"
+image: "/assets/images/games/feedmeloser-og.webp"
 image_alt: "Karta społecznościowa devloga wirtualnego zwierzaka Feed Me, Loser! na Wear OS"
 focus_keyword: "Wear OS pet game"
 sitemap: true

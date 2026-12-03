@@ -45,12 +45,12 @@
 <meta name="twitter:image" content="{{ social_image }}">
 <meta name="twitter:image:alt" content="{{ social_alt | escape }}">
 <link rel="alternate" type="application/atom+xml" title="Wrist &amp; Pocket Studio" {% static_href %}href="{{ site.url }}{{ lang_prefix }}/feed.xml"{% endstatic_href %}>
-{% for lang in site.languages %}
+{% unless page.url == '/404.html' %}{% for lang in site.languages %}
 {% capture alternate_url %}{{ site.url }}{% if lang != site.default_lang %}/{{ lang }}{% endif %}{{ page.url }}{% endcapture %}
 <link rel="alternate" hreflang="{{ lang }}" {% static_href %}href="{{ alternate_url }}"{% endstatic_href %}>
 {% endfor %}
 <link rel="alternate" hreflang="x-default" {% static_href %}href="{{ page.url | absolute_url }}"{% endstatic_href %}>
-<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
+{% endunless %}<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
 <link rel="icon" href="{{ '/assets/images/favicon-wp.svg' | relative_url }}" type="image/svg+xml">
 <link rel="icon" href="{{ '/assets/images/icons/favicon-32.png' | relative_url }}" type="image/png" sizes="32x32">
 <link rel="icon" href="{{ '/assets/images/icons/favicon-16.png' | relative_url }}" type="image/png" sizes="16x16">

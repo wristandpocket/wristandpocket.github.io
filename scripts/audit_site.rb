@@ -43,10 +43,14 @@ docs.each do |file, doc|
   check.call(is_404 ? robots.include?('noindex') : !robots.include?('noindex'), route, 'incorrect indexing directive')
   indexable << url unless is_404
   alternates = doc.css('link[hreflang]')
-  check.call(alternates.size == 6, route, 'expected exactly six hreflang links')
-  %w[en uk ru ko pl x-default].each do |alternate|
-    expected = origin + (%w[en x-default].include?(alternate) ? '' : "/#{alternate}") + bare
-    check.call(alternates.select { |n| n['hreflang'] == alternate }.map { |n| n['href'] } == [expected], route, "incorrect hreflang #{alternate}")
+  if is_404
+    check.call(alternates.empty?, route, 'noindex 404 page should not emit hreflang links')
+  else
+    check.call(alternates.size == 6, route, 'expected exactly six hreflang links')
+    %w[en uk ru ko pl x-default].each do |alternate|
+      expected = origin + (%w[en x-default].include?(alternate) ? '' : "/#{alternate}") + bare
+      check.call(alternates.select { |n| n['hreflang'] == alternate }.map { |n| n['href'] } == [expected], route, "incorrect hreflang #{alternate}")
+    end
   end
   check.call(!File.read(file, encoding: 'UTF-8').match?(/localhost|127\.0\.0\.1|synthetic-audit|TODO|draft-preview/), route, 'development content leaked')
   if bare == '/' || bare.start_with?('/games/')
