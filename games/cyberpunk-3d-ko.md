@@ -1,10 +1,11 @@
 ---
 layout: game
 title: "Cyberpunk 3D"
+seo_title: "Cyberpunk 3D — Wear OS 3D 게임"
 badge: "3D 실험"
 status_label: "파일럿 프로젝트, 테스트 중"
 banner: "/assets/images/games/cyberpunk3d-banner-new.webp"
-image: "/assets/images/games/cyberpunk3d-banner-new.webp"
+image: "/assets/images/games/cyberpunk3d-og.webp"
 thumbnail: "/assets/images/games/cyberpunk3d-screen1-thumb.webp"
 game_icon: "/assets/images/icons/game-cyberpunk.png"
 description: "네온 도시를 배경으로 한 Wear OS용 3D 게임. 스튜디오의 파일럿 프로젝트이며 현재 테스트 중입니다."

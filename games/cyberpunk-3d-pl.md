@@ -1,14 +1,15 @@
 ---
 layout: game
 title: "Cyberpunk 3D"
+seo_title: "Cyberpunk 3D — gra 3D na Wear OS"
 badge: "Eksperyment 3D"
 status_label: "Projekt pilotażowy, w testach"
 banner: "/assets/images/games/cyberpunk3d-banner-new.webp"
-image: "/assets/images/games/cyberpunk3d-banner-new.webp"
+image: "/assets/images/games/cyberpunk3d-og.webp"
 thumbnail: "/assets/images/games/cyberpunk3d-screen1-thumb.webp"
 game_icon: "/assets/images/icons/game-cyberpunk.png"
 description: "Gra 3D na Wear OS osadzona w neonowym mieście. Pilotażowy projekt studia, obecnie w fazie testów."
-seo_description: "Cyberpunk 3D to gra 3D czasu rzeczywistego na Wear OS osadzona w neonowym mieście: pilotażowy projekt studia, obecnie w testach. Publiczne pobieranie nie jest jeszcze dostępne."
+seo_description: "Cyberpunk 3D to gra 3D na Wear OS w neonowym mieście — pilotażowy projekt studia w fazie testów. Publiczne pobieranie nie jest jeszcze dostępne."
 order: 1
 tester_cta: false
 page_id: "game-cyberpunk-3d"

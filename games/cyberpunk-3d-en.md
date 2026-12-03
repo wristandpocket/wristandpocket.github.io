@@ -1,10 +1,11 @@
 ---
 layout: game
 title: "Cyberpunk 3D"
+seo_title: "Cyberpunk 3D — Wear OS 3D Game"
 badge: "3D Experiment"
 status_label: "Pilot project, in testing"
 banner: "/assets/images/games/cyberpunk3d-banner-new.webp"
-image: "/assets/images/games/cyberpunk3d-banner-new.webp"
+image: "/assets/images/games/cyberpunk3d-og.webp"
 thumbnail: "/assets/images/games/cyberpunk3d-screen1-thumb.webp"
 game_icon: "/assets/images/icons/game-cyberpunk.png"
 description: "A Wear OS 3D game set in a neon city. The studio's pilot project, now in testing."

@@ -5,7 +5,7 @@ page_id: "tool-wearview"
 permalink: /tools/wearview/
 title: "WearView: podgląd ekranu Wear OS"
 badge: "Darmowe narzędzie deweloperskie"
-description: "Podglądaj zrzuty ekranu Wear OS i żywe okna Unity na 21 modelach zegarków 3D w skali 1:1 ze strefami bezpieczeństwa, polem dotyku i testem wypalania AOD. Za darmo."
+description: "Podglądaj zrzuty ekranu Wear OS i okna Unity na 21 modelach zegarków 3D w skali 1:1 ze strefami bezpieczeństwa, polem dotyku i testem AOD. Za darmo."
 banner: "/assets/images/tools/wearview-hero.webp"
 banner_alt: "WearView prezentujący ekran gry Wear OS na modelu 3D Samsung Galaxy Watch7"
 image: "/assets/images/tools/wearview-og.webp"

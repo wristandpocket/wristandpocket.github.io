@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "Co sprawia, że gra na Wear OS jest dobra?"
-description: "Notatka projektowa z czerwca 2026 roku o grach na smartwatche z Wear OS: krótkie sesje, okrągłe ekrany, sterowanie koronką, limity baterii, haptyka i uczciwa wydajność."
+description: "Notatka z czerwca 2026 o grach na Wear OS: krótkie sesje, okrągłe ekrany, sterowanie koronką, limity baterii, haptyka i uczciwa wydajność."
 date: "2026-06-15T09:00:00.000Z"
 lang: "pl"
 page_id: "what-makes-good-wear-os-game"

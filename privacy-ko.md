@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "개인정보 처리방침"
-description: "Wrist & Pocket Studio 앱, 게임, 웹사이트에 대한 개인정보 처리방침입니다."
+description: "Wrist & Pocket Studio 앱, Wear OS 게임 및 웹사이트의 데이터 처리, 쿠키 없는 분석, 보관 정책에 대한 개인정보 처리방침입니다."
 lang: ko
 page_id: "page-privacy"
 permalink: /privacy/

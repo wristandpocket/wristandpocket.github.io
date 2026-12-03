@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "Bezpieczne strefy Wear OS, pola dotykowe 14 mm i AOD <10% OPR: praktyczny poradnik ergonomii z WearView"
-seo_title: "Bezpieczne strefy Wear OS, pola dotykowe i AOD: poradnik WearView"
+seo_title: "Bezpieczne strefy Wear OS, dotyk i AOD: WearView"
 description: "Uniknij uciętych rogów, zasłaniania przez pierścień, ciasnych pól dotykowych 14 mm i AOD powyżej 10% OPR na Wear OS, sprawdzając ekran w 3D w WearView."
 date: "2026-11-15T12:00:00.000Z"
 last_modified_at: "2026-11-15T12:00:00.000Z"
