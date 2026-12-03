@@ -1,4 +1,3 @@
-@use "sass:color";
 @use "variables" as *;
 
 /* Layout Grid & Navigation */
@@ -37,40 +36,26 @@
 }
 
 .site-nav__brand {
+  @include wp-wordmark;
   flex: 0 0 auto;
+  flex-wrap: wrap; // lets align-content centre the baseline-aligned line in the 44px target
+  align-content: center;
   min-height: 44px;
-  display: inline-flex;
-  align-items: baseline;
   font-family: inherit;
-  font-weight: 800;
-  letter-spacing: -0.025em;
   font-size: 1.2rem;
-  color: #e6e5e0;
-  text-transform: uppercase;
   text-decoration: none;
-  line-height: 1;
   white-space: nowrap;
 
-  .brand-w {
-    color: #46f0d2;
-    transition: color $t-fast;
-  }
-  .brand-amp {
-    color: #e6e5e0;
-    font-weight: 700;
-  }
+  .brand-w,
   .brand-p {
-    color: #c39afa;
     transition: color $t-fast;
-  }
-  .brand-tail {
-    color: #e6e5e0;
-    font-weight: 800;
   }
 
   &:hover {
-    .brand-w { color: color.adjust(#46f0d2, $lightness: 8%); }
-    .brand-p { color: color.adjust(#c39afa, $lightness: 8%); }
+    color: var(--wp-brand-bone);
+
+    .brand-w { color: color-mix(in srgb, var(--wp-brand-teal), var(--wp-brand-white) 25%); }
+    .brand-p { color: color-mix(in srgb, var(--wp-brand-lilac), var(--wp-brand-white) 25%); }
   }
 }
 
@@ -311,7 +296,6 @@
   }
   .site-nav__brand {
     font-size: 1rem;
-    letter-spacing: -0.025em;
   }
   .site-nav__links {
     gap: 8px;

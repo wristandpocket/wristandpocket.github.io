@@ -1,13 +1,35 @@
-@use "sass:color";
 @use "variables" as *;
 
 /* Clean OLED Noir Cards & Showcase */
 
 .home-showcase {
+  position: relative;
+  isolation: isolate;
   display: grid;
   grid-template-columns: 1fr;
   gap: 44px;
-  margin-bottom: 64px;
+  margin-bottom: 48px;
+}
+
+/* Brand watch face behind the hero: decoration only, kept clear of the text. Small beside the
+   label and wordmark on narrow screens, a large right-hand dial once there is room for it. */
+.home-showcase__watch {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: -1;
+  width: 96px;
+  aspect-ratio: 1;
+  background: url(/assets/images/brand/hero-watch-face.svg) center / contain no-repeat;
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+/* Minute ruler: section divider on the home page. */
+.home-ruler {
+  height: 22px;
+  margin-bottom: 44px;
+  background: url(/assets/images/brand/ruler.svg) left top / 450px 22px repeat-x;
 }
 
 .home-showcase__copy {
@@ -20,20 +42,10 @@
 }
 
 .studio-wordmark {
+  @include wp-wordmark;
   font-family: $font-sans;
-  font-weight: 800;
   font-size: clamp(1.4rem, 3vw, 2.2rem);
-  letter-spacing: -0.025em;
-  text-transform: uppercase;
-  line-height: 1;
   margin: 12px 0 20px;
-  display: inline-flex;
-  align-items: baseline;
-
-  .brand-w { color: #46f0d2; }
-  .brand-amp { color: #e6e5e0; font-weight: 700; }
-  .brand-p { color: #c39afa; }
-  .brand-tail { color: #e6e5e0; font-weight: 800; }
 }
 
 .home-showcase h1 {
@@ -437,14 +449,48 @@
   }
 }
 
+@media (min-width: 1000px) {
+  /* A real grid column, so the dial can never run into the text or the cards below,
+     however short the localized headline is. */
+  .home-showcase {
+    --hero-watch-size: clamp(340px, 34vw, 440px);
+    grid-template-columns: minmax(0, 1fr) var(--hero-watch-size);
+    column-gap: 24px;
+  }
+
+  .home-showcase__copy {
+    grid-area: 1 / 1;
+  }
+
+  .home-showcase__watch {
+    position: static;
+    grid-area: 1 / 2;
+    align-self: center;
+    width: 100%;
+    opacity: 0.16;
+  }
+
+  #premium.home-showcase__media {
+    grid-column: 1 / -1;
+  }
+}
+
 @media (max-width: 700px) {
   .home-showcase {
     gap: 28px;
-    margin-bottom: 36px;
+    margin-bottom: 32px;
   }
 
   .home-showcase__copy {
     padding-top: 8px;
+  }
+
+  .home-showcase__watch {
+    width: 80px;
+  }
+
+  .home-ruler {
+    margin-bottom: 28px;
   }
 
   .home-showcase__media {
