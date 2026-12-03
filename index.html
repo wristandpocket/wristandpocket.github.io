@@ -8,6 +8,7 @@ is_home: true
 {% assign sorted_games = all_games | sort: "order" %}
 
 <section class="home-showcase fade-in" aria-labelledby="home-showcase-title">
+    <div class="home-showcase__watch" aria-hidden="true"></div>
     <div class="home-showcase__copy">
         <div class="card-label">{{ site.data[site.active_lang].strings.studio_label }}</div>
         <p class="studio-wordmark notranslate" translate="no" aria-label="Wrist &amp; Pocket Studio"><span class="brand-w">W</span><span class="brand-amp">&amp;</span><span class="brand-p">P</span><span class="brand-tail">STUDIO</span></p>
@@ -45,6 +46,8 @@ is_home: true
     </div>
     {% endif %}
 </section>
+
+<div class="home-ruler" aria-hidden="true"></div>
 
 <div class="hub-grid studio-home-grid">
 

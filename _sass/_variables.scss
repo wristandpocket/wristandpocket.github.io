@@ -44,3 +44,20 @@ $nav-spacing: 150px;
 /* Transitions */
 $t-fast: 0.18s ease;
 $t-med: 0.28s ease;
+
+/* "W&P STUDIO" wordmark, same geometry as the brand kit: W and P 900, a smaller 700 ampersand on
+   the shared baseline (never raised), STUDIO 800. Colours are the --wp-brand-* properties. */
+@mixin wp-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--wp-brand-bone);
+
+  .brand-w { color: var(--wp-brand-teal); }
+  .brand-amp { color: var(--wp-brand-bone); font-size: 0.75em; font-weight: 700; margin-left: -0.07em; }
+  .brand-p { color: var(--wp-brand-lilac); }
+  .brand-tail { color: var(--wp-brand-bone); font-weight: 800; margin-left: 0.33em; }
+}

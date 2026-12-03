@@ -22,7 +22,7 @@ const IMAGE_EXTS = new Set(['.png', '.jpg', '.jpeg', '.gif', '.bmp', '.tiff', '.
 const ALLOWED_PNG_PATTERNS = [
     /^flags\/[^/]+\.png$/,
     /^icons\/[^/]+\.png$/,
-    /^pwa\/icon-\d+\.png$/
+    /^pwa\/pwa(-maskable)?-\d+\.png$/
 ];
 
 function normalizePath(value) {
