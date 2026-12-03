@@ -18,6 +18,11 @@
   grid-template-columns: repeat(2, 1fr);
   gap: 16px;
   margin-bottom: 20px;
+
+  // Two columns leave about 100-180px per card on phones and break words mid-way.
+  @media (max-width: 700px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .news-card {

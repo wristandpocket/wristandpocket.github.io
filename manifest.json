@@ -6,7 +6,6 @@
   "display": "standalone",
   "background_color": "#0C1016",
   "theme_color": "#0C1016",
-  "orientation": "portrait-primary",
   "lang": "en",
   "categories": ["games", "personalization"],
   "icons": [
