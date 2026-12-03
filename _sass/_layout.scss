@@ -106,27 +106,6 @@
   display: inline;
 }
 
-.nav-discord-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 42px;
-  padding: 0;
-  border-radius: 50%;
-  transition: opacity $t-fast;
-  margin-left: -4px;
-
-  &:hover {
-    opacity: 0.85;
-  }
-}
-
-.nav-discord-icon {
-  width: 42px;
-  height: 42px;
-  object-fit: contain;
-  display: block;
-}
 
 .lang-switch-wrapper {
   position: relative;
@@ -299,10 +278,6 @@
   }
   .site-nav__links {
     gap: 8px;
-  }
-  .nav-discord-icon {
-    width: 34px;
-    height: 34px;
   }
   .lang-switch-wrapper {
     gap: 4px;

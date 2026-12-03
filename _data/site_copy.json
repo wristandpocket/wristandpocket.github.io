@@ -119,7 +119,7 @@
     "games_hub_body": [
       "Я створюю невеликі ігри для смарт-годинників на Wear OS. Я проєктую їх для коротких сесій, круглого екрана й обертового керування. У моєму списку пріоритетів витрата батареї та UX годинника стоять вище за графіку.",
       "На годиннику немає місця для довгих пояснень, тому кожен екран має бути зрозумілим з першого погляду. Саме це я перевіряю першим у кожній грі.",
-      "Моє правило: жодного шовдверу. Нативні збірки для Wear OS, ергономіка круглого екрана та офлайн-геймплей, а не пачки дрібних мініігор.",
+      "Моє правило: жодних порожніх одноденок. Нативні збірки для Wear OS, ергономіка круглого екрана та офлайн-геймплей, а не пачки дрібних мініігор.",
       "Проєкти на цій сторінці перебувають на різних етапах. Cyberpunk 3D — пілотний проєкт студії для Wear OS SDK. Це 3D-гра в реальному часі, дія якої відбувається в неоновому місті. Вона перебуває в активній розробці та тестуванні й незабаром вийде з тестування. Публічного завантаження поки немає, і дати релізу я назвати не можу.",
       "Feed Me, Loser! — сатиричний віртуальний вихованець, якого ви годуєте, доглядаєте й тренуєте обертанням безеля. Гра в архіві, у режимі підтримки застарілого проєкту: нова робота без окремого рішення не ведеться. Сторінки зберігають нотатки з дизайну та матеріали розробки, але це не актуальна тестова збірка.",
       "Ще кілька ігор у розробці. Поки що я не називаю їх на цій сторінці. Новини про кожну з них з'являтимуться в нотатках про розробку студії, коли буде що показати.",
@@ -185,7 +185,7 @@
     "games_hub_body": [
       "Я делаю небольшие игры для смарт-часов на Wear OS. Я проектирую их для коротких сессий, круглого экрана и вращающегося безеля. В моём списке приоритетов расход батареи и UX часов стоят выше графики.",
       "На часах нет места для длинных объяснений, поэтому каждый экран должен быть понятен с первого взгляда. Именно это я проверяю первым в каждой игре.",
-      "Моё правило: никакого шовдвера. Нативные сборки для Wear OS, эргономика круглого экрана и офлайн-геймплей, а не наборы мелких мини-игр.",
+      "Моё правило: никаких проходных пустышек. Нативные сборки для Wear OS, эргономика круглого экрана и офлайн-геймплей, а не наборы мелких мини-игр.",
       "Проекты на этой странице находятся на разных этапах. Cyberpunk 3D — пилотный проект студии для Wear OS SDK. Это 3D-игра в реальном времени, действие которой происходит в неоновом городе. Она находится в активной разработке и тестировании и скоро выйдет из тестирования. Публичной загрузки пока нет, и дату релиза я назвать не могу.",
       "Feed Me, Loser! — сатирический виртуальный питомец, которого нужно кормить, заботиться о нём и тренировать вращением безеля. Игра в архиве, в режиме поддержки устаревшего проекта: новая работа без отдельного решения не ведётся. Страницы сохраняют заметки о дизайне и материалы разработки, но это не актуальная тестовая сборка.",
       "Ещё несколько игр в разработке. Пока я не называю их на этой странице. Новости о каждой появятся в заметках о разработке студии, когда будет что показать.",
@@ -322,7 +322,7 @@
       "Kolejne gry są w produkcji. Na tej stronie jeszcze nie podaję ich tytułów. Informacje o każdej z nich pojawią się w notatkach deweloperskich studia, gdy będzie co pokazać.",
       "Każda strona gry zawiera aktualny status, dostępne materiały z prac oraz FAQ. Tam, gdzie dany fakt nie został jeszcze potwierdzony — na przykład minimalna wersja Wear OS czy przetestowane modele zegarków — strona mówi o tym wprost zamiast zgadywać.",
       "Jeśli tworzysz na Wear OS, poradniki i WearView powstały właśnie z myślą o takiej pracy. Jeśli grasz na zegarku, strony gier pokażą Ci, co jest już dostępne, a czego jeszcze nie ma.",
-      "Aby poznać moje podejście do takich gier, zacznij od dwóch poradników. <a href=\"/pl/blog/what-makes-good-wear-os-game/\">What Makes a Good Wear OS Game?</a> omawia długość sesji, sterowanie i czytelność. <a href=\"/pl/blog/wearos-safe-zones-aod-opr-ergonomics/\">Wear OS Safe Zones, 14mm Touch Targets and AOD</a> wyjaśnia przycinanie na okrągłym ekranie, zasłanianie palcem oraz wypalanie Always-On Display.",
+      "Aby poznać moje podejście do takich gier, zacznij od dwóch poradników. <a href=\"/pl/blog/what-makes-good-wear-os-game/\">Co sprawia, że gra na Wear OS jest dobra?</a> omawia długość sesji, sterowanie i czytelność. <a href=\"/pl/blog/wearos-safe-zones-aod-opr-ergonomics/\">Bezpieczne strefy Wear OS, pola dotykowe 14 mm i AOD</a> wyjaśnia przycinanie na okrągłym ekranie, zasłanianie palcem oraz wypalanie Always-On Display.",
       "Stworzyłem też <a href=\"/pl/tools/wearview/\">WearView</a> — darmowe narzędzie open source, które wyświetla zrzuty ekranu z Wear OS i żywe okna Unity na modelach 3D zegarków w rzeczywistym rozmiarze. Działa w przeglądarce, więc nic nie jest wysyłane na serwer."
     ],
     "contact_meta": "Masz pytanie o projekt Wrist & Pocket Studio, dostęp lub błąd? Napisz do studia, podając nazwę projektu, model zegarka i wersję systemu."

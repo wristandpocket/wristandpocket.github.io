@@ -436,6 +436,7 @@ Thumbs.db
 # Internal docs live in the private HQ repository, never here
 /Docs/
 /.agents/
+/AGENTS.md
 /GEMINI.md
 /CLAUDE.md
 /CONTENT_WORKFLOW.md

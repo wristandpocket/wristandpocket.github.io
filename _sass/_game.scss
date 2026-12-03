@@ -39,43 +39,6 @@
   }
 }
 
-.games-seo-intro,
-.games-seo-section {
-  color: $text-secondary;
-  line-height: 1.7;
-}
-
-.games-seo-intro {
-  max-width: 860px;
-  margin: 0 auto 38px;
-  padding: clamp(20px, 3vw, 30px);
-  border: 1px solid var(--wp-border-07);
-  border-radius: 20px;
-  background-color: $wp-bg-surface;
-  box-shadow: none;
-  text-align: center;
-
-  h2 {
-    color: $text-primary;
-    font-size: 2rem;
-    line-height: 1.15;
-    margin: 0 0 16px;
-  }
-
-  p {
-    margin: 0 auto 12px;
-    max-width: 780px;
-  }
-}
-
-.games-seo-intro__eyebrow {
-  color: $accent-cyan;
-  font-family: $font-mono;
-  font-size: 0.78rem;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
 .games-seo-section {
   max-width: 1040px;
   margin: 42px auto 0;
@@ -83,6 +46,12 @@
   border: 1px solid var(--wp-border-06);
   border-radius: 20px;
   background: $wp-bg-surface;
+  color: $text-secondary;
+  line-height: 1.75;
+
+  & + & {
+    margin-top: 24px;
+  }
 
   h2 {
     color: $text-primary;
@@ -100,29 +69,6 @@
   }
 }
 
-.games-seo-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-
-  article {
-    background-color: rgb(255 255 255 / 0.03);
-    border: 1px solid var(--wp-border-075);
-    border-radius: 12px;
-    padding: 18px;
-  }
-
-  h3 {
-    color: $text-primary;
-    font-size: 1rem;
-    margin-bottom: 8px;
-  }
-
-  p {
-    margin: 0;
-  }
-}
-
 @media (max-width: 768px) {
   .games-list {
     grid-template-columns: 1fr;
@@ -131,17 +77,5 @@
     .game-item {
       border-radius: 18px;
     }
-  }
-
-  .games-seo-intro {
-    text-align: left;
-
-    h2 {
-      font-size: 1.55rem;
-    }
-  }
-
-  .games-seo-grid {
-    grid-template-columns: 1fr;
   }
 }
