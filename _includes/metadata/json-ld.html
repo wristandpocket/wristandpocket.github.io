@@ -57,6 +57,22 @@ Unified JSON-LD for Wrist & Pocket Studio (Organization, WebSite, BlogPosting, a
       "isPartOf": { "@id": "{{ studio_url }}#website" },
       "publisher": { "@id": "{{ studio_url }}#organization" },
       "breadcrumb": { "@id": "{{ site.url }}{% if site.active_lang != site.default_lang %}/{{ site.active_lang }}{% endif %}{{ page.url }}#breadcrumb" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "{{ studio_url }}#organization",
+      "name": "{{ studio_name }}",
+      "url": "{{ studio_url }}",
+      "logo": "{{ site_logo }}"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ studio_url }}#website",
+      "url": "{{ studio_url }}",
+      "name": "{{ studio_name }}",
+      "publisher": {
+        "@id": "{{ studio_url }}#organization"
+      }
     }
     {%- else -%}
     {
