@@ -110,11 +110,23 @@
             document.addEventListener('visibilitychange', resume);
         }
         var dial = secondHand.ownerSVGElement || secondHand;
+        // Wear OS style notification: arrives a moment after the watch is first seen.
+        var watchBox = dial.closest('.home-showcase__watch');
+        var hasNotif = watchBox && watchBox.querySelector('.home-watch-notif');
+        var notify = function () {
+            if (!hasNotif || watchBox.classList.contains('is-notified')) return;
+            if (reduceMotion) { watchBox.classList.add('is-notified'); return; }
+            window.setTimeout(function () { watchBox.classList.add('is-notified'); }, 900);
+        };
+        if (hasNotif && !reduceMotion && 'IntersectionObserver' in window) watchBox.classList.add('js-watch');
         if ('IntersectionObserver' in window) {
             new IntersectionObserver(function (entries) {
                 onScreen = entries[0].isIntersecting;
+                if (onScreen) notify();
                 resume();
             }).observe(dial);
+        } else {
+            notify();
         }
     }
     // Update existing registrations to the retirement worker, without enrolling new visitors.

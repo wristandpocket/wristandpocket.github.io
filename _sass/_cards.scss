@@ -11,8 +11,10 @@
   margin-bottom: 48px;
 }
 
-/* Brand watch face in the hero: compact live dial + Wear OS notification pill on narrow
-   screens, a large right-hand dial with an embedded play prompt once there is room for it. */
+/* Brand watch face in the hero: a live local-time dial with a Wear OS style notification
+   card. Narrow screens: small dial + compact card side by side. From 1000px: a round
+   watch screen where the card slides up from the bottom edge, as notifications do on
+   Wear OS, and the face behind it dims. */
 .home-showcase__watch {
   display: flex;
   align-items: center;
@@ -26,9 +28,17 @@
   flex-shrink: 0;
   width: 72px;
   aspect-ratio: 1;
-  background: url(/assets/images/brand/hero-watch-face.svg) center / contain no-repeat;
-  opacity: 0.32;
   pointer-events: none;
+
+  /* Static ticks only; the hands are the live SVG on top. */
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url(/assets/images/brand/hero-watch-dial.svg) center / contain no-repeat;
+    opacity: 0.32;
+    transition: opacity 0.6s ease;
+  }
 }
 
 .home-showcase__hands {
@@ -37,42 +47,66 @@
   width: 100%;
   height: 100%;
   display: block;
+  opacity: 0.75;
+  transition: opacity 0.6s ease;
 }
 
-.home-watch-pill {
+.home-watch-notif {
   order: 1;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 8px 16px;
-  border-radius: 999px;
-  background: rgba(15, 17, 23, 0.88);
-  border: 1px solid rgba(70, 240, 210, 0.35);
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  max-width: 260px;
+  padding: 10px 16px 12px;
+  border-radius: 22px;
+  background: #1d2129;
   color: $text-primary;
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
   text-decoration: none;
-  white-space: nowrap;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-  transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  transition: background-color 0.2s ease, transform 0.2s ease;
 
   &:hover,
   &:focus-visible {
-    border-color: $wp-accent;
-    background: rgba(20, 24, 34, 0.96);
-    transform: translateY(-1px);
+    background: #252a34;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $wp-accent;
+    outline-offset: -2px;
   }
 }
 
-.home-watch-pill__dot {
-  width: 8px;
-  height: 8px;
+.home-watch-notif__head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  color: $text-secondary;
+  white-space: nowrap;
+}
+
+.home-watch-notif__icon {
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
-  background: $wp-accent;
-  box-shadow: 0 0 8px rgba(70, 240, 210, 0.75);
   flex-shrink: 0;
+}
+
+.home-watch-notif__app {
+  font-weight: 600;
+  color: $text-primary;
+}
+
+.home-watch-notif__title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.home-watch-notif__text {
+  font-size: 0.8rem;
+  line-height: 1.3;
+  color: $text-secondary;
 }
 
 /* Minute ruler: section divider on the home page. */
@@ -521,21 +555,74 @@
     aspect-ratio: 1;
   }
 
-  .home-showcase__dial {
-    width: 100%;
-    opacity: 0.22;
+  /* The round watch screen: everything outside the circle is cut, like a real display. */
+  .home-showcase__watch {
+    clip-path: circle(50%);
+    background: radial-gradient(circle at 50% 50%, #121822 0%, #0c1016 70%);
   }
 
-  .home-watch-pill {
+  .home-showcase__dial {
+    width: 100%;
+
+    &::before {
+      opacity: 0.4;
+    }
+  }
+
+  .home-watch-notif {
     position: absolute;
     left: 50%;
-    bottom: 13%;
-    transform: translateX(-50%);
-    backdrop-filter: blur(8px);
+    bottom: 12%;
+    width: 62%;
+    max-width: none;
+    padding: 16px 20px 18px;
+    border-radius: 28px;
+    text-align: center;
+    transform: translate(-50%, 0);
 
     &:hover,
     &:focus-visible {
-      transform: translate(-50%, -2px);
+      transform: translate(-50%, -3px);
+    }
+  }
+
+  .home-watch-notif__head {
+    justify-content: center;
+    font-size: 0.8rem;
+  }
+
+  .home-watch-notif__title {
+    font-size: 1.2rem;
+  }
+
+  .home-watch-notif__text {
+    font-size: 0.88rem;
+  }
+
+  /* Dim the face while the notification is on screen. */
+  .home-showcase__watch.is-notified .home-showcase__hands {
+    opacity: 0.35;
+  }
+
+  .home-showcase__watch.is-notified .home-showcase__dial::before {
+    opacity: 0.22;
+  }
+
+  /* Arrival: the card waits below the screen edge and slides up once JS adds .is-notified. */
+  .js-watch .home-watch-notif {
+    visibility: hidden;
+    transform: translate(-50%, 135%);
+    transition: transform 0.55s cubic-bezier(0.2, 0.9, 0.25, 1.15), background-color 0.2s ease, visibility 0s linear 0.55s;
+  }
+
+  .js-watch.is-notified .home-watch-notif {
+    visibility: visible;
+    transform: translate(-50%, 0);
+    transition-delay: 0s;
+
+    &:hover,
+    &:focus-visible {
+      transform: translate(-50%, -3px);
     }
   }
 
