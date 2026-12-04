@@ -19,9 +19,15 @@ is_home: true
             </svg>
         </div>
         {% if sorted_games.size > 0 %}
-        <a href="#premium" class="home-watch-pill" data-goatcounter-click="hero-watch-play">
-            <span class="home-watch-pill__dot" aria-hidden="true"></span>
-            <span class="home-watch-pill__text">{{ site.data[site.active_lang].strings.watch_play_prompt }}</span>
+        {%- assign ws = site.data[site.active_lang].strings -%}
+        <a href="#premium" class="home-watch-notif" data-goatcounter-click="hero-watch-play">
+            <span class="home-watch-notif__head">
+                <img class="home-watch-notif__icon" src="/assets/images/brand/mark.svg" alt="" width="20" height="20" loading="lazy" decoding="async">
+                <span class="home-watch-notif__app notranslate" translate="no">W&amp;P Studio</span>
+                <span class="home-watch-notif__when">· {{ ws.watch_notif_now }}</span>
+            </span>
+            <span class="home-watch-notif__title">{{ ws.watch_play_prompt }}</span>
+            <span class="home-watch-notif__text">{{ ws.watch_notif_text }}</span>
         </a>
         {% endif %}
     </div>
