@@ -5,6 +5,10 @@
             var preferredLang = localStorage.getItem('preferred_lang');
             var targetLang = null;
             var supportedLangs = ['en', 'uk', 'ru', 'ko', 'pl'];
+            var currentPath = window.location.pathname;
+
+            // An address that already names a language is an explicit choice: never redirect away from it.
+            if (/^\/(uk|ru|ko|pl)(\/|$)/.test(currentPath)) return;
 
             if (preferredLang) {
                 if (!supportedLangs.includes(preferredLang)) {
@@ -34,19 +38,8 @@
             }
 
             if (targetLang && targetLang !== activeLang) {
-                var currentPath = window.location.pathname;
-                var pathWithoutLang = currentPath;
-                var match = currentPath.match(/^\/(uk|ru|ko|pl)(\/|$)/);
-                if (match) {
-                    pathWithoutLang = currentPath.substring(match[0].length);
-                    if (!pathWithoutLang.startsWith('/')) {
-                        pathWithoutLang = '/' + pathWithoutLang;
-                    }
-                }
-
                 var prefix = targetLang === 'en' ? '' : '/' + targetLang;
-                var nextPath = (prefix + pathWithoutLang).replace(/\/\//g, '/');
-                if (nextPath === '') nextPath = '/';
+                var nextPath = (prefix + currentPath).replace(/\/\//g, '/');
 
                 if (currentPath !== nextPath) {
                     window.location.replace(nextPath + window.location.search + window.location.hash);
