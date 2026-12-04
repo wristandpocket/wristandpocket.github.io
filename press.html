@@ -1,0 +1,90 @@
+---
+layout: default
+title_key: press_title
+description_key: press_lead
+copy_metadata: true
+meta_description_key: press_meta
+permalink: /press/
+---
+{% assign copy = site.data.site_copy[site.active_lang] %}
+<article class="prose-page">
+  <p class="card-label">Wrist &amp; Pocket Studio</p>
+  <h1>{{ copy.press_title }}</h1>
+  <p>{{ copy.press_lead }}</p>
+  <p><a class="bio__cta bio__cta--primary" data-goatcounter-click="studio-press-download-zip" href="{{ '/assets/press/wrist-and-pocket-brand-kit.zip' | relative_url }}" download>{{ copy.press_download_zip }}</a></p>
+
+  <h2>{{ copy.press_boilerplate_heading }}</h2>
+  <p><strong>{{ copy.press_boilerplate_short }}</strong></p>
+  <p>{{ copy.press_boilerplate_long }}</p>
+
+  <h2>{{ copy.press_logos_heading }}</h2>
+  <div class="press-grid">
+    <div class="press-card">
+      <div class="press-card__preview press-card__preview--dark">
+        <img src="{{ '/assets/images/brand/mark.svg' | relative_url }}" alt="{{ copy.press_logo_tile | escape }}" width="88" height="88" loading="lazy">
+      </div>
+      <h3>{{ copy.press_logo_tile }}</h3>
+      <p>{{ copy.press_logo_tile_note }}</p>
+    </div>
+    <div class="press-card">
+      <div class="press-card__preview press-card__preview--dark">
+        <img src="{{ '/assets/images/brand/studio-dial.svg' | relative_url }}" alt="{{ copy.press_logo_dial | escape }}" width="88" height="88" loading="lazy">
+      </div>
+      <h3>{{ copy.press_logo_dial }}</h3>
+      <p>{{ copy.press_logo_dial_note }}</p>
+    </div>
+    <div class="press-card">
+      <div class="press-card__preview press-card__preview--light">
+        <img src="{{ '/assets/images/brand/mark-on-light.svg' | relative_url }}" alt="{{ copy.press_logo_light | escape }}" width="88" height="88" loading="lazy">
+      </div>
+      <h3>{{ copy.press_logo_light }}</h3>
+      <p>{{ copy.press_logo_light_note }}</p>
+    </div>
+    <div class="press-card">
+      <div class="press-card__preview press-card__preview--dark">
+        <img src="{{ '/assets/images/brand/mark-mono-bone.svg' | relative_url }}" alt="{{ copy.press_logo_mono | escape }}" width="88" height="88" loading="lazy">
+      </div>
+      <h3>{{ copy.press_logo_mono }}</h3>
+      <p>{{ copy.press_logo_mono_note }}</p>
+    </div>
+  </div>
+
+  <h2>{{ copy.press_colors_heading }}</h2>
+  <div class="press-swatches">
+    <div class="press-swatch">
+      <span class="press-swatch__chip" style="background:#46F0D2"></span>
+      <div><strong>Teal</strong><code>#46F0D2</code></div>
+    </div>
+    <div class="press-swatch">
+      <span class="press-swatch__chip" style="background:#C39AFA"></span>
+      <div><strong>Lilac</strong><code>#C39AFA</code></div>
+    </div>
+    <div class="press-swatch">
+      <span class="press-swatch__chip" style="background:#E6E5E0"></span>
+      <div><strong>Bone</strong><code>#E6E5E0</code></div>
+    </div>
+    <div class="press-swatch">
+      <span class="press-swatch__chip" style="background:#0C1016"></span>
+      <div><strong>Ink</strong><code>#0C1016</code></div>
+    </div>
+    <div class="press-swatch">
+      <span class="press-swatch__chip" style="background:#111923"></span>
+      <div><strong>Surface</strong><code>#111923</code></div>
+    </div>
+  </div>
+  <p>{{ copy.press_fonts_note }}</p>
+
+  <h2>{{ copy.press_rules_heading }}</h2>
+  <ul>
+    {% for rule in copy.press_rules %}
+    <li>{{ rule }}</li>
+    {% endfor %}
+  </ul>
+
+  <h2>{{ copy.press_links_heading }}</h2>
+  <p><a href="mailto:{{ site.email }}" data-goatcounter-click="studio-press-email">{{ site.email }}</a> · <a href="{{ '/contact/' | relative_url }}">{{ copy.contact }}</a></p>
+  <p><a href="https://github.com/wristandpocket" target="_blank" rel="noopener noreferrer" data-goatcounter-click="studio-press-github">GitHub</a> · <a href="https://www.youtube.com/@wristandpocket" target="_blank" rel="noopener noreferrer" data-goatcounter-click="studio-press-youtube">YouTube</a> · <a href="https://discord.gg/6vzt33SX9D" target="_blank" rel="noopener noreferrer" data-goatcounter-click="studio-press-discord">Discord</a> · <a href="https://wristandpocket.itch.io/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="studio-press-itch">itch.io</a> · <a href="https://x.com/wristandpocket" target="_blank" rel="noopener noreferrer" data-goatcounter-click="studio-press-x">X</a> · <a href="https://bsky.app/profile/wristandpocket.dev" target="_blank" rel="noopener noreferrer" data-goatcounter-click="studio-press-bluesky">Bluesky</a> · <a href="https://www.tiktok.com/@wrist.and.pocket" target="_blank" rel="noopener noreferrer" data-goatcounter-click="studio-press-tiktok">TikTok</a> · <a href="https://www.instagram.com/wristandpocket.dev/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="studio-press-instagram">Instagram</a> · <a href="https://www.threads.com/@wristandpocket.dev" target="_blank" rel="noopener noreferrer" data-goatcounter-click="studio-press-threads">Threads</a></p>
+</article>
+
+{% assign ld_name = site.data.site_copy[site.active_lang].press_title %}{% assign ld_desc = site.data.site_copy[site.active_lang].press_lead %}
+{% include metadata/json-ld.html type="WebPage" name=ld_name description=ld_desc %}

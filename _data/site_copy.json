@@ -61,7 +61,34 @@
       "If you want to know how I think about this kind of game, start with two guides. <a href=\"/blog/what-makes-good-wear-os-game/\">What Makes a Good Wear OS Game?</a> covers session length, input and readability. <a href=\"/blog/wearos-safe-zones-aod-opr-ergonomics/\">Wear OS Safe Zones, 14mm Touch Targets and AOD</a> covers round cropping, fingertip coverage and Always-On Display burn-in.",
       "I also built <a href=\"/tools/wearview/\">WearView</a>, a free, open-source tool that shows Wear OS screenshots and live Unity windows on 3D watch models at real size. It runs in your browser, so nothing is uploaded."
     ],
-    "contact_meta": "Questions about a Wrist & Pocket Studio project, access or a bug? Email the studio with the project name, your watch model and OS version."
+    "contact_meta": "Questions about a Wrist & Pocket Studio project, access or a bug? Email the studio with the project name, your watch model and OS version.",
+    "press_kit": "Press & Brand Kit",
+    "press_title": "Press & Brand Kit",
+    "press_lead": "Official logos, colours, typography and studio facts for Wrist & Pocket Studio.",
+    "press_meta": "Official logos, brand colours, typography and fact sheet for Wrist & Pocket Studio — Wear OS games built for the wrist.",
+    "press_download_zip": "Download Brand Kit (.zip)",
+    "press_boilerplate_heading": "Studio summary",
+    "press_boilerplate_short": "Wrist & Pocket Studio makes original Wear OS games built for the wrist.",
+    "press_boilerplate_long": "Wrist & Pocket Studio is an independent game studio focused on original Wear OS games for smartwatches. The studio builds compact, watch-native experiences around short sessions, readable circular UI, rotary input, haptics and real device constraints such as battery and heat. Alongside games, the studio builds WearView, a free open-source browser tool for previewing Wear OS screens on 3D watch models.",
+    "press_logos_heading": "Logos & marks",
+    "press_logo_tile": "Monogram tile",
+    "press_logo_tile_note": "Default square mark for stores, web and video.",
+    "press_logo_dial": "Studio dial",
+    "press_logo_dial_note": "Round crop with 12 hour ticks for circular avatars.",
+    "press_logo_light": "On light",
+    "press_logo_light_note": "Use on white or light editorial backgrounds.",
+    "press_logo_mono": "Mono bone",
+    "press_logo_mono_note": "Single-colour mark for dark overlays and game screens.",
+    "press_colors_heading": "Brand colours & typography",
+    "press_fonts_note": "Display & wordmark: Outfit (600–900). Body & taglines: IBM Plex Sans (400, 700).",
+    "press_rules_heading": "Usage guidelines",
+    "press_rules": [
+      "Keep clear space equal to the height of the ampersand around the mark.",
+      "Use the monogram tile for square crops and the studio dial for round avatars.",
+      "Use the on-light version on white or light backgrounds.",
+      "Do not recolour, rotate, stretch, add shadows or raise the ampersand."
+    ],
+    "press_links_heading": "Official channels & contact"
   },
   "uk": {
     "hero": "Маленький екран. Власний світ.",
@@ -126,7 +153,34 @@
       "Якщо хочеться зрозуміти, як я думаю про такі ігри, почніть із двох гайдів. <a href=\"/uk/blog/what-makes-good-wear-os-game/\">Що робить гру на Wear OS хорошою?</a> пояснює тривалість сесій, керування й читабельність. <a href=\"/uk/blog/wearos-safe-zones-aod-opr-ergonomics/\">Безпечні зони Wear OS, зони дотику 14 мм та AOD</a> розбирає обрізання по колу, зони для пальця та вигорання Always-On Display.",
       "Я також зробив <a href=\"/uk/tools/wearview/\">WearView</a>: безкоштовний інструмент з відкритим кодом, який показує скриншоти Wear OS і живі вікна Unity на 3D-моделях годинників у реальному розмірі. Він працює у браузері, тож нічого не завантажується на сервер. Питання про проєкти можна надіслати через сторінку контактів."
     ],
-    "contact_meta": "Питання про проєкт Wrist & Pocket Studio, доступ чи помилку? Напишіть студії: вкажіть назву проєкту, модель годинника та версію системи."
+    "contact_meta": "Питання про проєкт Wrist & Pocket Studio, доступ чи помилку? Напишіть студії: вкажіть назву проєкту, модель годинника та версію системи.",
+    "press_kit": "Прескіт і бренд",
+    "press_title": "Прескіт і бренд-кіт",
+    "press_lead": "Офіційні логотипи, кольори, типографіка та факти про Wrist & Pocket Studio.",
+    "press_meta": "Офіційні логотипи, кольори, шрифти та довідка про Wrist & Pocket Studio — ігри для Wear OS, створені для зап’ястя.",
+    "press_download_zip": "Завантажити бренд-кіт (.zip)",
+    "press_boilerplate_heading": "Про студію",
+    "press_boilerplate_short": "Wrist & Pocket Studio створює оригінальні ігри для Wear OS, розроблені спеціально для зап’ястя.",
+    "press_boilerplate_long": "Wrist & Pocket Studio — незалежна інді-студія, що створює оригінальні ігри для смартгодинників на Wear OS. Студія проєктує компактні ігри під короткі сесії, читабельний круглий інтерфейс, обертовий безель, вібровідгук та реальні обмеження пристроїв на кшталт батареї й нагріву. Окрім ігор, студія розвиває WearView — безкоштовний браузерний інструмент із відкритим кодом для перегляду екранів Wear OS на 3D-моделях годинників.",
+    "press_logos_heading": "Логотипи та знаки",
+    "press_logo_tile": "Монограма",
+    "press_logo_tile_note": "Основний квадратний знак для магазинів, вебу та відео.",
+    "press_logo_dial": "Циферблат студії",
+    "press_logo_dial_note": "Круглий варіант із 12 поділками для круглих аватарок.",
+    "press_logo_light": "Для світлого фону",
+    "press_logo_light_note": "Використовуйте на білому або світлому тлі.",
+    "press_logo_mono": "Монохром (bone)",
+    "press_logo_mono_note": "Одноколірний знак поверх темних екранів і зображень.",
+    "press_colors_heading": "Кольори та типографіка",
+    "press_fonts_note": "Заголовки та логотип: Outfit (600–900). Основний текст і слогани: IBM Plex Sans (400, 700).",
+    "press_rules_heading": "Правила використання",
+    "press_rules": [
+      "Зберігайте вільне поле навколо знака заввишки не менше висоти амперсанда.",
+      "Для квадратних форматів використовуйте монограму, для круглих аватарок — циферблат студії.",
+      "На світлому або білому фоні використовуйте версію для світлого фону.",
+      "Не змінюйте кольори, не повертайте, не розтягуйте, не додавайте тіні та не піднімайте амперсанд."
+    ],
+    "press_links_heading": "Офіційні канали й контакти"
   },
   "ru": {
     "hero": "Маленький экран. Свой мир.",
@@ -191,7 +245,34 @@
       "Если хотите понять, как я думаю о таких играх, начните с двух гайдов. <a href=\"/ru/blog/what-makes-good-wear-os-game/\">Что делает игру на Wear OS хорошей?</a> — о длине сессий, управлении и читаемости. <a href=\"/ru/blog/wearos-safe-zones-aod-opr-ergonomics/\">Безопасные зоны Wear OS, цели касания 14 мм и AOD</a> — об обрезке по кругу, зонах для пальца и выгорании Always-On Display.",
       "Я также сделал <a href=\"/ru/tools/wearview/\">WearView</a>: бесплатный инструмент с открытым кодом, который показывает скриншоты Wear OS и живые окна Unity на 3D-моделях часов в реальном размере. Он работает в браузере, поэтому ничего не загружается на сервер. Вопросы о проектах можно отправить через страницу контактов."
     ],
-    "contact_meta": "Вопрос о проекте Wrist & Pocket Studio, доступе или ошибке? Напишите студии: укажите название проекта, модель часов и версию системы."
+    "contact_meta": "Вопрос о проекте Wrist & Pocket Studio, доступе или ошибке? Напишите студии: укажите название проекта, модель часов и версию системы.",
+    "press_kit": "Пресс-кит и бренд",
+    "press_title": "Пресс-кит и бренд-кит",
+    "press_lead": "Официальные логотипы, цвета, типографика и факты о Wrist & Pocket Studio.",
+    "press_meta": "Официальные логотипы, цвета бренда, шрифты и справка о Wrist & Pocket Studio — играх для Wear OS, созданных для запястья.",
+    "press_download_zip": "Скачать бренд-кит (.zip)",
+    "press_boilerplate_heading": "О студии",
+    "press_boilerplate_short": "Wrist & Pocket Studio делает оригинальные игры для Wear OS, созданные для запястья.",
+    "press_boilerplate_long": "Wrist & Pocket Studio — независимая инди-студия, создающая оригинальные игры для смарт-часов на Wear OS. Студия проектирует компактные игры под короткие сессии, читаемый круглый интерфейс, поворотный безель, виброотклик и реальные ограничения устройств вроде батареи и нагрева. Помимо игр, студия развивает WearView — бесплатный браузерный инструмент с открытым исходным кодом для просмотра экранов Wear OS на 3D-моделях часов.",
+    "press_logos_heading": "Логотипы и знаки",
+    "press_logo_tile": "Плитка монограммы",
+    "press_logo_tile_note": "Основной квадратный знак для магазинов, веба и видео.",
+    "press_logo_dial": "Циферблат студии",
+    "press_logo_dial_note": "Круглый вариант с 12 делениями для круглых аватаров.",
+    "press_logo_light": "Для светлого фона",
+    "press_logo_light_note": "Используйте на белом или светлом фоне.",
+    "press_logo_mono": "Монохром (bone)",
+    "press_logo_mono_note": "Одноцветный знак поверх тёмных экранов и изображений.",
+    "press_colors_heading": "Цвета и типографика",
+    "press_fonts_note": "Заголовки и логотип: Outfit (600–900). Основной текст и слоганы: IBM Plex Sans (400, 700).",
+    "press_rules_heading": "Правила использования",
+    "press_rules": [
+      "Сохраняйте свободное поле вокруг знака высотой не менее высоты амперсанда.",
+      "Для квадратных форматов используйте плитку монограммы, для круглых аватаров — циферблат студии.",
+      "На белом или светлом фоне используйте версию для светлого фона.",
+      "Не меняйте цвета, не поворачивайте, не растягивайте, не добавляйте тени и не поднимайте амперсанд."
+    ],
+    "press_links_heading": "Официальные каналы и контакты"
   },
   "ko": {
     "hero": "작은 화면. 우리만의 세계.",
@@ -256,7 +337,34 @@
       "이런 게임을 어떻게 만드는지 궁금하다면 가이드 두 편부터 읽어 보세요. <a href=\"/ko/blog/what-makes-good-wear-os-game/\">훌륭한 Wear OS 게임의 조건은 무엇일까요?</a>에서는 세션 길이, 입력, 가독성을 다룹니다. <a href=\"/ko/blog/wearos-safe-zones-aod-opr-ergonomics/\">Wear OS 세이프 존, 14mm 터치 타겟, AOD</a>에서는 원형 화면에서 잘리는 요소, 손가락 터치 영역, 상시 표시 화면(AOD) 번인을 다룹니다.",
       "저는 <a href=\"/ko/tools/wearview/\">WearView</a>도 만들었습니다. Wear OS 스크린샷과 Unity 실시간 창을 3D 워치 모델에 실제 크기로 보여 주는 무료 오픈소스 도구입니다. 브라우저에서 동작하므로 어떤 것도 업로드되지 않습니다. 프로젝트에 대한 질문은 문의 페이지로 보내 주세요."
     ],
-    "contact_meta": "프로젝트, 이용 방법 또는 문제에 관해 스튜디오에 이메일을 보내 주세요. 프로젝트 이름과 함께 기술 문의에는 시계 모델 및 OS 버전을 알려 주세요. 비밀번호나 민감한 정보는 보내지 마세요."
+    "contact_meta": "프로젝트, 이용 방법 또는 문제에 관해 스튜디오에 이메일을 보내 주세요. 프로젝트 이름과 함께 기술 문의에는 시계 모델 및 OS 버전을 알려 주세요. 비밀번호나 민감한 정보는 보내지 마세요.",
+    "press_kit": "프레스 및 브랜드 키트",
+    "press_title": "프레스 및 브랜드 키트",
+    "press_lead": "Wrist & Pocket Studio의 공식 로고, 색상, 타이포그래피 및 스튜디오 안내.",
+    "press_meta": "손목을 위한 Wear OS 게임을 만드는 Wrist & Pocket Studio의 공식 로고, 브랜드 색상, 서체 및 소개 자료.",
+    "press_download_zip": "브랜드 키트 다운로드 (.zip)",
+    "press_boilerplate_heading": "스튜디오 소개",
+    "press_boilerplate_short": "Wrist & Pocket Studio는 손목에 맞춰 설계한 오리지널 Wear OS 게임을 만듭니다.",
+    "press_boilerplate_long": "Wrist & Pocket Studio는 스마트워치용 오리지널 Wear OS 게임에 집중하는 독립 게임 스튜디오입니다. 짧은 플레이 세션, 읽기 쉬운 원형 UI, 회전 입력, 햅틱, 그리고 배터리와 발열 같은 실제 기기 제약을 중심으로 게임을 설계합니다. 또한 브라우저에서 3D 워치 모델로 Wear OS 화면을 미리 보는 무료 오픈소스 도구 WearView를 개발하고 있습니다.",
+    "press_logos_heading": "로고 및 마크",
+    "press_logo_tile": "모노그램 타일",
+    "press_logo_tile_note": "스토어, 웹, 영상용 기본 정사각형 마크.",
+    "press_logo_dial": "스튜디오 다이얼",
+    "press_logo_dial_note": "12시간 눈금이 포함된 원형 아바타용 마크.",
+    "press_logo_light": "밝은 배경용",
+    "press_logo_light_note": "흰색 또는 밝은 배경에서 사용하세요.",
+    "press_logo_mono": "모노 본 (Bone)",
+    "press_logo_mono_note": "어두운 오버레이 및 게임 화면용 단색 마크.",
+    "press_colors_heading": "브랜드 색상 및 서체",
+    "press_fonts_note": "디스플레이 및 워드마크: Outfit (600–900). 본문 및 태그라인: IBM Plex Sans (400, 700).",
+    "press_rules_heading": "사용 가이드라인",
+    "press_rules": [
+      "마크 주변에 앰퍼샌드(&) 높이만큼의 여백을 유지하세요.",
+      "정사각형 크롭에는 모노그램 타일을, 원형 아바타에는 스튜디오 다이얼을 사용하세요.",
+      "흰색이나 밝은 배경에는 밝은 배경용 버전을 사용하세요.",
+      "색상을 바꾸거나 회전, 왜곡, 그림자 추가, 앰퍼샌드 위치 변경을 하지 마세요."
+    ],
+    "press_links_heading": "공식 채널 및 문의"
   },
   "pl": {
     "hero": "Małe ekrany. Prawdziwe światy.",
@@ -320,6 +428,33 @@
       "Aby poznać moje podejście do takich gier, zacznij od dwóch poradników. <a href=\"/pl/blog/what-makes-good-wear-os-game/\">Co sprawia, że gra na Wear OS jest dobra?</a> omawia długość sesji, sterowanie i czytelność. <a href=\"/pl/blog/wearos-safe-zones-aod-opr-ergonomics/\">Bezpieczne strefy Wear OS, pola dotykowe 14 mm i AOD</a> wyjaśnia przycinanie na okrągłym ekranie, zasłanianie palcem oraz wypalanie Always-On Display.",
       "Stworzyłem też <a href=\"/pl/tools/wearview/\">WearView</a> — darmowe narzędzie open source, które wyświetla zrzuty ekranu z Wear OS i żywe okna Unity na modelach 3D zegarków w rzeczywistym rozmiarze. Działa w przeglądarce, więc nic nie jest wysyłane na serwer."
     ],
-    "contact_meta": "Masz pytanie o projekt Wrist & Pocket Studio, dostęp lub błąd? Napisz do studia, podając nazwę projektu, model zegarka i wersję systemu."
+    "contact_meta": "Masz pytanie o projekt Wrist & Pocket Studio, dostęp lub błąd? Napisz do studia, podając nazwę projektu, model zegarka i wersję systemu.",
+    "press_kit": "Dla prasy i marka",
+    "press_title": "Press & Brand Kit",
+    "press_lead": "Oficjalne logotypy, kolory, typografia i informacje o Wrist & Pocket Studio.",
+    "press_meta": "Oficjalne logotypy, kolory marki, typografia i opis Wrist & Pocket Studio — gier na Wear OS tworzonych na nadgarstek.",
+    "press_download_zip": "Pobierz Brand Kit (.zip)",
+    "press_boilerplate_heading": "O studiu",
+    "press_boilerplate_short": "Wrist & Pocket Studio tworzy oryginalne gry na Wear OS projektowane na nadgarstek.",
+    "press_boilerplate_long": "Wrist & Pocket Studio to niezależne studio gier skupione na oryginalnych tytułach dla smartwatchy z Wear OS. Studio projektuje kompaktowe doświadczenia pod krótkie sesje, czytelny okrągły interfejs, sterowanie obrotowe, haptykę oraz realne ograniczenia sprzętu, takie jak bateria i temperatura. Poza grami studio tworzy WearView — darmowe narzędzie open source w przeglądarce do podglądu ekranów Wear OS na modelach 3D zegarków.",
+    "press_logos_heading": "Logotypy i znaki",
+    "press_logo_tile": "Kafel monogramu",
+    "press_logo_tile_note": "Domyślny znak kwadratowy do sklepów, sieci i wideo.",
+    "press_logo_dial": "Tarcza studia",
+    "press_logo_dial_note": "Wariant z 12 znacznikami godzin do okrągłych awatarów.",
+    "press_logo_light": "Na jasne tło",
+    "press_logo_light_note": "Do użycia na białym lub jasnym tle.",
+    "press_logo_mono": "Mono bone",
+    "press_logo_mono_note": "Jednokolorowy znak na ciemne tła i ekrany gier.",
+    "press_colors_heading": "Kolory marki i typografia",
+    "press_fonts_note": "Nagłówki i znak słowny: Outfit (600–900). Tekst główny i hasła: IBM Plex Sans (400, 700).",
+    "press_rules_heading": "Zasady użycia",
+    "press_rules": [
+      "Zachowaj wokół znaku wolną przestrzeń równą wysokości znaku ampersand.",
+      "Do kwadratowych kadrów używaj kafla monogramu, a do okrągłych awatarów tarczy studia.",
+      "Na białym lub jasnym tle stosuj wersję na jasne tło.",
+      "Nie zmieniaj kolorów, nie obracaj, nie rozciągaj, nie dodawaj cieni i nie unoś ampersandu."
+    ],
+    "press_links_heading": "Oficjalne kanały i kontakt"
   }
 }
