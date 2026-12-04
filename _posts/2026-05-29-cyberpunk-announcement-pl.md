@@ -2,7 +2,7 @@
 layout: "post"
 title: "Cyberpunk 3D: archiwum ogłoszenia o testach"
 description: "Archiwalne ogłoszenie z maja 2026 o pracach nad Cyberpunk 3D na Wear OS. Publiczny dostęp jest zamknięty; aktualny status na stronie projektu."
-image: "/assets/images/blog/cyberpunk-announcement-en.webp"
+image: "/assets/images/blog/cyberpunk-announcement-pl.webp"
 image_alt: "Karta ogłoszenia testów Cyberpunk 3D: neonowa ulica z gry"
 date: "2026-05-29T18:52:00.000Z"
 lang: "pl"

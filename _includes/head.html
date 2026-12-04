@@ -12,14 +12,14 @@
 {% elsif page.copy_metadata %}{% assign title = copy[page.title_key] %}{% assign description = copy[page.description_key] %}
 {% elsif page.title_key %}{% assign title = strings[page.title_key] %}{% assign description = strings[page.description_key] %}{% endif %}
 {% capture current_url %}{{ site.url }}{% if site.active_lang != site.default_lang %}/{{ site.active_lang }}{% endif %}{{ page.url }}{% endcapture %}
-{% assign social_image = page.image | default: page.banner | default: '/assets/images/default-social-card.webp' | absolute_url %}
+{% assign social_image = page.og_image | default: page.image | default: page.banner | default: '/assets/images/default-social-card.webp' | absolute_url %}
 {% if page.meta_description_key %}{% assign description = copy[page.meta_description_key] | default: strings[page.meta_description_key] | default: description %}{% endif %}
 {% assign description = page.seo_description | default: description %}
 {% assign title = page.seo_title | default: title %}
 {% comment %}Append the brand suffix only when the whole <title> stays within 60 characters.{% endcomment %}
 {% assign head_title = title %}
 {% unless page.is_home or title contains 'Wrist & Pocket' %}{% assign suffixed_title = title | append: ' | Wrist & Pocket Studio' %}{% if suffixed_title.size <= 60 %}{% assign head_title = suffixed_title %}{% endif %}{% endunless %}
-{% assign social_size = page.image | default: page.banner | default: '/assets/images/default-social-card.webp' | image_size %}
+{% assign social_size = page.og_image | default: page.image | default: page.banner | default: '/assets/images/default-social-card.webp' | image_size %}
 {% assign social_alt = page.image_alt | default: page.banner_alt | default: title %}
 {% assign lang_prefix = '' %}{% if site.active_lang != site.default_lang %}{% assign lang_prefix = site.active_lang | prepend: '/' %}{% endif %}
 <title>{{ head_title | escape }}</title>

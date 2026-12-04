@@ -12,6 +12,7 @@ tags: ["Tools", "Wear OS", "Game Design"]
 author: "ihor"
 seo_type: "BlogPosting"
 image: "/assets/images/tools/wearview-safe-zones.webp"
+og_image: "/assets/images/tools/wearview-safe-zones-og.webp"
 image_alt: "WearView QA pattern with 80% and 90% circular Wear OS safe-zone rings"
 focus_keyword: "Wear OS safe zones AOD OPR"
 archive_note: false

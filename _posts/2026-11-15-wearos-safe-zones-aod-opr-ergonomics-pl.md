@@ -12,6 +12,7 @@ tags: ["Tools", "Wear OS", "Game Design"]
 author: "ihor"
 seo_type: "BlogPosting"
 image: "/assets/images/tools/wearview-safe-zones.webp"
+og_image: "/assets/images/tools/wearview-safe-zones-og.webp"
 image_alt: "Wzorzec QA WearView z okrągłymi pierścieniami bezpiecznych stref 80% i 90% dla Wear OS"
 focus_keyword: "Wear OS safe zones AOD OPR"
 archive_note: false
