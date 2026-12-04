@@ -93,10 +93,10 @@
   if (!galleries.length || typeof HTMLDialogElement !== "function") return;
 
   var L = {
-    uk: ["Перегляд фото", "Закрити", "Попереднє фото", "Наступне фото"],
-    ru: ["Просмотр фото", "Закрыть", "Предыдущее фото", "Следующее фото"],
-    ko: ["사진 보기", "닫기", "이전 사진", "다음 사진"],
-    pl: ["Podgląd zdjęcia", "Zamknij", "Poprzednie zdjęcie", "Następne zdjęcie"],
+    uk: ["\u041f\u0435\u0440\u0435\u0433\u043b\u044f\u0434 \u0444\u043e\u0442\u043e", "\u0417\u0430\u043a\u0440\u0438\u0442\u0438", "\u041f\u043e\u043f\u0435\u0440\u0435\u0434\u043d\u0454 \u0444\u043e\u0442\u043e", "\u041d\u0430\u0441\u0442\u0443\u043f\u043d\u0435 \u0444\u043e\u0442\u043e"],
+    ru: ["\u041f\u0440\u043e\u0441\u043c\u043e\u0442\u0440 \u0444\u043e\u0442\u043e", "\u0417\u0430\u043a\u0440\u044b\u0442\u044c", "\u041f\u0440\u0435\u0434\u044b\u0434\u0443\u0449\u0435\u0435 \u0444\u043e\u0442\u043e", "\u0421\u043b\u0435\u0434\u0443\u044e\u0449\u0435\u0435 \u0444\u043e\u0442\u043e"],
+    ko: ["\uc0ac\uc9c4 \ubcf4\uae30", "\ub2eb\uae30", "\uc774\uc804 \uc0ac\uc9c4", "\ub2e4\uc74c \uc0ac\uc9c4"],
+    pl: ["Podgl\u0105d zdj\u0119cia", "Zamknij", "Poprzednie zdj\u0119cie", "Nast\u0119pne zdj\u0119cie"],
     en: ["Photo viewer", "Close", "Previous photo", "Next photo"]
   };
   var t = L[lang] || L.en;
