@@ -83,7 +83,8 @@
     if (hourHand && minuteHand && secondHand) {
         var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         var rafId = 0;
-        function updateWatch(smooth) {
+        var onScreen = true;
+        var updateWatch = function (smooth) {
             var now = new Date();
             var s = now.getSeconds() + (smooth ? now.getMilliseconds() / 1000 : 0);
             var m = now.getMinutes() + s / 60;
@@ -91,20 +92,29 @@
             hourHand.setAttribute('transform', 'rotate(' + (h * 30).toFixed(2) + ' 50 50)');
             minuteHand.setAttribute('transform', 'rotate(' + (m * 6).toFixed(2) + ' 50 50)');
             secondHand.setAttribute('transform', 'rotate(' + (s * 6).toFixed(2) + ' 50 50)');
-        }
-        function tick() {
-            if (document.hidden) { rafId = 0; return; }
+        };
+        // Animate only while the dial is visible: hidden tab or scrolled away = no frames.
+        var tick = function () {
+            if (document.hidden || !onScreen) { rafId = 0; return; }
             updateWatch(true);
             rafId = window.requestAnimationFrame(tick);
-        }
+        };
+        var resume = function () {
+            if (!reduceMotion && !rafId && !document.hidden && onScreen) rafId = window.requestAnimationFrame(tick);
+        };
         updateWatch(!reduceMotion);
         if (reduceMotion) {
-            window.setInterval(function () { if (!document.hidden) updateWatch(false); }, 1000);
+            window.setInterval(function () { if (!document.hidden && onScreen) updateWatch(false); }, 1000);
         } else {
-            rafId = window.requestAnimationFrame(tick);
-            document.addEventListener('visibilitychange', function () {
-                if (!document.hidden && !rafId) rafId = window.requestAnimationFrame(tick);
-            });
+            resume();
+            document.addEventListener('visibilitychange', resume);
+        }
+        var dial = secondHand.ownerSVGElement || secondHand;
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function (entries) {
+                onScreen = entries[0].isIntersecting;
+                resume();
+            }).observe(dial);
         }
     }
     // Update existing registrations to the retirement worker, without enrolling new visitors.

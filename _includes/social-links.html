@@ -1,6 +1,8 @@
 {%- assign variant = include.variant | default: 'chips' -%}
 {%- assign prefix = include.event_prefix | default: 'social' -%}
-<nav class="social-links social-links--{{ variant }}" aria-label="{{ site.data.site_copy[site.active_lang].press_links_heading | default: 'Official channels' }}">
+{%- comment -%} Footer (compact) is the site-wide nav landmark; in-page chips sit under their own heading, so they use a plain div to avoid duplicate landmarks. {%- endcomment -%}
+{%- if variant == 'compact' -%}{%- assign wrap = 'nav' -%}{%- else -%}{%- assign wrap = 'div' -%}{%- endif -%}
+<{{ wrap }} class="social-links social-links--{{ variant }}"{% if wrap == 'nav' %} aria-label="{{ site.data.site_copy[site.active_lang].press_links_heading | default: 'Official channels' }}"{% endif %}>
 {%- for item in site.data.social -%}
   <a class="social-links__link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer" translate="no" data-goatcounter-click="{{ prefix }}-{{ item.id }}"{% if variant == 'compact' %} aria-label="{{ item.name }}" title="{{ item.name }}"{% endif %}>
     <svg class="social-links__icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false">
@@ -30,4 +32,4 @@
     {%- endif -%}
   </a>
 {%- endfor -%}
-</nav>
+</{{ wrap }}>
