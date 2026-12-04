@@ -8,7 +8,23 @@ is_home: true
 {% assign sorted_games = all_games | sort: "order" %}
 
 <section class="home-showcase fade-in" aria-labelledby="home-showcase-title">
-    <div class="home-showcase__watch" aria-hidden="true"></div>
+    <div class="home-showcase__watch">
+        <div class="home-showcase__dial" aria-hidden="true">
+            <svg class="home-showcase__hands" viewBox="0 0 100 100" width="100" height="100">
+                <line data-watch-hand="hour" x1="50" y1="50" x2="50" y2="28" stroke="#E6E5E0" stroke-width="3.4" stroke-linecap="round" transform="rotate(305 50 50)"/>
+                <line data-watch-hand="minute" x1="50" y1="50" x2="50" y2="17" stroke="#E6E5E0" stroke-width="2.2" stroke-linecap="round" transform="rotate(60 50 50)"/>
+                <line data-watch-hand="second" x1="50" y1="58" x2="50" y2="12" stroke="#46F0D2" stroke-width="0.9" stroke-linecap="round" transform="rotate(220 50 50)"/>
+                <circle cx="50" cy="50" r="2.6" fill="#E6E5E0"/>
+                <circle cx="50" cy="50" r="1.1" fill="#C39AFA"/>
+            </svg>
+        </div>
+        {% if sorted_games.size > 0 %}
+        <a href="#premium" class="home-watch-pill" data-goatcounter-click="hero-watch-play">
+            <span class="home-watch-pill__dot" aria-hidden="true"></span>
+            <span class="home-watch-pill__text">{{ site.data[site.active_lang].strings.watch_play_prompt }}</span>
+        </a>
+        {% endif %}
+    </div>
     <div class="home-showcase__copy">
         <div class="card-label">{{ site.data[site.active_lang].strings.studio_label }}</div>
         <p class="studio-wordmark notranslate" translate="no" aria-label="Wrist &amp; Pocket Studio"><span class="brand-w">W</span><span class="brand-amp">&amp;</span><span class="brand-p">P</span><span class="brand-tail">STUDIO</span></p>
