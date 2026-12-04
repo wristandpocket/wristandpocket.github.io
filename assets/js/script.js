@@ -76,6 +76,37 @@
         dialog.addEventListener('click', function (event) { if (event.target === dialog) dialog.close(); });
         dialog.addEventListener('close', function () { document.body.style.overflow = ''; if (opener) opener.focus(); });
     }
+    // Live local-time hands for the hero watch dial.
+    var hourHand = document.querySelector('[data-watch-hand="hour"]');
+    var minuteHand = document.querySelector('[data-watch-hand="minute"]');
+    var secondHand = document.querySelector('[data-watch-hand="second"]');
+    if (hourHand && minuteHand && secondHand) {
+        var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var rafId = 0;
+        function updateWatch(smooth) {
+            var now = new Date();
+            var s = now.getSeconds() + (smooth ? now.getMilliseconds() / 1000 : 0);
+            var m = now.getMinutes() + s / 60;
+            var h = (now.getHours() % 12) + m / 60;
+            hourHand.setAttribute('transform', 'rotate(' + (h * 30).toFixed(2) + ' 50 50)');
+            minuteHand.setAttribute('transform', 'rotate(' + (m * 6).toFixed(2) + ' 50 50)');
+            secondHand.setAttribute('transform', 'rotate(' + (s * 6).toFixed(2) + ' 50 50)');
+        }
+        function tick() {
+            if (document.hidden) { rafId = 0; return; }
+            updateWatch(true);
+            rafId = window.requestAnimationFrame(tick);
+        }
+        updateWatch(!reduceMotion);
+        if (reduceMotion) {
+            window.setInterval(function () { if (!document.hidden) updateWatch(false); }, 1000);
+        } else {
+            rafId = window.requestAnimationFrame(tick);
+            document.addEventListener('visibilitychange', function () {
+                if (!document.hidden && !rafId) rafId = window.requestAnimationFrame(tick);
+            });
+        }
+    }
     // Update existing registrations to the retirement worker, without enrolling new visitors.
     if ('serviceWorker' in navigator && location.hostname === 'wristandpocket.dev') {
         navigator.serviceWorker.getRegistration('/').then(function (registration) {
