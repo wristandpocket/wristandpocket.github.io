@@ -12,6 +12,7 @@ tags: ["Tools", "Wear OS", "Game Design"]
 author: "ihor"
 seo_type: "BlogPosting"
 image: "/assets/images/tools/wearview-safe-zones.webp"
+og_image: "/assets/images/tools/wearview-safe-zones-og.webp"
 image_alt: "Wear OS 80% 및 90% 원형 세이프 존 링이 표시된 WearView QA 패턴"
 focus_keyword: "Wear OS 세이프 존 AOD OPR"
 archive_note: false

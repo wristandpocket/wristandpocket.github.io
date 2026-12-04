@@ -12,6 +12,7 @@ tags: ["Tools", "Wear OS", "Game Design"]
 author: "ihor"
 seo_type: "BlogPosting"
 image: "/assets/images/tools/wearview-safe-zones.webp"
+og_image: "/assets/images/tools/wearview-safe-zones-og.webp"
 image_alt: "Тестовый шаблон WearView с кольцами безопасных зон 80% и 90% для Wear OS"
 focus_keyword: "безопасные зоны Wear OS AOD OPR"
 archive_note: false
