@@ -18,7 +18,7 @@
             </a>
             <a href="{{ '/tools/wearview/' | relative_url }}" translate="no"{% if page.layout == 'tool' %} aria-current="page"{% endif %}>WearView</a>
 
-            <a href="{{ "/contact/" | relative_url }}" class="nav-contact"{% if nav_path == '/contact/' %} aria-current="page"{% endif %}>{{ site.data.site_copy[site.active_lang].contact }}</a>
+            <a href="{{ "/contact/" | relative_url }}" class="nav-contact"{% if nav_path == '/contact/' %} aria-current="page"{% endif %}><span class="nav-contact__long">{{ site.data.site_copy[site.active_lang].contact }}</span><span class="nav-contact__short">{{ site.data[site.active_lang].strings.nav_contact }}</span></a>
         </div>
 
         <!-- Language Switcher (Polyglot) -->
