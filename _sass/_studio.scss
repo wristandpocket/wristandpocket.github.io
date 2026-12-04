@@ -154,6 +154,74 @@ html[lang="ko"] { word-break: keep-all; overflow-wrap: anywhere; }
 
 .site-footer__disclaimer { opacity: 1; color: $wp-text-secondary; font-size: .8rem; line-height: 1.7; }
 
+/* Social Links */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+}
+
+.social-links--compact {
+  justify-content: center;
+  gap: 8px;
+  margin: 0 0 20px;
+
+  .social-links__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 10px;
+    border: 1px solid var(--wp-border-06);
+    background: rgba(255, 255, 255, 0.02);
+    color: $wp-text-secondary;
+    text-decoration: none;
+    transition: color $t-fast, border-color $t-fast, background $t-fast;
+
+    &:hover {
+      color: $wp-accent;
+      border-color: rgba($wp-accent, 0.35);
+      background: rgba($wp-accent, 0.06);
+    }
+  }
+}
+
+.social-links--chips {
+  margin: 16px 0 24px;
+
+  .social-links__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--wp-border-10);
+    background: $wp-bg-surface-elevated;
+    color: $wp-text-secondary;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color $t-fast, border-color $t-fast, background $t-fast;
+
+    &:hover {
+      color: $wp-text-primary;
+      border-color: rgba($wp-accent, 0.4);
+      background: rgba($wp-accent, 0.06);
+    }
+  }
+}
+
+.social-links__icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  display: block;
+}
+
 /* Tool Pages (WearView) */
 .tool-hero > img { object-fit: cover; background: $wp-bg-sunken; }
 .tool-hero .bio__actions { margin-top: 8px; }
