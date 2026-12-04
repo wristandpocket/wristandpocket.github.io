@@ -8,11 +8,11 @@
 
 ## Architecture & Tech Stack
 
-This repository is the public website for **Wrist & Pocket Studio**, built with **Jekyll 4.3** (Ruby 3.4) and deployed automatically via **GitHub Actions** to `wristandpocket.dev`. It is a static, quadrilingual website supporting **English (`en`), Ukrainian (`uk`), Russian (`ru`), and Korean (`ko`)** with strict 4-locale structural and content parity.
+This repository is the public website for **Wrist & Pocket Studio**, built with **Jekyll 4.3** (Ruby 3.4) and deployed automatically via **GitHub Actions** to `wristandpocket.dev`. It is a static website in five languages: **English (`en`), Ukrainian (`uk`), Polish (`pl`), Russian (`ru`), and Korean (`ko`)**, with strict 5-locale structural and content parity.
 
 ### Core Plugins & Metadata Architecture
-*   **jekyll-polyglot (`= 1.14.0`)** — Generates localized routes (`/` for `en`, `/uk/`, `/ru/`, `/ko/`) from shared permalinks.
-*   **Custom Head & JSON-LD (`_includes/head.html`, `_includes/metadata/json-ld.html`)** — Emits deterministic canonical URLs, 5-link reciprocal `hreflang` sets (`en`, `uk`, `ru`, `ko`, `x-default`), Open Graph / X Cards, and localized Schema.org JSON-LD (`Organization`, `WebSite`, `CollectionPage`, `CreativeWork`, `SoftwareApplication`, `FAQPage`, `BlogPosting`, `BreadcrumbList`).
+*   **jekyll-polyglot (`= 1.14.0`)** — Generates localized routes (`/` for `en`, `/uk/`, `/pl/`, `/ru/`, `/ko/`) from shared permalinks.
+*   **Custom Head & JSON-LD (`_includes/head.html`, `_includes/metadata/json-ld.html`)** — Emits deterministic canonical URLs, 6-link reciprocal `hreflang` sets (`en`, `uk`, `pl`, `ru`, `ko`, `x-default`), Open Graph / X Cards, and localized Schema.org JSON-LD (`Organization`, `WebSite`, `CollectionPage`, `CreativeWork`, `SoftwareApplication`, `FAQPage`, `BlogPosting`, `BreadcrumbList`).
 *   **jekyll-spaceship** — Processes tables, media, MathJax, and Mermaid diagrams in Markdown content.
 *   **jekyll-minifier** — Minifies generated HTML, CSS, and JS in production builds.
 *   **jekyll-feed & jekyll-last-modified-at** — Generates localized Atom feeds and `lastmod` timestamps for `sitemap.xml`.
@@ -29,10 +29,11 @@ This repository is the public website for **Wrist & Pocket Studio**, built with 
 ├── _data/              ← Localization dictionaries and shared structured copy
 │   ├── en/strings.yml  ← English UI strings (default locale)
 │   ├── uk/strings.yml  ← Ukrainian UI strings
+│   ├── pl/strings.yml  ← Polish UI strings
 │   ├── ru/strings.yml  ← Russian UI strings
 │   ├── ko/strings.yml  ← Korean UI strings
-│   ├── site_copy.json  ← Quadrilingual copy for homepage, catalogue, contact, 404, gallery, and WearView card
-│   ├── tag_labels.json ← Quadrilingual topic tag labels for blog cards and filters
+│   ├── site_copy.json  ← Five-language copy for homepage, catalogue, contact, 404, gallery, and WearView card
+│   ├── tag_labels.json ← Five-language topic tag labels for blog cards and filters
 │   ├── locale_codes.json
 │   └── language_names.json
 ├── _includes/          ← Reusable Liquid partials (head, header, footer, game-card, metadata/json-ld)
@@ -56,9 +57,9 @@ This repository is the public website for **Wrist & Pocket Studio**, built with 
 ├── contact.html        ← Contact & support page (/contact/)
 ├── 404.html            ← Custom 404 page (/404.html, noindex, excluded from sitemap)
 ├── index.html          ← Studio homepage (Hero showcase, Featured games, News, WearView tool card, Philosophy, Connect)
-├── privacy-*.md        ← Quadrilingual Privacy Policy (/privacy/, aligned with studio consent baseline)
+├── privacy-*.md        ← Five-language Privacy Policy (/privacy/, aligned with studio consent baseline)
 ├── styles.scss         ← Master SCSS entry point (compiles to /styles.css)
-├── sitemap.xml         ← Quadrilingual XML sitemap with reciprocal xhtml:link hreflang alternates (56 routes)
+├── sitemap.xml         ← Five-language XML sitemap with reciprocal xhtml:link hreflang alternates (65 routes)
 └── robots.txt          ← Crawler directives pointing to https://wristandpocket.dev/sitemap.xml
 ```
 
@@ -98,7 +99,7 @@ On macOS/Linux use `npm run <script>`; on Windows PowerShell use `npm.cmd run <s
 
 | Command | Purpose |
 | --- | --- |
-| `npm run preflight` | Static guard for `robots.txt`, SEO directives, 4-locale `page_id`/`permalink` parity, and game/tool media assets |
+| `npm run preflight` | Static guard for `robots.txt`, SEO directives, 5-locale `page_id`/`permalink` parity, and game/tool media assets |
 | `npm run build` | Production Jekyll build (`JEKYLL_ENV=production`) into `_site/` with UTF-8 encoding enforced |
 | `npm run verify:source-claims` | Regression guard preventing unverified FPS/battery results, OS minimums, or store listing claims |
 | `npm run test:source-claims` | Negative unit tests proving `verify_source_claims.js` rejects unsafe claims |
@@ -106,7 +107,7 @@ On macOS/Linux use `npm run <script>`; on Windows PowerShell use `npm.cmd run <s
 | `npm run verify:html` | HTMLProofer check on `./_site` (ignores `/^\/wearview\//`, which is deployed from a separate repository) |
 | `npm run verify:js` | Verifies `_site/assets/js/script.js` stays under the 20 KB budget (currently ~1.9 KB) |
 | `npm run verify:quality` | Deterministic DOM accessibility gate (landmarks, single H1, heading hierarchy, `img[alt]`, accessible names) |
-| `npm run verify:routes` | Nokogiri audit of all 60 HTML pages (56 indexable routes + 4 localized `404.html`), canonicals, 5-link `hreflang`, JSON-LD, anchors, and `public_routes.json` |
+| `npm run verify:routes` | Nokogiri audit of all 70 HTML pages (65 indexable routes + 5 localized `404.html`), canonicals, 6-link `hreflang`, JSON-LD, anchors, and `public_routes.json` |
 | `npm run test:audit` | Mutation test suite proving `audit_site.rb` catches broken assets, anchors, canonicals, sitemaps, and file leaks |
 | `npm run verify` | Runs the complete 10-step verification pipeline end-to-end |
 | `npm run check:images` | Checks `assets/images/` for WebP/SVG compliance and approved PNG icon exceptions |
