@@ -8,7 +8,7 @@
  *    - _data/<lang>/strings.yml
  *    - _data/<lang>/glossary.yml
  *    - _data/tag_labels.json
- * 2. Zero Ukrainian Cyrillic leaks (є, ї, і, ґ) in en, pl, ru, ko.
+ * 2. Zero Ukrainian Cyrillic leaks (є, ї, і, ґ) in ru; zero general Cyrillic leaks in en, pl, ko.
  */
 
 import fs from 'node:fs';
@@ -18,7 +18,9 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const LANGS = ['en', 'uk', 'ru', 'ko', 'pl'];
 const NON_UK_LANGS = ['en', 'pl', 'ru', 'ko'];
+const NON_CYRILLIC_LANGS = ['en', 'pl', 'ko'];
 const UK_ONLY_RE = /[єіїґЄІЇҐ]/g;
+const CYRILLIC_RE = /[А-Яа-яЁёІіЇїЄєҐґ]/g;
 
 const errors = [];
 
@@ -99,7 +101,14 @@ function checkParity(label, mapByLang) {
   }
 }
 
-function checkNoUkLeaksInText(label, text) {
+function checkCyrillicLeaksInText(label, text, lang) {
+  if (NON_CYRILLIC_LANGS.includes(lang)) {
+    const matches = text.match(CYRILLIC_RE);
+    if (matches) {
+      errors.push(`${label}: Cyrillic character(s) leaked in "${lang}": ${[...new Set(matches)].join(', ')}`);
+    }
+    return;
+  }
   const matches = text.match(UK_ONLY_RE);
   if (matches) {
     errors.push(`${label}: Ukrainian-only Cyrillic character(s) leaked: ${[...new Set(matches)].join(', ')}`);
@@ -111,7 +120,7 @@ const siteCopy = JSON.parse(readUtf8('_data/site_copy.json'));
 checkParity('_data/site_copy.json', siteCopy);
 for (const lang of NON_UK_LANGS) {
   if (siteCopy[lang]) {
-    checkNoUkLeaksInText(`_data/site_copy.json [${lang}]`, JSON.stringify(siteCopy[lang]));
+    checkCyrillicLeaksInText(`_data/site_copy.json [${lang}]`, JSON.stringify(siteCopy[lang]), lang);
   }
 }
 
@@ -119,7 +128,7 @@ const tagLabels = JSON.parse(readUtf8('_data/tag_labels.json'));
 checkParity('_data/tag_labels.json', tagLabels);
 for (const lang of NON_UK_LANGS) {
   if (tagLabels[lang]) {
-    checkNoUkLeaksInText(`_data/tag_labels.json [${lang}]`, JSON.stringify(tagLabels[lang]));
+    checkCyrillicLeaksInText(`_data/tag_labels.json [${lang}]`, JSON.stringify(tagLabels[lang]), lang);
   }
 }
 
@@ -132,8 +141,8 @@ for (const lang of LANGS) {
   stringsByLang[lang] = parseFlatYaml(stringsPath);
   glossaryByLang[lang] = parseGlossaryYaml(glossaryPath);
   if (NON_UK_LANGS.includes(lang)) {
-    checkNoUkLeaksInText(stringsPath, readUtf8(stringsPath));
-    checkNoUkLeaksInText(glossaryPath, readUtf8(glossaryPath));
+    checkCyrillicLeaksInText(stringsPath, readUtf8(stringsPath), lang);
+    checkCyrillicLeaksInText(glossaryPath, readUtf8(glossaryPath), lang);
   }
 }
 checkParity('_data/*/strings.yml', stringsByLang);
@@ -155,7 +164,7 @@ for (const lang of NON_UK_LANGS) {
   ];
   for (const relPath of candidates) {
     if (fs.existsSync(path.join(ROOT, relPath))) {
-      checkNoUkLeaksInText(relPath, readUtf8(relPath));
+      checkCyrillicLeaksInText(relPath, readUtf8(relPath), lang);
     }
   }
 }
@@ -166,4 +175,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`i18n parity check PASSED: ${LANGS.join(', ')} (0 missing/extra keys, 0 Ukrainian Cyrillic leaks).`);
+console.log(`i18n parity check PASSED: ${LANGS.join(', ')} (0 missing/extra keys, 0 Cyrillic leaks).`);

@@ -50,26 +50,27 @@ permalink: /press/
   </div>
 
   <h2>{{ copy.press_colors_heading }}</h2>
+  {% assign strings = site.data[site.active_lang].strings %}
   <div class="press-swatches">
     <div class="press-swatch">
       <span class="press-swatch__chip" style="background:#46F0D2"></span>
-      <div><strong>Teal</strong><code>#46F0D2</code></div>
+      <div><strong>{{ strings.press_color_teal | default: 'Teal' }}</strong><code>#46F0D2</code></div>
     </div>
     <div class="press-swatch">
       <span class="press-swatch__chip" style="background:#C39AFA"></span>
-      <div><strong>Lilac</strong><code>#C39AFA</code></div>
+      <div><strong>{{ strings.press_color_lilac | default: 'Lilac' }}</strong><code>#C39AFA</code></div>
     </div>
     <div class="press-swatch">
       <span class="press-swatch__chip" style="background:#E6E5E0"></span>
-      <div><strong>Bone</strong><code>#E6E5E0</code></div>
+      <div><strong>{{ strings.press_color_bone | default: 'Bone' }}</strong><code>#E6E5E0</code></div>
     </div>
     <div class="press-swatch">
       <span class="press-swatch__chip" style="background:#0C1016"></span>
-      <div><strong>Ink</strong><code>#0C1016</code></div>
+      <div><strong>{{ strings.press_color_ink | default: 'Ink' }}</strong><code>#0C1016</code></div>
     </div>
     <div class="press-swatch">
       <span class="press-swatch__chip" style="background:#111923"></span>
-      <div><strong>Surface</strong><code>#111923</code></div>
+      <div><strong>{{ strings.press_color_surface | default: 'Surface' }}</strong><code>#111923</code></div>
     </div>
   </div>
   <p>{{ copy.press_fonts_note }}</p>
