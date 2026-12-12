@@ -1,0 +1,31 @@
+---
+layout: default
+title_key: tester_title
+description_key: tester_lead
+copy_metadata: true
+meta_description_key: tester_meta
+permalink: /games/cyberpunk-3d/test/
+page_id: "game-cyberpunk-3d-test"
+---
+{% assign copy = site.data.site_copy[site.active_lang] %}
+<article class="prose-page">
+  <p class="game-back-link"><a class="btn-back" href="{{ '/games/cyberpunk-3d/' | relative_url }}">&larr; Cyberpunk 3D</a></p>
+  <p class="card-label">Wrist &amp; Pocket Studio</p>
+  <h1>{{ copy.tester_title }}</h1>
+  <p>{{ copy.tester_lead }}</p>
+  <h2>{{ copy.tester_steps_heading }}</h2>
+  <ol>
+    <li><p>{{ copy.tester_step1 }}</p><p><a class="bio__cta bio__cta--primary" href="https://groups.google.com/g/wrist--pocket-beta-testers" target="_blank" rel="noopener noreferrer" data-goatcounter-click="tester-cyberpunk-3d-group">{{ copy.tester_step1_cta }} &rarr;</a></p></li>
+    <li><p>{{ copy.tester_step2 }}</p><p><a class="bio__cta bio__cta--primary" href="https://play.google.com/apps/testing/com.WristAndPocket.CyberBenchmark" target="_blank" rel="noopener noreferrer" data-goatcounter-click="tester-cyberpunk-3d-optin">{{ copy.tester_step2_cta }} &rarr;</a></p></li>
+    <li><p>{{ copy.tester_step3 }}</p></li>
+  </ol>
+  <h2>{{ copy.tester_check_heading }}</h2>
+  <ul>{% for item in copy.tester_checks %}<li>{{ item }}</li>{% endfor %}</ul>
+  <p>{{ copy.tester_stay }}</p>
+  <h2>{{ copy.tester_feedback_heading }}</h2>
+  <p>{{ copy.tester_feedback }}</p>
+  <p><a href="https://discord.gg/6vzt33SX9D" target="_blank" rel="noopener noreferrer" data-goatcounter-click="tester-cyberpunk-3d-discord">{{ copy.tester_discord_cta }} &rarr;</a></p>
+</article>
+
+{% assign ld_name = copy.tester_title %}{% assign ld_desc = copy.tester_meta %}
+{% include metadata/json-ld.html type="WebPage" name=ld_name description=ld_desc %}
