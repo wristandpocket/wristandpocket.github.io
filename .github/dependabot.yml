@@ -4,7 +4,14 @@ updates:
     directory: /
     schedule:
       interval: weekly
-    open-pull-requests-limit: 5
+      day: monday
+      time: "08:00"
+      timezone: Europe/Kyiv
+    groups:
+      actions-updates:
+        patterns:
+          - "*"
+    open-pull-requests-limit: 3
     labels:
       - dependencies
       - github-actions
@@ -12,8 +19,16 @@ updates:
   - package-ecosystem: bundler
     directory: /
     schedule:
-      interval: monthly
-    open-pull-requests-limit: 3
+      interval: weekly
+      day: monday
+      time: "08:00"
+      timezone: Europe/Kyiv
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+    open-pull-requests-limit: 5
     labels:
       - dependencies
       - bundler
