@@ -50,7 +50,8 @@ This repository is the public website for **Wrist & Pocket Studio**, built with 
 ├── games/
 │   ├── index.html      ← Wear OS games catalogue (/games/)
 │   ├── cyberpunk-3d-*.md
-│   └── feed-me-loser-*.md
+│   ├── feed-me-loser-*.md
+│   └── kingdom-click-*.md   ← Kingdom Click early-alpha page (codename PocketGame, live since 2026-12-12)
 ├── tools/
 │   └── wearview-*.md   ← WearView 3D watch screen preview landing pages (/tools/wearview/)
 ├── scripts/            ← Route audit (audit_site.rb), source-claim guard (verify_source_claims.js), 320px CDP check
