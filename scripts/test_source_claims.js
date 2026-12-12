@@ -36,6 +36,21 @@ function run() {
       content: 'answer: "Cyberpunk 3D supports smartwatches running Wear OS 3 or newer."\n'
     },
     {
+      name: 'external test_url in front matter',
+      file: 'games/cyberpunk-3d-en.md',
+      content: '---\ntest_url: "https://play.google.com/apps/testing/com.WristAndPocket.CyberBenchmark"\n---\n'
+    },
+    {
+      name: 'unapproved Play test link',
+      file: '_site/games/cyberpunk-3d/test/index.html',
+      content: '<a href="https://play.google.com/apps/testing/com.example.other">Join</a>\n'
+    },
+    {
+      name: 'approved test link with an extra path',
+      file: '_site/games/cyberpunk-3d/test/index.html',
+      content: '<a href="https://play.google.com/apps/testing/com.WristAndPocket.CyberBenchmark.evil">Join</a>\n'
+    },
+    {
       name: 'generated store URL',
       file: '_site/games/cyberpunk-3d/index.html',
       content: '<a href="https://play.google.com/store/apps/details?id=example">Install Cyberpunk 3D</a>\n'
@@ -56,13 +71,15 @@ function run() {
 
   fs.rmSync(temp, { recursive: true, force: true });
   fs.mkdirSync(temp, { recursive: true });
+  write('games/cyberpunk-3d-en.md', '---\ntest_url: "/games/cyberpunk-3d/test/"\n---\n');
+  write('_site/games/cyberpunk-3d/test/index.html', '<a href="https://play.google.com/apps/testing/com.WristAndPocket.CyberBenchmark" target="_blank">Open the Google Play test page</a>\n');
   write('_posts/technical-note-en.md', 'This neutral article discusses GPU rendering performance, thermal behavior and frame-stutter frequency as possible experiment dimensions, not published results. A browser API can support smartwatches; that is not a product compatibility statement. Wear OS 3+ may appear in a standards discussion without describing a supported product.\n');
   const neutral = cp.spawnSync(process.execPath, [guard, '--root', temp], {
     cwd: ROOT,
     encoding: 'utf8'
   });
   if (neutral.status !== 0) throw new Error(`Guard blocked neutral technical discussion.\n${neutral.stdout}${neutral.stderr}`);
-  console.log('PASS: guard allows neutral technical discussion');
+  console.log('PASS: guard allows neutral technical discussion, an on-site tester page and the approved test link');
 }
 
 try {

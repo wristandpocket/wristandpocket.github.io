@@ -11,7 +11,8 @@ game_icon: "/assets/images/icons/game-cyberpunk.png"
 description: "네온 도시를 배경으로 한 Wear OS용 3D 게임. 스튜디오의 파일럿 프로젝트이며 현재 테스트 중입니다."
 seo_description: "Cyberpunk 3D는 네온 도시를 배경으로 한 실시간 3D Wear OS 게임으로, 스튜디오의 파일럿 프로젝트이며 현재 테스트 중입니다. 공개 다운로드는 아직 제공되지 않습니다."
 order: 1
-tester_cta: false
+tester_cta: true
+test_url: "/games/cyberpunk-3d/test/"
 page_id: "game-cyberpunk-3d"
 permalink: /games/cyberpunk-3d/
 lang: ko
@@ -48,7 +49,7 @@ faq:
   - question: "어떤 스마트워치가 Cyberpunk 3D와 호환되나요?"
     answer: "Wear OS를 목표 플랫폼으로 합니다. 공개 출시를 위한 최소 OS 버전과 테스트된 시계 모델은 아직 확인되지 않았습니다."
   - question: "스마트워치에 Cyberpunk 3D를 어떻게 설치하나요?"
-    answer: "Cyberpunk 3D는 현재 테스트 중이며 공개 다운로드를 제공하지 않습니다. 출시일과 스토어 링크는 아직 발표되지 않았습니다. 향후 소식은 Wrist & Pocket Studio에서 확인해 주세요."
+    answer: "Cyberpunk 3D는 현재 비공개 테스트 중이며 아직 공개 다운로드를 제공하지 않습니다. 이 페이지 상단의 ‘베타 테스터 신청하기’ 버튼으로 세 단계 만에 무료 테스트에 참여할 수 있습니다."
 ---
 
 Cyberpunk 3D는 Wear OS SDK를 위한 스튜디오의 파일럿 프로젝트입니다. 시계 크기의 화면에서 즐기는 실시간 3D 게임이며, 배경은 네온 도시입니다. 현재 활발히 개발 중이고 테스트 단계에 있으며, 곧 테스트 단계를 마칠 예정입니다.

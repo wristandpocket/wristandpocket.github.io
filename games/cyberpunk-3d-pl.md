@@ -11,7 +11,8 @@ game_icon: "/assets/images/icons/game-cyberpunk.png"
 description: "Gra 3D na Wear OS osadzona w neonowym mieście. Pilotażowy projekt studia, obecnie w fazie testów."
 seo_description: "Cyberpunk 3D to gra 3D na Wear OS w neonowym mieście — pilotażowy projekt studia w fazie testów. Publiczne pobieranie nie jest jeszcze dostępne."
 order: 1
-tester_cta: false
+tester_cta: true
+test_url: "/games/cyberpunk-3d/test/"
 page_id: "game-cyberpunk-3d"
 permalink: /games/cyberpunk-3d/
 lang: pl
@@ -48,7 +49,7 @@ faq:
   - question: "Jakie smartwatche są kompatybilne z Cyberpunk 3D?"
     answer: "Docelową platformą jest Wear OS. Minimalna wersja systemu oraz lista przetestowanych modeli zegarków do wydania publicznego nie zostały jeszcze potwierdzone."
   - question: "Jak mogę pobrać Cyberpunk 3D na swój smartwatch?"
-    answer: "Cyberpunk 3D jest wciąż w fazie testów i nie jest publicznie dostępny. Nie ogłoszono jeszcze daty premiery ani linku do sklepu. Śledź Wrist & Pocket Studio, aby być na bieżąco."
+    answer: "Cyberpunk 3D jest w zamkniętych testach i nie jest jeszcze publicznie dostępny. Do bezpłatnego testu możesz dołączyć w trzech krokach przyciskiem „Zostań beta-testerem” na górze tej strony."
 ---
 
 Cyberpunk 3D to pilotażowy projekt studia dla naszego Wear OS SDK. Jest to gra 3D czasu rzeczywistego osadzona w neonowym mieście na ekranie wielkości zegarka. Projekt jest aktywnie rozwijany oraz testowany i wkrótce wyjdzie z fazy testów.
