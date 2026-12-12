@@ -19,6 +19,18 @@ const rootIndex = args.indexOf('--root');
 const ROOT = path.resolve(rootIndex >= 0 && args[rootIndex + 1] ? args[rootIndex + 1] : process.cwd());
 const failures = [];
 const PRODUCT_NAME = '(?:cyberpunk\\s*3d|feed\\s*me[, ]+loser)';
+// Owner-approved closed-test opt-in links (owner decision 2026-12-12). Only these exact URLs are
+// allowed; any other Play/App Store link still fails the store/test listing rule.
+const OWNER_APPROVED_TEST_LINKS = [
+  'https://play.google.com/apps/testing/com.WristAndPocket.CyberBenchmark'
+];
+
+function withoutApprovedTestLinks(line) {
+  return OWNER_APPROVED_TEST_LINKS.reduce(
+    (text, url) => text.split(new RegExp(`${url.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?=["'<\\s)]|$)`, 'g')).join(''),
+    line
+  );
+}
 
 function walk(dir) {
   if (!fs.existsSync(dir)) return [];
@@ -87,7 +99,9 @@ const rules = [
   {
     label: 'unverified store/test listing',
     patterns: [
-      /^\s*(?:play_store_url|store_url|download_url|test_url)\s*:\s*\S+/im,
+      /^\s*(?:play_store_url|store_url|download_url)\s*:\s*\S+/im,
+      // test_url may point only to an on-site tester page (a path starting with one "/").
+      /^\s*test_url\s*:\s*(?!["']?\/(?!\/))\S+/im,
       /https?:\/\/(?:play\.google\.com|apps\.apple\.com)\//i,
       /\b(?:cyberpunk 3d|feed me[, ]+loser)\b[^.!?\n]{0,140}\b(?:available|downloadable|released|published|listed|coming soon)\b[^.!?\n]{0,140}\b(?:play store|google play|app store|store listing)\b/i,
       /\b(?:play store|google play|app store|store listing)\b[^.!?\n]{0,140}\b(?:cyberpunk 3d|feed me[, ]+loser)\b[^.!?\n]{0,140}\b(?:available|downloadable|released|published|listed|coming soon)\b/i
@@ -101,7 +115,8 @@ function inspect(file) {
   lines.forEach((line, index) => {
     for (const rule of rules) {
       if (rule.label === 'unconfirmed device minimum or support matrix' && line.includes('?')) continue;
-      const pattern = rule.patterns.find(candidate => candidate.test(line));
+      const subject = rule.label === 'unverified store/test listing' ? withoutApprovedTestLinks(line) : line;
+      const pattern = rule.patterns.find(candidate => candidate.test(subject));
       if (pattern) {
         failures.push(`${relative(file)}:${index + 1}: ${rule.label}`);
         break;

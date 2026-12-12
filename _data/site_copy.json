@@ -88,7 +88,26 @@
       "Use the on-light version on white or light backgrounds.",
       "Do not recolour, rotate, stretch, add shadows or raise the ampersand."
     ],
-    "press_links_heading": "Official channels & contact"
+    "press_links_heading": "Official channels & contact",
+    "tester_title": "Test Cyberpunk 3D on your watch",
+    "tester_lead": "Cyberpunk 3D is in closed testing on Google Play. Join in three steps, play it on your Wear OS watch and help shape the game before it goes public. The test is free.",
+    "tester_meta": "Join the free closed test of Cyberpunk 3D, a real-time 3D game for Wear OS watches: three steps to join, what to check and how to send feedback.",
+    "tester_steps_heading": "How to join",
+    "tester_step1": "Join the Wrist & Pocket Beta Testers Google group with the Google account you use on your watch.",
+    "tester_step1_cta": "Open the Google group",
+    "tester_step2": "Open the test page on Google Play with the same account and accept the invitation to become a tester.",
+    "tester_step2_cta": "Open the Google Play test page",
+    "tester_step3": "Install Cyberpunk 3D on your watch from Google Play. After you join, the install button can take a few minutes to appear.",
+    "tester_check_heading": "What to check",
+    "tester_checks": [
+      "How smooth the game feels on your watch.",
+      "Whether the text is easy to read on a round screen.",
+      "Whether the bezel or crown controls feel natural."
+    ],
+    "tester_stay": "Please keep the game installed for 14 days and open it a few times, not just once. Google lets a new studio release a game to everyone only after testers have stayed in the test for 14 days.",
+    "tester_feedback_heading": "How to send feedback",
+    "tester_feedback": "Write in the studio Discord and mention your watch model, or send private feedback from the game's Google Play page. Every update lists what changed thanks to testers.",
+    "tester_discord_cta": "Join the Discord"
   },
   "uk": {
     "hero": "Маленький екран. Власний світ.",
@@ -180,7 +199,26 @@
       "На світлому або білому фоні використовуйте версію для світлого фону.",
       "Не змінюйте кольори, не повертайте, не розтягуйте, не додавайте тіні та не піднімайте амперсанд."
     ],
-    "press_links_heading": "Офіційні канали й контакти"
+    "press_links_heading": "Офіційні канали й контакти",
+    "tester_title": "Протестуйте Cyberpunk 3D на своєму годиннику",
+    "tester_lead": "Cyberpunk 3D проходить закрите тестування в Google Play. Приєднайтеся за три кроки, пограйте на годиннику з Wear OS і допоможіть зробити гру кращою до публічного випуску. Тест безкоштовний.",
+    "tester_meta": "Приєднайтеся до безкоштовного закритого тесту Cyberpunk 3D, 3D-гри в реальному часі для годинників на Wear OS: три кроки, що перевірити і як надіслати відгук.",
+    "tester_steps_heading": "Як приєднатися",
+    "tester_step1": "Вступіть у Google-групу Wrist & Pocket Beta Testers з тим акаунтом Google, який використовуєте на годиннику.",
+    "tester_step1_cta": "Відкрити Google-групу",
+    "tester_step2": "Відкрийте сторінку тесту в Google Play з тим самим акаунтом і прийміть запрошення стати тестувальником.",
+    "tester_step2_cta": "Відкрити сторінку тесту в Google Play",
+    "tester_step3": "Встановіть Cyberpunk 3D на годинник із Google Play. Після вступу кнопка встановлення може з’явитися за кілька хвилин.",
+    "tester_check_heading": "Що перевірити",
+    "tester_checks": [
+      "Наскільки плавно гра працює на вашому годиннику.",
+      "Чи легко читати текст на круглому екрані.",
+      "Чи зручно керувати безелем або коронкою."
+    ],
+    "tester_stay": "Будь ласка, тримайте гру встановленою 14 днів і відкривайте її кілька разів, а не один. Google дозволяє новій студії випустити гру для всіх лише після того, як тестувальники пробудуть у тесті 14 днів.",
+    "tester_feedback_heading": "Як надіслати відгук",
+    "tester_feedback": "Напишіть у Discord студії й вкажіть модель годинника або надішліть приватний відгук зі сторінки гри в Google Play. У кожному оновленні буде список змін, зроблених завдяки тестувальникам.",
+    "tester_discord_cta": "Приєднатися до Discord"
   },
   "ru": {
     "hero": "Маленький экран. Свой мир.",
@@ -272,7 +310,26 @@
       "На белом или светлом фоне используйте версию для светлого фона.",
       "Не меняйте цвета, не поворачивайте, не растягивайте, не добавляйте тени и не поднимайте амперсанд."
     ],
-    "press_links_heading": "Официальные каналы и контакты"
+    "press_links_heading": "Официальные каналы и контакты",
+    "tester_title": "Протестируйте Cyberpunk 3D на своих часах",
+    "tester_lead": "Cyberpunk 3D проходит закрытое тестирование в Google Play. Присоединяйтесь за три шага, поиграйте на часах с Wear OS и помогите улучшить игру до публичного выпуска. Тест бесплатный.",
+    "tester_meta": "Присоединяйтесь к бесплатному закрытому тесту Cyberpunk 3D, 3D-игры в реальном времени для часов на Wear OS: три шага, что проверить и как отправить отзыв.",
+    "tester_steps_heading": "Как присоединиться",
+    "tester_step1": "Вступите в Google-группу Wrist & Pocket Beta Testers с тем аккаунтом Google, который используете на часах.",
+    "tester_step1_cta": "Открыть Google-группу",
+    "tester_step2": "Откройте страницу теста в Google Play с тем же аккаунтом и примите приглашение стать тестировщиком.",
+    "tester_step2_cta": "Открыть страницу теста в Google Play",
+    "tester_step3": "Установите Cyberpunk 3D на часы из Google Play. После вступления кнопка установки может появиться через несколько минут.",
+    "tester_check_heading": "Что проверить",
+    "tester_checks": [
+      "Насколько плавно игра работает на ваших часах.",
+      "Легко ли читать текст на круглом экране.",
+      "Удобно ли управлять безелем или колёсиком."
+    ],
+    "tester_stay": "Пожалуйста, держите игру установленной 14 дней и открывайте её несколько раз, а не один. Google разрешает новой студии выпустить игру для всех только после того, как тестировщики пробудут в тесте 14 дней.",
+    "tester_feedback_heading": "Как отправить отзыв",
+    "tester_feedback": "Напишите в Discord студии и укажите модель часов или отправьте приватный отзыв со страницы игры в Google Play. В каждом обновлении будет список изменений, сделанных благодаря тестировщикам.",
+    "tester_discord_cta": "Присоединиться к Discord"
   },
   "ko": {
     "hero": "작은 화면. 우리만의 세계.",
@@ -364,7 +421,26 @@
       "흰색이나 밝은 배경에는 밝은 배경용 버전을 사용하세요.",
       "색상을 바꾸거나 회전, 왜곡, 그림자 추가, 앰퍼샌드 위치 변경을 하지 마세요."
     ],
-    "press_links_heading": "공식 채널 및 문의"
+    "press_links_heading": "공식 채널 및 문의",
+    "tester_title": "내 워치에서 Cyberpunk 3D 테스트하기",
+    "tester_lead": "Cyberpunk 3D는 Google Play에서 비공개 테스트 중입니다. 세 단계로 참여해 Wear OS 워치에서 플레이하고, 공개 출시 전에 게임을 함께 다듬어 주세요. 테스트는 무료입니다.",
+    "tester_meta": "Wear OS 워치용 실시간 3D 게임 Cyberpunk 3D의 무료 비공개 테스트에 참여하세요. 참여 방법 세 단계, 확인할 점, 피드백 보내는 방법을 안내합니다.",
+    "tester_steps_heading": "참여 방법",
+    "tester_step1": "워치에서 사용하는 Google 계정으로 Wrist & Pocket Beta Testers Google 그룹에 가입하세요.",
+    "tester_step1_cta": "Google 그룹 열기",
+    "tester_step2": "같은 계정으로 Google Play 테스트 페이지를 열고 테스터 초대를 수락하세요.",
+    "tester_step2_cta": "Google Play 테스트 페이지 열기",
+    "tester_step3": "Google Play에서 워치에 Cyberpunk 3D를 설치하세요. 참여 후 설치 버튼이 나타나기까지 몇 분 걸릴 수 있습니다.",
+    "tester_check_heading": "확인할 점",
+    "tester_checks": [
+      "게임이 내 워치에서 얼마나 부드럽게 느껴지는지.",
+      "원형 화면에서 글자를 읽기 쉬운지.",
+      "베젤이나 크라운 조작이 자연스러운지."
+    ],
+    "tester_stay": "14일 동안 게임을 삭제하지 말고 한 번이 아니라 여러 번 실행해 주세요. Google은 테스터가 14일 동안 테스트에 남아 있어야 새 스튜디오가 게임을 모두에게 출시할 수 있도록 합니다.",
+    "tester_feedback_heading": "피드백 보내는 방법",
+    "tester_feedback": "스튜디오 Discord에 워치 모델과 함께 글을 남기거나 Google Play의 게임 페이지에서 비공개 피드백을 보내 주세요. 업데이트마다 테스터 덕분에 바뀐 점을 정리합니다.",
+    "tester_discord_cta": "Discord 참여하기"
   },
   "pl": {
     "hero": "Małe ekrany. Prawdziwe światy.",
@@ -455,6 +531,25 @@
       "Na białym lub jasnym tle stosuj wersję na jasne tło.",
       "Nie zmieniaj kolorów, nie obracaj, nie rozciągaj, nie dodawaj cieni i nie unoś ampersandu."
     ],
-    "press_links_heading": "Oficjalne kanały i kontakt"
+    "press_links_heading": "Oficjalne kanały i kontakt",
+    "tester_title": "Przetestuj Cyberpunk 3D na swoim zegarku",
+    "tester_lead": "Cyberpunk 3D jest w zamkniętych testach w Google Play. Dołącz w trzech krokach, zagraj na zegarku z Wear OS i pomóż ulepszyć grę przed publiczną premierą. Test jest bezpłatny.",
+    "tester_meta": "Dołącz do bezpłatnego zamkniętego testu Cyberpunk 3D, gry 3D w czasie rzeczywistym na zegarki z Wear OS: trzy kroki, co sprawdzić i jak wysłać opinię.",
+    "tester_steps_heading": "Jak dołączyć",
+    "tester_step1": "Dołącz do grupy Google Wrist & Pocket Beta Testers kontem Google, którego używasz na zegarku.",
+    "tester_step1_cta": "Otwórz grupę Google",
+    "tester_step2": "Otwórz stronę testu w Google Play tym samym kontem i przyjmij zaproszenie do testów.",
+    "tester_step2_cta": "Otwórz stronę testu w Google Play",
+    "tester_step3": "Zainstaluj Cyberpunk 3D na zegarku z Google Play. Po dołączeniu przycisk instalacji może pojawić się dopiero po kilku minutach.",
+    "tester_check_heading": "Co sprawdzić",
+    "tester_checks": [
+      "Jak płynnie gra działa na Twoim zegarku.",
+      "Czy tekst jest czytelny na okrągłym ekranie.",
+      "Czy sterowanie pierścieniem lub koronką jest wygodne."
+    ],
+    "tester_stay": "Prosimy, nie odinstalowuj gry przez 14 dni i otwórz ją kilka razy, a nie tylko raz. Google pozwala nowemu studiu wydać grę dla wszystkich dopiero wtedy, gdy testerzy pozostaną w teście przez 14 dni.",
+    "tester_feedback_heading": "Jak wysłać opinię",
+    "tester_feedback": "Napisz na Discordzie studia i podaj model zegarka albo wyślij prywatną opinię ze strony gry w Google Play. Każda aktualizacja wymieni zmiany wprowadzone dzięki testerom.",
+    "tester_discord_cta": "Dołącz do Discorda"
   }
 }
