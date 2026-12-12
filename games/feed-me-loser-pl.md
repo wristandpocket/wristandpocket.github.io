@@ -10,7 +10,7 @@ thumbnail: "/assets/images/games/feedmeloser-screen2-thumb.webp"
 game_icon: "/assets/images/icons/game-pet.png"
 description: "Koncepcja wirtualnego zwierzaka na Wear OS: opiekuj się wymagającym małym potworkiem."
 seo_description: "Feed Me, Loser! to satyryczny wirtualny zwierzak na Wear OS: karm i opiekuj się wymagającym potworkiem. Projekt w trybie wsparcia archiwalnego."
-order: 2
+order: 3
 tester_cta: false
 page_id: "game-feed-me-loser"
 permalink: /games/feed-me-loser/
