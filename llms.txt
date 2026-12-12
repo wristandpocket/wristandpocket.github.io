@@ -7,6 +7,7 @@
 - [Home](https://wristandpocket.dev/): Studio overview, mission, and featured projects.
 - [Contact](https://wristandpocket.dev/contact/): Get in touch with Wrist & Pocket Studio.
 - [Privacy Policy](https://wristandpocket.dev/privacy/): Privacy policy for studio apps and games.
+- [Press & Brand Kit](https://wristandpocket.dev/press/): Official logos, colours, typography and a short studio summary.
 
 ## Tools
 
@@ -22,3 +23,12 @@
 ## Devlog
 
 - [Studio Devlog](https://wristandpocket.dev/blog/): Engineering notes, release updates, and Wear OS development articles.
+- [Wear OS safe zones, 14 mm touch targets and AOD OPR](https://wristandpocket.dev/blog/wearos-safe-zones-aod-opr-ergonomics/): Practical ergonomics checklist for round watch screens, checked in WearView.
+- [Why I stopped trusting screenshots of my Wear OS games](https://wristandpocket.dev/blog/stop-trusting-wear-os-screenshots/): Why a monitor screenshot misleads, and how WearView shows a watch screen at real size.
+- [What makes a good Wear OS game?](https://wristandpocket.dev/blog/what-makes-good-wear-os-game/): Design note on short sessions, round screens, rotary input, battery and haptics.
+- [Feed Me, Loser! first playable pet loop](https://wristandpocket.dev/blog/feed-me-loser-first-playable-pet-loop/): Archived devlog about the first playable virtual pet loop.
+- [Cyberpunk 3D testing announcement](https://wristandpocket.dev/blog/cyberpunk-announcement/): Archived May 2026 testing announcement.
+
+## Languages
+
+Every studio page and devlog post above, except the WearView web app, is also available in Ukrainian (/uk/), Polish (/pl/), Russian (/ru/) and Korean (/ko/) under the same path.
