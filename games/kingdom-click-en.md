@@ -1,15 +1,15 @@
 ---
 layout: game
 title: "Kingdom Click"
-seo_title: "Kingdom Click — Wear OS Idle Kingdom Builder"
+seo_title: "Kingdom Click — Wear OS idle kingdom builder in development"
 badge: "Idle Kingdom Builder"
-status_label: "In development, closed test planned"
+status_label: "Early alpha, in development"
 banner: "/assets/images/games/kingdomclick-banner.webp"
 image: "/assets/images/games/kingdomclick-og.webp"
-thumbnail: "/assets/images/games/kingdomclick-screen2-thumb.webp"
+thumbnail: "/assets/images/games/kingdomclick-card.webp"
 game_icon: "/assets/images/icons/game-kingdom.png"
-description: "A medieval kingdom that lives on your wrist: tap, build and grow a town of up to 200 citizens."
-seo_description: "Kingdom Click: Pocket Idle Clicker is a medieval idle kingdom builder for Wear OS. Tap, build 8 buildings, open 4 regions and grow up to 200 citizens. In development."
+description: "We are making Kingdom Click, a medieval idle kingdom builder for Wear OS. It is in early alpha and still being made."
+seo_description: "Kingdom Click is a medieval idle kingdom builder that Wrist & Pocket Studio is making for Wear OS smartwatches. It is in early alpha and still being made."
 order: 2
 tester_cta: false
 page_id: "game-kingdom-click"
@@ -17,57 +17,29 @@ permalink: /games/kingdom-click/
 lang: en
 specs:
   platform: "Wear OS (target)"
-  engine: "Unity 6 (6000.6.5f1, URP)"
-  performance: "30 FPS play target, 1 FPS always-on target"
-  rotary: "Rotary scrolls menus and quests"
-  status: "In development, closed test planned"
+  engine: "Unity 6"
+  performance: "Details later"
+  rotary: "Details later"
+  status: "Early alpha, in development"
 screenshots:
   - type: image
-    thumb: "/assets/images/games/kingdomclick-screen1-thumb.webp"
-    full: "/assets/images/games/kingdomclick-screen1-full.webp"
-  - type: image
-    thumb: "/assets/images/games/kingdomclick-screen2-thumb.webp"
-    full: "/assets/images/games/kingdomclick-screen2-full.webp"
+    thumb: "/assets/images/games/kingdomclick-card.webp"
+    full: "/assets/images/games/kingdomclick-card.webp"
 faq:
   - question: "What is Kingdom Click?"
-    answer: "Kingdom Click: Pocket Idle Clicker is a medieval idle kingdom builder made for round smartwatch screens. You tap for gold, unlock and upgrade buildings, open new regions and grow a town of up to 200 citizens. Its internal codename at Wrist & Pocket Studio is PocketGame."
-  - question: "Is there an idle clicker game for Wear OS?"
-    answer: "Kingdom Click is an idle clicker in development for Wear OS. It is designed for short sessions on the wrist, and the town keeps earning while you are away."
-  - question: "Does Kingdom Click have ads?"
-    answer: "No ads are planned. The price and how the game will be sold have not been announced yet."
-  - question: "When can I play Kingdom Click?"
-    answer: "There is no public download yet. Version 0.1.0 is being prepared for a closed test. No release date has been announced. Join the studio Discord or follow Wrist & Pocket Studio to hear when testing opens."
-  - question: "What smartwatches can play Kingdom Click?"
-    answer: "Wear OS is the intended platform. The minimum OS version and tested watch models for a public release have not been confirmed yet."
+    answer: "Kingdom Click is a medieval idle kingdom builder that Wrist & Pocket Studio is making for Wear OS. Its internal codename is PocketGame."
+  - question: "When can I play it?"
+    answer: "Not yet. The game is in early alpha, and we are still building it. It needs more time before anyone can play it."
 ---
 
-Kingdom Click is a medieval kingdom that lives on your wrist. Raise your arm, tap, build, and lower it again. Your town keeps working while you walk, work and sleep, and greets you with what it earned while you were away.
+We are making **Kingdom Click**: a medieval idle kingdom builder for the round screen on your wrist.
 
-## A kingdom in a few taps
+Raise your wrist, tap, build, and lower it again. Your town keeps growing while you get on with your day.
 
-- **Tap for gold.** Every tap earns gold, and workshop upgrades make each tap stronger.
-- **From a lone fort to a Colosseum.** Unlock and upgrade 8 buildings, from a small fort and a tavern to a royal farm and a Colosseum.
-- **Four regions.** Open new land across the map and make room for more people.
-- **Up to 200 citizens.** Villagers walk the streets, and every one of them adds to your income.
-- **Ships, relics and quests.** Send expeditions from the Fishing Dock, collect permanent Royal Relics, finish chained quests and catch gifts.
-- **It works while you are away.** Offline income keeps flowing for up to 8 hours.
+The game is in early alpha. We are still building it, and it needs time to grow before anyone can play it. It is coming.
 
-## Built for the wrist
+## Follow along
 
-A session is a raised wrist: a few quick taps, one upgrade, and you are done. Controls are large single taps inside a round layout, and the rotary bezel scrolls the menus and the quest list. The game aims for 30 FPS while you play and 1 FPS on the always-on screen to save battery. These are design targets; we have not published device results yet. Analytics stay off until you allow them.
-
-## Where the game is now
-
-Kingdom Click started in 2023 as a browser pre-alpha. The idea was simple: a watch game you can get hooked on for twenty minutes, not another two-button toy. Since then it has moved to Unity 6 and the studio's own Wear OS Core SDK, with a new wooden interface, a rebuilt economy and text in 15 languages. Version 0.1.0 is being prepared for a closed test.
-
-The screenshots below come from the 2023 pre-alpha. The watch version looks different, and new media will arrive with the closed test.
-
-## Play it first
-
-Public download is not available yet. If you have a Wear OS watch and want to be among the first players, join the [Wrist & Pocket Discord](https://discord.gg/6vzt33SX9D) or [write to the studio](/contact/).
-
-## Compatibility
-
-Wear OS is the intended platform. Minimum OS requirements and tested watch models have not been confirmed for a public release.
+Join the [Wrist & Pocket Discord](https://discord.gg/6vzt33SX9D) to hear first when there is news.
 
 [Development notes](/blog/) · [Contact & support](/contact/)

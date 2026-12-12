@@ -17,7 +17,7 @@
 
 - [Games Catalog](https://wristandpocket.dev/games/): All games developed by Wrist & Pocket Studio.
 - [Cyberpunk 3D](https://wristandpocket.dev/games/cyberpunk-3d/): Real-time 3D Wear OS game set in a neon city (pilot project, in testing).
-- [Kingdom Click](https://wristandpocket.dev/games/kingdom-click/): Medieval idle kingdom builder for Wear OS (in development, closed test planned).
+- [Kingdom Click](https://wristandpocket.dev/games/kingdom-click/): Medieval idle kingdom builder for Wear OS (early alpha, in development).
 - [Feed Me, Loser!](https://wristandpocket.dev/games/feed-me-loser/): Satirical virtual pet concept for Wear OS (legacy maintenance).
 
 ## Devlog
