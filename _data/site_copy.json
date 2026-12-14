@@ -1,7 +1,7 @@
 {
   "en": {
     "hero": "Small screens. Real worlds.",
-    "intro": "Games and experiments for Wear OS. Meet a demanding virtual pet and explore a neon city, through actual project screenshots and development notes.",
+    "intro": "Games and tools for Wear OS: a 3D neon-city game in testing, a medieval idle kingdom builder in development and WearView, a free watch screen preview tool.",
     "projects": "Explore the projects",
     "about": "Designed around the wrist",
     "about_text": "We explore what makes a small screen worth playing on: clear actions, short sessions and a character of its own.",
@@ -92,7 +92,7 @@
   },
   "uk": {
     "hero": "Маленький екран. Власний світ.",
-    "intro": "Ігри й експерименти для Wear OS. Познайомтеся з вередливим вихованцем і неоновим містом — через справжні скриншоти проєктів та нотатки про розробку.",
+    "intro": "Ігри та інструменти для Wear OS: 3D-гра в неоновому місті на тестуванні, середньовічний idle-будівник королівства в розробці та безкоштовний WearView для перегляду екранів.",
     "projects": "Переглянути проєкти",
     "about": "З думкою про зап’ястя",
     "about_text": "Досліджуємо, що робить гру на маленькому екрані цікавою: зрозумілі дії, короткі сесії та власний характер.",
@@ -184,7 +184,7 @@
   },
   "ru": {
     "hero": "Маленький экран. Свой мир.",
-    "intro": "Игры и эксперименты для Wear OS. Знакомьтесь с капризным питомцем и неоновым городом через настоящие скриншоты проектов и заметки о разработке.",
+    "intro": "Игры и инструменты для Wear OS: 3D-игра в неоновом городе на тестировании, средневековый idle-строитель королевства в разработке и бесплатный WearView для просмотра экранов.",
     "projects": "Посмотреть проекты",
     "about": "С мыслью о запястье",
     "about_text": "Исследуем, что делает игру на маленьком экране интересной: понятные действия, короткие сессии и собственный характер.",
@@ -276,7 +276,7 @@
   },
   "ko": {
     "hero": "작은 화면. 우리만의 세계.",
-    "intro": "Wear OS를 위한 게임과 실험. 실제 프로젝트 스크린샷과 개발 기록을 통해 까다로운 가상 반려동물과 네온 도시를 만나 보세요.",
+    "intro": "Wear OS 게임과 도구: 테스트 중인 네온 도시 3D 게임, 개발 중인 중세 방치형 왕국 건설 게임, 무료 화면 미리보기 도구 WearView.",
     "projects": "프로젝트 살펴보기",
     "about": "손목에서 시작하는 디자인",
     "about_text": "명확한 조작, 짧은 플레이 시간, 고유한 개성으로 작은 화면에서 즐기는 게임의 가능성을 탐구합니다.",
@@ -368,7 +368,7 @@
   },
   "pl": {
     "hero": "Małe ekrany. Prawdziwe światy.",
-    "intro": "Gry i eksperymenty na Wear OS. Poznaj wymagającego wirtualnego zwierzaka i neonowe miasto przez prawdziwe zrzuty ekranu i notatki z prac.",
+    "intro": "Gry i narzędzia na Wear OS: gra 3D w neonowym mieście w testach, średniowieczny idle budowniczy królestwa w produkcji i darmowy WearView do podglądu ekranów.",
     "projects": "Zobacz projekty",
     "about": "Z myślą o nadgarstku",
     "about_text": "Sprawdzamy, co sprawia, że na małym ekranie warto grać: przejrzyste działania, krótkie sesje i własny charakter.",
