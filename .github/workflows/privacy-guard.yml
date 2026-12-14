@@ -10,11 +10,8 @@ permissions:
 jobs:
   guard:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
+      - uses: actions/checkout@v7
       - name: Check for internal docs, AI files, local paths, and secrets
         run: |
           python3 - <<'PY'
@@ -27,7 +24,13 @@ jobs:
               r"(^|/)(project_context\.md|debug\.log|\.env(\..*)?|.*NEXT_WORK_PROMPT.*|.*NEXT_AGENT_HANDOFF.*|.*IMPLEMENTATION_CHECKLIST.*|.*UX_CRO_.*|.*_PROMPT\.md|(AGENTS|CLAUDE|GEMINI|AI_CONTEXT)\.md)$|(^|/)(\.claude|\.agents?|\.cursor)(/|$)",
               re.I,
           )
-          repo_specific = [re.compile(p, re.I) for p in ['^(Docs/|docs/|\\.agents?/|qa-evidence/|ci-results/)', '^(GEMINI|CLAUDE|AGENTS|CONTENT_WORKFLOW|DEPLOYMENT_CHECKLIST|LOCAL_JEKYLL_SETUP|SITE_AUDIT.*)\\.md$']]
+          repo_specific = [re.compile(p, re.I) for p in [
+              '^docs/DESIGN_SYSTEM\\.md$',
+              r'(^|/)docs/',
+              r'AUDIT[^/]*\.md$',
+              r'(EXPERIMENTS|SEO_PLAYBOOK|ROADMAP|TODO|NOTES|PLAN)[^/]*\.md$',
+          ]]
+          internal_re = re.compile(r"(\b[a-z0-9_.]+[-_]hq\b|sc-domain:|\b\d+ impr\b|\bEXP-\d{2}\b|Search Console, \d+ days)", re.I)
           path_leak_re = re.compile(r"([A-Za-z]:\\Users\\|[A-Za-z]:\\GitHub\\|[A-Za-z]:\\OGCruncher|C:\\Program Files\\|/Users/[A-Za-z0-9._-]+/)")
           fictional_re = re.compile(r"(UNVERIFIED AI-GENERATED EXAMPLES|permission_basis)")
           secret_re = re.compile(r"(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AIza[0-9A-Za-z_-]{35}|-----BEGIN [A-Z ]*PRIVATE KEY-----|\b[0-9]{8,10}:AA[A-Za-z0-9_-]{33}\b)")
@@ -55,6 +58,8 @@ jobs:
                       errors.append(f"Fictional/draft marker in {path}:{idx}")
                   if secret_re.search(line):
                       errors.append(f"Potential secret/token in {path}:{idx}")
+                  if internal_re.search(line):
+                      errors.append(f"Internal note (private repo name or analytics numbers) in {path}:{idx}")
 
           if errors:
               print("PRIVACY GUARD FAILED:\n" + "\n".join(" - " + e for e in errors))
