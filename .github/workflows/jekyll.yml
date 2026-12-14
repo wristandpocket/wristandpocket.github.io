@@ -55,6 +55,7 @@ jobs:
           bundle exec jekyll --version
 
       - name: Audit Ruby dependencies
+        if: github.event_name != 'schedule'
         run: bundle exec bundle-audit check --update
 
       - name: Setup Pages
@@ -195,3 +196,40 @@ jobs:
         with:
           path: .indexnow-prev
           key: indexnow-${{ github.run_id }}
+
+  bundle_audit_scheduled:
+    name: Scheduled Ruby Security Audit
+    if: github.event_name == 'schedule'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+
+      - name: Audit Ruby dependencies (non-blocking)
+        id: audit
+        continue-on-error: true
+        run: bundle exec bundle-audit check --update
+
+      - name: Notify Telegram on bundle-audit failure
+        if: steps.audit.outcome == 'failure'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          echo "::warning::Scheduled bundle-audit found Ruby CVEs (deploy not blocked)."
+          if [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
+            curl -fsS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+              -d chat_id="$TELEGRAM_CHAT_ID" \
+              --data-urlencode "text=⚠️ wristandpocket.dev scheduled bundle-audit failed (Ruby CVE). Deploy was not blocked: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}" >/dev/null || true
+          fi
