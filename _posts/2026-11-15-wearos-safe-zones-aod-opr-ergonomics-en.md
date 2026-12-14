@@ -1,10 +1,10 @@
 ---
 layout: "post"
 title: "Wear OS Safe Zones, 14mm Touch Targets & AOD <10% OPR: A Practical Ergonomics Guide with WearView"
-seo_title: "Wear OS Safe Area & Safe Zones: 14mm Touch & AOD Guide"
-description: "Check Wear OS circular safe area (80%/90%), raised bezel clipping, 14 mm touch targets & <10% AOD OPR at true 1:1 3D scale in WearView."
+seo_title: "Round Watch Safe Area: Wear OS Screen Insets & AOD Guide"
+description: "What is the safe area on a round watch screen? See the 80%/90% insets, bezel clipping, 14 mm touch targets and AOD limits, checked in 3D with WearView."
 date: "2026-11-15T12:00:00.000Z"
-last_modified_at: "2026-11-30T07:30:00.000Z"
+last_modified_at: "2026-12-14T16:00:00.000Z"
 lang: "en"
 page_id: "wearos-safe-zones-aod-opr-ergonomics"
 permalink: "/blog/wearos-safe-zones-aod-opr-ergonomics/"
