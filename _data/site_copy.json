@@ -104,7 +104,7 @@
       "Whether the text is easy to read on a round screen.",
       "Whether the bezel or crown controls feel natural."
     ],
-    "tester_stay": "Please keep the game installed for 14 days and open it a few times, not just once. Google lets a new studio release a game to everyone only after testers have stayed in the test for 14 days.",
+    "tester_stay": "Please keep the game installed for 14 days and open it a few times, not just once. Google lets a new studio release a game to everyone only after 12 testers have stayed in the test for 14 days.",
     "tester_feedback_heading": "How to send feedback",
     "tester_feedback": "Write in the studio Discord and mention your watch model, or send private feedback from the game's Google Play page. Every update lists what changed thanks to testers.",
     "tester_discord_cta": "Join the Discord"
@@ -215,7 +215,7 @@
       "Чи легко читати текст на круглому екрані.",
       "Чи зручно керувати безелем або коронкою."
     ],
-    "tester_stay": "Будь ласка, тримайте гру встановленою 14 днів і відкривайте її кілька разів, а не один. Google дозволяє новій студії випустити гру для всіх лише після того, як тестувальники пробудуть у тесті 14 днів.",
+    "tester_stay": "Будь ласка, тримайте гру встановленою 14 днів і відкривайте її кілька разів, а не один. Google дозволяє новій студії випустити гру для всіх лише після того, як 12 тестерів пробудуть у тесті протягом 14 днів.",
     "tester_feedback_heading": "Як надіслати відгук",
     "tester_feedback": "Напишіть у Discord студії й вкажіть модель годинника або надішліть приватний відгук зі сторінки гри в Google Play. У кожному оновленні буде список змін, зроблених завдяки тестувальникам.",
     "tester_discord_cta": "Приєднатися до Discord"
@@ -326,7 +326,7 @@
       "Легко ли читать текст на круглом экране.",
       "Удобно ли управлять безелем или колёсиком."
     ],
-    "tester_stay": "Пожалуйста, держите игру установленной 14 дней и открывайте её несколько раз, а не один. Google разрешает новой студии выпустить игру для всех только после того, как тестировщики пробудут в тесте 14 дней.",
+    "tester_stay": "Пожалуйста, держите игру установленной 14 дней и открывайте её несколько раз, а не один. Google разрешает новой студии выпустить игру для всех только после того, как 12 тестировщиков пробудут в тесте в течение 14 дней.",
     "tester_feedback_heading": "Как отправить отзыв",
     "tester_feedback": "Напишите в Discord студии и укажите модель часов или отправьте приватный отзыв со страницы игры в Google Play. В каждом обновлении будет список изменений, сделанных благодаря тестировщикам.",
     "tester_discord_cta": "Присоединиться к Discord"
@@ -437,7 +437,7 @@
       "원형 화면에서 글자를 읽기 쉬운지.",
       "베젤이나 크라운 조작이 자연스러운지."
     ],
-    "tester_stay": "14일 동안 게임을 삭제하지 말고 한 번이 아니라 여러 번 실행해 주세요. Google은 테스터가 14일 동안 테스트에 남아 있어야 새 스튜디오가 게임을 모두에게 출시할 수 있도록 합니다.",
+    "tester_stay": "14일 동안 게임을 삭제하지 말고 한 번이 아니라 여러 번 실행해 주세요. Google은 12명의 테스터가 14일 동안 테스트에 남아 있어야 새 스튜디오가 게임을 모두에게 출시할 수 있도록 합니다.",
     "tester_feedback_heading": "피드백 보내는 방법",
     "tester_feedback": "스튜디오 Discord에 워치 모델과 함께 글을 남기거나 Google Play의 게임 페이지에서 비공개 피드백을 보내 주세요. 업데이트마다 테스터 덕분에 바뀐 점을 정리합니다.",
     "tester_discord_cta": "Discord 참여하기"
@@ -547,7 +547,7 @@
       "Czy tekst jest czytelny na okrągłym ekranie.",
       "Czy sterowanie pierścieniem lub koronką jest wygodne."
     ],
-    "tester_stay": "Prosimy, nie odinstalowuj gry przez 14 dni i otwórz ją kilka razy, a nie tylko raz. Google pozwala nowemu studiu wydać grę dla wszystkich dopiero wtedy, gdy testerzy pozostaną w teście przez 14 dni.",
+    "tester_stay": "Prosimy, nie odinstalowuj gry przez 14 dni i otwórz ją kilka razy, a nie tylko raz. Google pozwala nowemu studiu wydać grę dla wszystkich dopiero wtedy, gdy 12 testerów pozostanie w teście przez 14 dni.",
     "tester_feedback_heading": "Jak wysłać opinię",
     "tester_feedback": "Napisz na Discordzie studia i podaj model zegarka albo wyślij prywatną opinię ze strony gry w Google Play. Każda aktualizacja wymieni zmiany wprowadzone dzięki testerom.",
     "tester_discord_cta": "Dołącz do Discorda"
