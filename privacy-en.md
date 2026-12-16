@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Privacy Policy"
-description: "Privacy Policy for Wrist & Pocket Studio applications, games, and website."
+description: "How Wrist & Pocket Studio handles data in its games, apps and website: cookieless analytics, opt-in game analytics, deletion requests and contact."
 lang: en
 page_id: "page-privacy"
 permalink: /privacy/

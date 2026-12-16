@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Политика конфиденциальности"
-description: "Политика конфиденциальности для приложений, игр и сайта Wrist & Pocket Studio."
+description: "Как Wrist & Pocket Studio обрабатывает данные в играх и на сайте: аналитика без cookie, аналитика в играх по согласию, запросы на удаление, контакты."
 lang: ru
 page_id: "page-privacy"
 permalink: /privacy/

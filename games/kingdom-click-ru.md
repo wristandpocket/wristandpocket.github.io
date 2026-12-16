@@ -9,7 +9,7 @@ image: "/assets/images/games/kingdomclick-og.webp"
 thumbnail: "/assets/images/games/kingdomclick-card.webp"
 game_icon: "/assets/images/icons/game-kingdom.png"
 description: "Мы делаем Kingdom Click — средневековую idle-игру про королевство для Wear OS. Игра в ранней альфе и ещё делается."
-seo_description: "Kingdom Click — средневековая idle-игра о строительстве королевства, которую Wrist & Pocket Studio делает для часов на Wear OS. Игра в ранней альфе и ещё делается."
+seo_description: "Kingdom Click — средневековая idle-игра про королевство для Wear OS от Wrist & Pocket Studio. Игра в ранней альфе и ещё разрабатывается."
 order: 2
 tester_cta: false
 page_id: "game-kingdom-click"
