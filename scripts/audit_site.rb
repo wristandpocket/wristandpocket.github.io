@@ -60,7 +60,13 @@ docs.each do |file, doc|
   doc.css('script[type="application/ld+json"]').each do |block|
     begin
       data = JSON.parse(block.text)
-      check.call(!block.text.match?(/aggregateRating|"offers"/), route, 'unverified rating or offer')
+      check.call(!block.text.match?(/aggregateRating/), route, 'unverified rating')
+      # Only the free-tool offer (price 0) is allowed; paid or promotional offers need verified facts.
+      (data['@graph'] || [data]).each do |object|
+        next unless object.key?('offers')
+        offer = object['offers']
+        check.call(object['@type'] == 'SoftwareApplication' && offer.is_a?(Hash) && offer['@type'] == 'Offer' && offer['price'] == '0', route, 'unverified offer')
+      end
       # Check URL identities too: Polyglot does not localize JSON-LD strings.
       objects = data['@graph'] || [data]
       if %w[/ /uk/ /ru/ /ko/ /pl/].include?(route)

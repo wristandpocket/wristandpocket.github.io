@@ -44,6 +44,7 @@ permalink: /games/
   "name": {{ strings.games_meta_title | default: page.title | jsonify }},
   "description": {{ strings.games_meta_description | default: page.description | jsonify }},
   "url": "{{ site.url }}{% if site.active_lang != site.default_lang %}/{{ site.active_lang }}{% endif %}{{ page.url }}",
+  "dateModified": "{{ page.last_modified_at | default: site.time | date_to_xmlschema }}",
   "publisher": {
     "@type": "Organization",
     "@id": "https://wristandpocket.dev#organization",

@@ -9,7 +9,7 @@ image: "/assets/images/games/kingdomclick-og.webp"
 thumbnail: "/assets/images/games/kingdomclick-card.webp"
 game_icon: "/assets/images/icons/game-kingdom.png"
 description: "Tworzymy Kingdom Click, średniowieczną grę idle o budowaniu królestwa na Wear OS. Gra jest we wczesnej alfie i wciąż powstaje."
-seo_description: "Kingdom Click to średniowieczna gra idle o budowaniu królestwa, którą Wrist & Pocket Studio tworzy na zegarki z Wear OS. Gra jest we wczesnej alfie i wciąż powstaje."
+seo_description: "Kingdom Click — średniowieczna gra idle o królestwie na Wear OS od Wrist & Pocket Studio. Jest we wczesnej alfie i wciąż powstaje."
 order: 2
 tester_cta: false
 page_id: "game-kingdom-click"
