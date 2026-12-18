@@ -105,6 +105,20 @@ html[lang="ko"] { word-break: keep-all; overflow-wrap: anywhere; }
   figcaption { font-size: .8rem; color: $wp-text-secondary; padding: 10px 0; }
 }
 
+/* Round watch screenshots: transparent corners, bezel drawn in CSS, always paired with a caption. */
+.project-gallery--watch {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  .gallery-image { border-radius: 50%; }
+  img { display: block; padding: 4%; background: #05070a; border: 3px solid $wp-border-hover; border-radius: 50%; }
+  figcaption { font-size: .88rem; line-height: 1.6; text-align: center; padding: 16px 4px 0; }
+  figcaption strong { display: block; margin-bottom: 4px; color: $wp-text-primary; font-size: 1rem; }
+}
+
+.project-prose ul { margin: 20px 0; padding-left: 1.3em; color: $wp-text-secondary; line-height: 1.85; }
+.project-prose li + li { margin-top: 10px; }
+.project-prose li strong { color: $wp-text-primary; }
+
 .gallery-image { display: block; border-radius: 18px; cursor: zoom-in; }
 .game-gallery-section > p { max-width: 760px; color: $wp-text-secondary; }
 
@@ -235,10 +249,15 @@ html[lang="ko"] { word-break: keep-all; overflow-wrap: anywhere; }
 .tool-faq details p { padding: 0 20px 18px; color: $wp-text-secondary; line-height: 1.75; }
 .tool-cta-end { text-align: center; margin: 40px 0 8px; }
 
+@media (max-width: 900px) {
+  .project-gallery--watch { grid-template-columns: 1fr 1fr; }
+}
+
 @media (max-width: 700px) {
   .project-hero { grid-template-columns: 1fr; }
   .project-hero > img { min-height: 0; height: auto; aspect-ratio: 2/1; }
   .project-gallery { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .project-gallery--watch { row-gap: 28px; }
   .tool-gallery { grid-template-columns: 1fr; }
 }
 
