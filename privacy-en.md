@@ -9,7 +9,7 @@ permalink: /privacy/
 
 <div class="privacy-page fade-in">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 4, 2026</p>
+    <p class="updated">Last updated: December 18, 2026</p>
     <p><strong>Product configuration:</strong> This policy gives a studio-wide baseline. The services described below depend on the configuration, features, providers, and consent flow of each product. The presence of an SDK API alone does not confirm that data is collected or transmitted.</p>
 
     <section>
@@ -43,6 +43,7 @@ permalink: /privacy/
 
         <h2>8. Website</h2>
         <p>Our website stores your selected language in this browser and uses cookieless, privacy-first pageview counting (GoatCounter) through our own first-party proxy on Cloudflare, without cookies, cross-site tracking, or personal profiles. GoatCounter also counts clicks on some buttons and links (for example, opening WearView or Discord). For each pageview or counted click it receives your IP address, User-Agent and Referer to count unique visits, and does not store the IP. We also use Cloudflare Web Analytics, a cookieless script from our hosting provider Cloudflare that counts visits and page load speed without cookies, fingerprinting or personal profiles. Hosting or security systems may receive basic server logs such as IP address, browser type, pages visited, referrer, and request time. This website statement does not describe Product telemetry. If we add cookies, forms, or newsletters for new purposes, we will update this policy before using them for those purposes.</p>
+        <p>Some game pages offer a YouTube video. The page shows our own preview image, and the player loads from YouTube (youtube-nocookie.com) only after you press play. YouTube, a Google service, then receives your IP address and browser details and may store data in your browser under the Google Privacy Policy.</p>
 
         <h2>9. Children and families</h2>
         <p>Product audiences and store classifications can differ. This policy does not set a universal age rating or make every product child-directed. If a product becomes child-directed or joins a family program, we will review and update that product, this policy, and the relevant store disclosures before release.</p>

@@ -25,6 +25,13 @@ specs:
   performance: "Цільова частота кадрів: 30 FPS, 60 під час дотику, 1 на Always-on Display"
   rotary: "Деталі згодом"
   status: "Рання альфа, у розробці"
+video:
+  youtube_id: "geAHrU0g_i4"
+  title: "Kingdom Click: відео з гри"
+  note: "Рання альфа. Гру знято в редакторі Unity, а не на годиннику."
+  poster: "/assets/images/games/kingdomclick-video-poster.webp"
+  upload_date: "2026-12-18T12:13:12-08:00"
+  duration: "PT42S"
 gallery_title: "Скриншоти"
 gallery_first: true
 gallery_style: watch

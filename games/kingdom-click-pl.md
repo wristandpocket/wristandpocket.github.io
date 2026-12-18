@@ -25,6 +25,13 @@ specs:
   performance: "Docelowa liczba klatek: 30 FPS, 60 podczas dotyku, 1 na Always-on Display"
   rotary: "Szczegóły później"
   status: "Wczesna alfa, w produkcji"
+video:
+  youtube_id: "geAHrU0g_i4"
+  title: "Kingdom Click: film z gry"
+  note: "Wczesna alfa. Rozgrywkę nagrano w edytorze Unity, a nie na zegarku."
+  poster: "/assets/images/games/kingdomclick-video-poster.webp"
+  upload_date: "2026-12-18T12:13:12-08:00"
+  duration: "PT42S"
 gallery_title: "Zrzuty ekranu"
 gallery_first: true
 gallery_style: watch
