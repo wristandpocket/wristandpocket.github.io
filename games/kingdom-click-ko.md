@@ -25,6 +25,13 @@ specs:
   performance: "목표 프레임: 30 FPS, 터치 중 60, 상시 표시 화면에서 1"
   rotary: "추후 공개"
   status: "초기 알파, 개발 중"
+video:
+  youtube_id: "geAHrU0g_i4"
+  title: "Kingdom Click: 게임플레이 영상"
+  note: "초기 알파 버전입니다. 워치가 아닌 Unity 에디터에서 녹화한 화면입니다."
+  poster: "/assets/images/games/kingdomclick-video-poster.webp"
+  upload_date: "2026-12-18T12:13:12-08:00"
+  duration: "PT42S"
 gallery_title: "스크린샷"
 gallery_first: true
 gallery_style: watch

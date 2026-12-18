@@ -76,6 +76,23 @@
         dialog.addEventListener('click', function (event) { if (event.target === dialog) dialog.close(); });
         dialog.addEventListener('close', function () { document.body.style.overflow = ''; if (opener) opener.focus(); });
     }
+    // Click-to-load video: nothing is requested from YouTube before the visitor presses play.
+    document.querySelectorAll('.game-video__play[data-video-id]').forEach(function (link) {
+        link.addEventListener('click', function (event) {
+            if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+            event.preventDefault();
+            var lang = document.documentElement.lang || 'en';
+            var frame = document.createElement('iframe');
+            frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(link.dataset.videoId) +
+                '?autoplay=1&rel=0&playsinline=1&hl=' + lang + '&cc_lang_pref=' + lang;
+            frame.title = link.dataset.videoTitle;
+            frame.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+            frame.allowFullscreen = true;
+            frame.referrerPolicy = 'strict-origin-when-cross-origin';
+            link.replaceWith(frame);
+            frame.focus();
+        });
+    });
     // Live local-time hands for the hero watch dial.
     var hourHand = document.querySelector('[data-watch-hand="hour"]');
     var minuteHand = document.querySelector('[data-watch-hand="minute"]');

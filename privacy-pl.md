@@ -9,7 +9,7 @@ permalink: /privacy/
 
 <div class="privacy-page fade-in">
     <h1>Polityka prywatności</h1>
-    <p class="updated">Ostatnia aktualizacja: 4 grudnia 2026</p>
+    <p class="updated">Ostatnia aktualizacja: 18 grudnia 2026</p>
     <p><strong>Konfiguracja produktu:</strong> Niniejsza polityka stanowi ogólny punkt wyjścia dla całego studia. Opisane poniżej usługi zależą od konfiguracji, funkcji, dostawców oraz mechanizmu zgody w każdym produkcie. Sama obecność interfejsu SDK w kodzie nie potwierdza, że dane są zbierane lub przesyłane.</p>
 
     <section>
@@ -43,6 +43,7 @@ permalink: /privacy/
 
         <h2>8. Strona internetowa</h2>
         <p>Nasza strona internetowa zapisuje wybrany język w tej przeglądarce i korzysta z bezciasteczkowego, przyjaznego prywatności zliczania odsłon (GoatCounter) przez nasze własne proxy pierwszej strony w Cloudflare, bez plików cookie, śledzenia między witrynami ani profili osobowych. GoatCounter zlicza również kliknięcia niektórych przycisków i linków (na przykład otwarcie WearView lub Discorda). Przy każdej odsłonie i każdym zliczanym kliknięciu otrzymuje adres IP, User-Agent oraz Referer w celu zliczania unikalnych wizyt i nie zapisuje adresu IP. Korzystamy także z Cloudflare Web Analytics — bezciasteczkowego skryptu naszego dostawcy hostingu Cloudflare, który zlicza wizyty i szybkość ładowania stron bez plików cookie, fingerprintingu ani profili osobowych. Systemy hostingowe lub zabezpieczające mogą otrzymywać podstawowe logi serwera, takie jak adres IP, typ przeglądarki, odwiedzone strony, adres odsyłający oraz czas żądania. To oświadczenie dotyczące strony internetowej nie opisuje telemetrii produktów. Jeśli w przyszłości dodamy pliki cookie, formularze lub newslettery w nowych celach, zaktualizujemy tę politykę przed ich użyciem.</p>
+        <p>Na niektórych stronach gier jest film z YouTube. Strona pokazuje najpierw nasz własny obraz podglądu, a odtwarzacz wczytuje się z YouTube (youtube-nocookie.com) dopiero po naciśnięciu przycisku odtwarzania. Wtedy YouTube, usługa Google, otrzymuje adres IP i dane przeglądarki oraz może zapisywać dane w przeglądarce zgodnie z Polityką prywatności Google.</p>
 
         <h2>9. Dzieci i rodziny</h2>
         <p>Grupy docelowe produktów oraz klasyfikacje w sklepach mogą się różnić. Niniejsza polityka nie ustala uniwersalnej kategorii wiekowej ani nie czyni każdego produktu skierowanym do dzieci. Jeśli produkt zostanie skierowany do dzieci lub dołączy do programu rodzinnego, dokonamy przeglądu i aktualizacji tego produktu, niniejszej polityki oraz odpowiednich informacji w sklepie przed wydaniem.</p>
