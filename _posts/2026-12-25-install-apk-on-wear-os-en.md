@@ -20,13 +20,13 @@ published: true
 fmContentType: "Post"
 ---
 
-You can install an APK on Wear OS straight from your computer, with no Play Store and no cable. Bluetooth debugging stopped working with Wear OS 3, so today the usual route is wireless debugging over Wi-Fi ([Android: Debug a Wear OS app](https://developer.android.com/training/wearables/get-started/debugging)). A USB cable only helps on the few watches whose charging cradle also carries data. This guide goes from a fresh watch to a running app in five steps.
+You can install an APK on Wear OS straight from your computer, with no Play Store and no cable. If you only need to check round-screen layout or touch targets first, [WearView](/tools/wearview/) and the [Wear OS safe zones guide](/blog/wearos-safe-zones-aod-opr-ergonomics/) are faster than deploying to hardware. When you do need the app on your wrist, Bluetooth debugging stopped working with Wear OS 3, so today the usual route is wireless debugging over Wi-Fi ([Android: Debug a Wear OS app](https://developer.android.com/training/wearables/get-started/debugging)). A USB cable only helps on the few watches whose charging cradle also carries data. This guide goes from a fresh watch to a running app in five steps.
 
 ## What you need to install an APK on Wear OS
 
-- **adb 30.0.0 or newer.** Android Studio ships its own copy. Without Android Studio, download Google's standalone [SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) for Windows, macOS or Linux.
-- **One Wi-Fi network for both devices.** The watch and the computer must be on the same network. Many office and school networks isolate devices from each other; if pairing fails there, Android suggests a phone hotspot ([Android: Debug Wear OS over Wi-Fi](https://developer.android.com/training/wearables/get-started/debug-wifi)).
-- **An APK built for watches.** A Wear OS app declares `<uses-feature android:name="android.hardware.type.watch" />` in its manifest ([Android: Package Wear OS apps](https://developer.android.com/training/wearables/packaging)). `adb install` takes `.apk` files, so an `.aab` bundle has to be turned into an APK first.
+- adb 30.0.0 or newer. Android Studio ships its own copy. Without Android Studio, download Google's standalone [SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) for Windows, macOS or Linux.
+- One Wi-Fi network for both devices. The watch and the computer must be on the same network. Many office and school networks isolate devices from each other; if pairing fails there, Android suggests a phone hotspot ([Android: Debug Wear OS over Wi-Fi](https://developer.android.com/training/wearables/get-started/debug-wifi)).
+- An APK built for watches. A Wear OS app declares `<uses-feature android:name="android.hardware.type.watch" />` in its manifest ([Android: Package Wear OS apps](https://developer.android.com/training/wearables/packaging)). `adb install` takes `.apk` files, so an `.aab` bundle has to be turned into an APK first.
 
 ![Five steps from the watch settings to an installed app: developer options, ADB and wireless debugging, adb pair, adb connect, adb install](/assets/images/blog/install-apk-on-wear-os-steps-en.webp)
 
@@ -36,16 +36,16 @@ The menu path depends on the watch:
 
 | Watch | Where to tap |
 |---|---|
-| Google Pixel Watch | **Settings > System > About > Versions > Build number**, seven taps |
-| Samsung Galaxy Watch | **Settings > About watch > Software information > Software version**, five taps |
+| Google Pixel Watch | Settings > System > About > Versions > Build number, seven taps |
+| Samsung Galaxy Watch | Settings > About watch > Software information > Software version, five taps |
 
-Pixel Watch shows "You are now a developer!", and **Developer options** appears at the bottom of Settings ([Android: Configure on-device developer options](https://developer.android.com/studio/debug/dev-options)). The Galaxy Watch path comes from [Samsung's developer guide](https://developer.samsung.com/sdp/blog/en/2024/04/30/connect-galaxy-watch-to-android-studio-over-wi-fi). On other watches, look for the build number or software version under **About**.
+Pixel Watch shows "You are now a developer!", and Developer options appears at the bottom of Settings ([Android: Configure on-device developer options](https://developer.android.com/studio/debug/dev-options)). The Galaxy Watch path comes from [Samsung's developer guide](https://developer.samsung.com/sdp/blog/en/2024/04/30/connect-galaxy-watch-to-android-studio-over-wi-fi). On other watches, look for the build number or software version under About.
 
 ## Step 2. Turn on ADB and wireless debugging
 
-Open **Settings > Developer options** and switch on **ADB debugging**, then **Wireless debugging**. In the dialog, choose **Allow** or **Always allow on this network**. Connect the watch to your Wi-Fi if it is not already connected.
+Open Settings > Developer options and switch on ADB debugging, then Wireless debugging. In the dialog, choose Allow or Always allow on this network. Connect the watch to your Wi-Fi if it is not already connected.
 
-On a Galaxy Watch, Samsung's guide also turns on **Turn off automatic Wi-Fi** in Developer options, so the watch does not switch Wi-Fi off by itself in the middle of a session.
+On a Galaxy Watch, Samsung's guide also turns on Turn off automatic Wi-Fi in Developer options, so the watch does not switch Wi-Fi off by itself in the middle of a session.
 
 ## Step 3. Pair the computer once
 
@@ -59,7 +59,7 @@ Use your own address and port; the numbers above are an example. Type the pairin
 
 ## Step 4. Connect
 
-Go back one screen, to **Wireless debugging** itself. It shows the IP address and port for the connection. This port is usually different from the pairing port, and mixing the two up is the most common reason `adb connect` fails.
+Go back one screen, to Wireless debugging itself. It shows the IP address and port for the connection. This port is usually different from the pairing port, and mixing the two up is the most common reason `adb connect` fails.
 
 ![Two watch screens: Pair new device shows the pairing code and pairing port for adb pair; Wireless debugging shows the connection port for adb connect](/assets/images/blog/install-apk-on-wear-os-two-ports-en.webp)
 
@@ -89,10 +89,10 @@ The app then appears in the watch's app list.
 
 Unity can do steps 4 and 5 for you. Pair the watch with `adb pair` first (step 3), then:
 
-1. Open **File > Build Profiles** and select the Android profile.
-2. Turn off **Build App Bundle (Google Play)**, so Unity builds an APK instead of an AAB.
-3. In **Run Device**, choose **&lt;Enter IP&gt;** and type the watch's address with the connection port. If the port is 5555, the address alone is enough.
-4. Select **Add**. The watch appears in the Run Device list.
+1. Open File > Build Profiles and select the Android profile.
+2. Turn off Build App Bundle (Google Play), so Unity builds an APK instead of an AAB.
+3. In Run Device, choose &lt;Enter IP&gt; and type the watch's address with the connection port. If the port is 5555, the address alone is enough.
+4. Select Add. The watch appears in the Run Device list.
 5. Select **Build And Run**.
 
 Both settings are described in Unity's [Android build settings](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/android/building-and-delivering/build-settings) and [Debug on Android devices](https://docs.unity.com/en-us/engine/6000.7/manual/platform-specific/android/developing/testing-and-debugging/debugging-on-an-android-device). To read logs while the game runs, use `adb logcat` or Unity's Android Logcat package.
