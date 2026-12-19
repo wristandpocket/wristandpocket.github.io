@@ -42,7 +42,7 @@ Unity będzie oceniać zgłoszenia od stycznia do połowy lutego 2027 roku i pla
 
 Wrist & Pocket to jeden twórca w Charkowie na Ukrainie. Wszystko zaczęło się w 2022 roku, gdy na nowy smartwatch nie dało się znaleźć prawie żadnych prawdziwych gier, więc postanowiliśmy robić je sami.
 
-Kingdom Click to nasza największa gra do tej pory. Niezależnie od odpowiedzi Unity prace trwają dalej.
+Kingdom Click to nasza największa gra do tej pory. Niezależnie od odpowiedzi Unity prace trwają dalej, a premierę gry planujemy na grudzień 2027 roku.
 
 ## Bądź na bieżąco
 

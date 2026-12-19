@@ -42,7 +42,7 @@ Unity reviews applications from January to mid-February 2027 and plans to send d
 
 Wrist & Pocket is one developer in Kharkiv, Ukraine. It all started in 2022, when we found almost no real games for a new smartwatch and decided to make them ourselves.
 
-Kingdom Click is our biggest game so far. Whatever the answer from Unity, development continues.
+Kingdom Click is our biggest game so far. Whatever the answer from Unity, development continues, and we plan to release the game in December 2027.
 
 ## Follow along
 
