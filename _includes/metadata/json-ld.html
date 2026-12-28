@@ -51,7 +51,7 @@ Unified JSON-LD for Wrist & Pocket Studio (Organization, WebSite, BlogPosting, a
         "@id": "{{ studio_url }}#organization"
       }
     }
-    {%- elsif include.type == 'CollectionPage' or include.type == 'WebPage' -%}
+    {%- elsif include.type == 'CollectionPage' or include.type == 'WebPage' or include.type == 'AboutPage' -%}
     {
       "@type": "{{ include.type }}",
       "@id": "{{ site.url }}{% if site.active_lang != site.default_lang %}/{{ site.active_lang }}{% endif %}{{ page.url }}#webpage",
@@ -61,6 +61,9 @@ Unified JSON-LD for Wrist & Pocket Studio (Organization, WebSite, BlogPosting, a
       "inLanguage": "{{ site.active_lang }}",
       "isPartOf": { "@id": "{{ studio_url }}#website" },
       "publisher": { "@id": "{{ studio_url }}#organization" },
+      {%- if include.type == 'AboutPage' %}
+      "mainEntity": { "@id": "{{ studio_url }}#organization" },
+      {%- endif %}
       "breadcrumb": { "@id": "{{ site.url }}{% if site.active_lang != site.default_lang %}/{{ site.active_lang }}{% endif %}{{ page.url }}#breadcrumb" }
     },
     {
@@ -68,7 +71,13 @@ Unified JSON-LD for Wrist & Pocket Studio (Organization, WebSite, BlogPosting, a
       "@id": "{{ studio_url }}#organization",
       "name": "{{ studio_name }}",
       "url": "{{ studio_url }}",
-      "logo": "{{ site_logo }}"
+      "logo": "{{ site_logo }}",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://sivochka.com#person",
+        "name": "Ihor Sivochka",
+        "url": "https://sivochka.com/"
+      }
     },
     {
       "@type": "WebSite",
@@ -154,7 +163,7 @@ Unified JSON-LD for Wrist & Pocket Studio (Organization, WebSite, BlogPosting, a
           "item": "{{ site.url }}{% if site.active_lang != site.default_lang %}/{{ site.active_lang }}{% endif %}{{ page.url }}"
         }
         {%- endif -%}
-        {%- elsif include.type == 'CollectionPage' or include.type == 'WebPage' -%}
+        {%- elsif include.type == 'CollectionPage' or include.type == 'WebPage' or include.type == 'AboutPage' -%}
         ,
         {
           "@type": "ListItem",

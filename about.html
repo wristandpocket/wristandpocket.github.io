@@ -1,0 +1,47 @@
+---
+layout: default
+title_key: studio_title
+description_key: studio_lead
+copy_metadata: true
+meta_description_key: studio_meta
+permalink: /about/
+---
+{% assign copy = site.data.site_copy[site.active_lang] %}
+{% assign author = site.data.authors | where: 'slug', 'ihor' | first %}
+{% assign author_name = site.data[site.active_lang].strings.author_name | default: author.name %}
+{% capture founder_url %}https://sivochka.com/{% if site.active_lang != site.default_lang %}{{ site.active_lang }}/{% endif %}about/{% endcapture %}
+<article class="prose-page about-studio">
+  <p class="card-label">Wrist &amp; Pocket Studio</p>
+  <h1>{{ copy.studio_title }}</h1>
+  <p>{{ copy.studio_lead }}</p>
+
+  <aside class="author-box" aria-label="{{ copy.studio_role }}">
+    <img class="author-box__avatar" src="{{ author.photo | default: author.picture }}" alt="{{ author_name }}" width="64" height="64" decoding="async">
+    <div class="author-box__body">
+      <p class="author-box__label">{{ copy.studio_role }}</p>
+      <p class="author-box__name">{{ author_name }}</p>
+      <a class="author-box__link" href="{{ founder_url }}" rel="author" data-goatcounter-click="studio-about-founder-card">sivochka.com &rarr;</a>
+    </div>
+  </aside>
+
+  <h2>{{ copy.studio_who }}</h2>
+  <p>{{ copy.studio_who1 | escape }}</p>
+  <p>{{ copy.studio_who2 }}</p>
+
+  <h2>{{ copy.studio_work }}</h2>
+  <p><a href="{{ '/games/kingdom-click/' | relative_url }}" translate="no">Kingdom Click</a>: {{ copy.studio_kingdom }}</p>
+  <p><a href="{{ '/games/cyberpunk-3d/' | relative_url }}" translate="no">Cyberpunk 3D</a>: {{ copy.studio_cyber }}</p>
+  <p><a href="{{ '/tools/wearview/' | relative_url }}" translate="no">WearView</a>: {{ copy.studio_wearview }}</p>
+
+  <h2>{{ copy.studio_how }}</h2>
+  {% for principle in copy.studio_principles %}
+  <p><strong>{{ principle.name }}.</strong> {{ principle.text }}</p>
+  {% endfor %}
+
+  <div class="bio__actions">
+    <a class="bio__cta bio__cta--primary" href="{{ founder_url }}" rel="author" data-goatcounter-click="studio-about-founder">{{ copy.studio_more }} &rarr;</a>
+    <a class="bio__cta bio__cta--secondary" href="{{ '/contact/' | relative_url }}" data-goatcounter-click="studio-about-contact">{{ copy.studio_write }}</a>
+  </div>
+</article>
+
+{% include metadata/json-ld.html type="AboutPage" name=copy.studio_title description=copy.studio_meta %}
