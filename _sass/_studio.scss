@@ -86,6 +86,13 @@ html[lang="ko"] { word-break: keep-all; overflow-wrap: anywhere; }
   .bio__cta--primary { color: $wp-bg-app; }
 }
 
+/* About the studio */
+.about-studio {
+  .author-box { margin: 28px 0; }
+  .author-box p { margin: 0; line-height: 1.5; }
+  .author-box__name { color: $wp-text-primary; font-size: 1.15rem; }
+}
+
 .project-gallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
