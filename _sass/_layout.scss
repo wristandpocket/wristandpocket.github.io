@@ -272,10 +272,6 @@
       padding: 6px 8px;
     }
   }
-  // The About link stays in the footer on phones, so the links keep to one row.
-  .site-nav__links .nav-about {
-    display: none;
-  }
   // One row on phones: the long contact label stays in the footer and on wider screens.
   .nav-contact__long {
     display: none;
