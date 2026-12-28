@@ -5,6 +5,7 @@
 ## Studio
 
 - [Home](https://wristandpocket.dev/): Studio overview, mission, and featured projects.
+- [About the studio](https://wristandpocket.dev/about/): Who makes the games, current projects and how they are made. Founded and run by Ihor Sivochka.
 - [Contact](https://wristandpocket.dev/contact/): Get in touch with Wrist & Pocket Studio.
 - [Privacy Policy](https://wristandpocket.dev/privacy/): Privacy policy for studio apps and games.
 - [Press & Brand Kit](https://wristandpocket.dev/press/): Official logos, colours, typography and a short studio summary.

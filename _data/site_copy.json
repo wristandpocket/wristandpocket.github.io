@@ -91,7 +91,35 @@
       "Use the on-light version on white or light backgrounds.",
       "Do not recolour, rotate, stretch, add shadows or raise the ampersand."
     ],
-    "press_links_heading": "Official channels & contact"
+    "press_links_heading": "Official channels & contact",
+    "studio_title": "About the studio",
+    "studio_meta": "Wrist & Pocket Studio is an independent studio making games for Wear OS watches. It was founded and is run by Ihor Sivochka, a developer from Kharkiv.",
+    "studio_lead": "An independent studio that makes games for Wear OS watches. It was founded and is run by Ihor Sivochka.",
+    "studio_role": "Founder and developer",
+    "studio_who": "Who makes the games",
+    "studio_who1": "I'm Ihor Sivochka, a game developer and computer science teacher from Kharkiv, Ukraine. I have worked with Unity since 2020. I make watch games at my own studio, Wrist & Pocket.",
+    "studio_who2": "On GitHub I am Figarist. My education, certificates and reviews are on my personal site.",
+    "studio_work": "What I am working on",
+    "studio_kingdom": "a medieval settlement on your wrist. Early alpha, in development.",
+    "studio_cyber": "a 3D game in a neon city, the studio's pilot project. In testing.",
+    "studio_wearview": "a free tool that shows a game screen on a 3D watch model.",
+    "studio_how": "How I make games for a watch",
+    "studio_principles": [
+      {
+        "name": "Short sessions",
+        "text": "People play on a watch for a minute, not an hour. Every action has to be clear straight away."
+      },
+      {
+        "name": "A round screen",
+        "text": "Text and buttons have to be readable on the wrist, not only on a monitor."
+      },
+      {
+        "name": "A real watch",
+        "text": "I look at mockups in WearView first, then check them on the watch itself."
+      }
+    ],
+    "studio_more": "More about Ihor",
+    "studio_write": "Email the studio"
   },
   "uk": {
     "hero": "Маленький екран. Власний світ.",
@@ -186,7 +214,35 @@
       "На світлому або білому фоні використовуйте версію для світлого фону.",
       "Не змінюйте кольори, не повертайте, не розтягуйте, не додавайте тіні та не піднімайте амперсанд."
     ],
-    "press_links_heading": "Офіційні канали й контакти"
+    "press_links_heading": "Офіційні канали й контакти",
+    "studio_title": "Про студію",
+    "studio_meta": "Wrist & Pocket Studio, незалежна студія ігор для годинників на Wear OS. Її заснував і веде Ігор Сівочка, розробник ігор і вчитель інформатики з Харкова.",
+    "studio_lead": "Незалежна студія, яка робить ігри для годинників на Wear OS. Її заснував і веде Ігор Сівочка.",
+    "studio_role": "Засновник і розробник",
+    "studio_who": "Хто робить ігри",
+    "studio_who1": "Я Ігор Сівочка, розробник ігор і вчитель інформатики з Харкова. З Unity працюю з 2020 року. Ігри для годинників роблю у власній студії Wrist & Pocket.",
+    "studio_who2": "На GitHub я Figarist. Освіта, сертифікати й відгуки зібрані на моєму сайті.",
+    "studio_work": "Над чим працюю",
+    "studio_kingdom": "середньовічне поселення на зап’ясті. Рання альфа, у розробці.",
+    "studio_cyber": "3D-гра в неоновому місті, пілотний проєкт студії. У тестуванні.",
+    "studio_wearview": "безкоштовний інструмент, який показує екран гри на 3D-моделі годинника.",
+    "studio_how": "Як я роблю ігри для годинника",
+    "studio_principles": [
+      {
+        "name": "Короткі сесії",
+        "text": "На годиннику грають хвилину, а не годину. Дія має бути зрозумілою одразу."
+      },
+      {
+        "name": "Круглий екран",
+        "text": "Текст і кнопки мають читатися на зап’ясті, а не лише на моніторі."
+      },
+      {
+        "name": "Справжній годинник",
+        "text": "Макети дивлюся у WearView, а потім перевіряю на самому годиннику."
+      }
+    ],
+    "studio_more": "Більше про Ігоря",
+    "studio_write": "Написати студії"
   },
   "ru": {
     "hero": "Маленький экран. Свой мир.",
@@ -281,7 +337,35 @@
       "На белом или светлом фоне используйте версию для светлого фона.",
       "Не меняйте цвета, не поворачивайте, не растягивайте, не добавляйте тени и не поднимайте амперсанд."
     ],
-    "press_links_heading": "Официальные каналы и контакты"
+    "press_links_heading": "Официальные каналы и контакты",
+    "studio_title": "О студии",
+    "studio_meta": "Wrist & Pocket Studio, независимая студия игр для часов на Wear OS. Её основал и ведёт Игорь Сивочка, разработчик игр и учитель информатики из Харькова.",
+    "studio_lead": "Независимая студия, которая делает игры для часов на Wear OS. Её основал и ведёт Игорь Сивочка.",
+    "studio_role": "Основатель и разработчик",
+    "studio_who": "Кто делает игры",
+    "studio_who1": "Я Игорь Сивочка, разработчик игр и учитель информатики из Харькова. С Unity работаю с 2020 года. Игры для часов делаю в собственной студии Wrist & Pocket.",
+    "studio_who2": "На GitHub я Figarist. Образование, сертификаты и отзывы собраны на моём сайте.",
+    "studio_work": "Над чем работаю",
+    "studio_kingdom": "средневековое поселение на запястье. Ранняя альфа, в разработке.",
+    "studio_cyber": "3D-игра в неоновом городе, пилотный проект студии. В тестировании.",
+    "studio_wearview": "бесплатный инструмент, который показывает экран игры на 3D-модели часов.",
+    "studio_how": "Как я делаю игры для часов",
+    "studio_principles": [
+      {
+        "name": "Короткие сессии",
+        "text": "На часах играют минуту, а не час. Действие должно быть понятным сразу."
+      },
+      {
+        "name": "Круглый экран",
+        "text": "Текст и кнопки должны читаться на запястье, а не только на мониторе."
+      },
+      {
+        "name": "Настоящие часы",
+        "text": "Макеты смотрю в WearView, а потом проверяю на самих часах."
+      }
+    ],
+    "studio_more": "Подробнее об Игоре",
+    "studio_write": "Написать студии"
   },
   "ko": {
     "hero": "작은 화면. 우리만의 세계.",
@@ -376,7 +460,35 @@
       "흰색이나 밝은 배경에는 밝은 배경용 버전을 사용하세요.",
       "색상을 바꾸거나 회전, 왜곡, 그림자 추가, 앰퍼샌드 위치 변경을 하지 마세요."
     ],
-    "press_links_heading": "공식 채널 및 문의"
+    "press_links_heading": "공식 채널 및 문의",
+    "studio_title": "스튜디오 소개",
+    "studio_meta": "Wrist & Pocket Studio는 Wear OS 시계용 게임을 만드는 독립 스튜디오입니다. 우크라이나 하르키우의 게임 개발자이자 정보 교사인 이호르 시보치카가 설립해 운영하고 있습니다.",
+    "studio_lead": "Wear OS 시계용 게임을 만드는 독립 스튜디오입니다. 이호르 시보치카가 설립해 운영하고 있습니다.",
+    "studio_role": "설립자 겸 개발자",
+    "studio_who": "게임을 만드는 사람",
+    "studio_who1": "저는 우크라이나 하르키우의 게임 개발자이자 정보 교사 이호르 시보치카(Ihor Sivochka)입니다. 2020년부터 Unity를 사용해 왔고, 제 스튜디오 Wrist & Pocket에서 시계용 게임을 만듭니다.",
+    "studio_who2": "GitHub에서는 Figarist라는 닉네임을 씁니다. 학력, 자격증과 후기는 제 개인 사이트에서 볼 수 있습니다.",
+    "studio_work": "지금 만들고 있는 것",
+    "studio_kingdom": "손목 위의 중세 마을. 초기 알파, 개발 중입니다.",
+    "studio_cyber": "네온 도시를 배경으로 한 3D 게임이자 스튜디오의 파일럿 프로젝트. 테스트 중입니다.",
+    "studio_wearview": "게임 화면을 3D 시계 모델에 보여 주는 무료 도구입니다.",
+    "studio_how": "시계용 게임을 만드는 방식",
+    "studio_principles": [
+      {
+        "name": "짧은 플레이",
+        "text": "시계에서는 한 시간이 아니라 1분 정도 플레이합니다. 조작은 바로 이해할 수 있어야 합니다."
+      },
+      {
+        "name": "원형 화면",
+        "text": "글자와 버튼은 모니터뿐 아니라 손목에서도 잘 보여야 합니다."
+      },
+      {
+        "name": "실제 시계",
+        "text": "시안을 먼저 WearView로 보고, 그다음 실제 시계에서 확인합니다."
+      }
+    ],
+    "studio_more": "이호르 더 알아보기",
+    "studio_write": "스튜디오에 문의하기"
   },
   "pl": {
     "hero": "Małe ekrany. Prawdziwe światy.",
@@ -470,6 +582,34 @@
       "Na białym lub jasnym tle stosuj wersję na jasne tło.",
       "Nie zmieniaj kolorów, nie obracaj, nie rozciągaj, nie dodawaj cieni i nie unoś ampersandu."
     ],
-    "press_links_heading": "Oficjalne kanały i kontakt"
+    "press_links_heading": "Oficjalne kanały i kontakt",
+    "studio_title": "O studiu",
+    "studio_meta": "Wrist & Pocket Studio to niezależne studio tworzące gry na zegarki z Wear OS. Założył je i prowadzi Ihor Sivochka, twórca gier z Charkowa.",
+    "studio_lead": "Niezależne studio, które tworzy gry na zegarki z Wear OS. Założył je i prowadzi Ihor Sivochka.",
+    "studio_role": "Założyciel i twórca gier",
+    "studio_who": "Kto tworzy gry",
+    "studio_who1": "Nazywam się Ihor Sivochka. Tworzę gry i uczę informatyki w Charkowie w Ukrainie. Z Unity pracuję od 2020 roku. Gry na zegarki robię we własnym studiu Wrist & Pocket.",
+    "studio_who2": "Na GitHubie jestem jako Figarist. Wykształcenie, certyfikaty i opinie są na mojej stronie.",
+    "studio_work": "Nad czym pracuję",
+    "studio_kingdom": "średniowieczna osada na nadgarstku. Wczesna alfa, w produkcji.",
+    "studio_cyber": "gra 3D w neonowym mieście, pilotażowy projekt studia. W testach.",
+    "studio_wearview": "darmowe narzędzie, które pokazuje ekran gry na modelu 3D zegarka.",
+    "studio_how": "Jak robię gry na zegarek",
+    "studio_principles": [
+      {
+        "name": "Krótkie sesje",
+        "text": "Na zegarku gra się minutę, a nie godzinę. Każde działanie musi być od razu jasne."
+      },
+      {
+        "name": "Okrągły ekran",
+        "text": "Tekst i przyciski muszą być czytelne na nadgarstku, a nie tylko na monitorze."
+      },
+      {
+        "name": "Prawdziwy zegarek",
+        "text": "Projekty oglądam najpierw w WearView, a potem sprawdzam na samym zegarku."
+      }
+    ],
+    "studio_more": "Więcej o Ihorze",
+    "studio_write": "Napisz do studia"
   }
 }
