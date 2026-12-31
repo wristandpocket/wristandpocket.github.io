@@ -1,66 +1,126 @@
 ---
 layout: game
 title: "Cyberpunk 3D"
-seo_title: "Cyberpunk 3D — Wear OS 3D Game"
-badge: "3D Experiment"
-status_label: "Pilot project, in testing"
-banner: "/assets/images/games/cyberpunk3d-banner-new.webp"
-image: "/assets/images/games/cyberpunk3d-og.webp"
-thumbnail: "/assets/images/games/cyberpunk3d-screen1-thumb.webp"
+seo_title: "Cyberpunk 3D: a neon city benchmark for Wear OS"
+badge: "3D benchmark"
+status_label: "In closed testing"
+banner: "/assets/images/games/cyberpunk3d-city-banner.webp"
+banner_alt: "Cyberpunk 3D: a flying car over a wet neon avenue in the rain"
+image: "/assets/images/games/cyberpunk3d-city-og.webp"
+image_alt: "Cyberpunk 3D: a rainy neon street with flying cars"
+thumbnail: "/assets/images/games/cyberpunk3d-city-card.webp"
 game_icon: "/assets/images/icons/game-cyberpunk.png"
-description: "A Wear OS 3D game set in a neon city. The studio's pilot project, now in testing."
-seo_description: "Cyberpunk 3D is a real-time 3D Wear OS game set in a neon city: the studio's pilot project, now in testing. Public download is not available yet."
+description: "A live neon city on a round watch screen: a 60-second benchmark run, a stress test and free flight. Now in closed testing."
+seo_description: "Cyberpunk 3D is a real-time 3D benchmark for Wear OS set in a neon city: a 60-second run, a stress test and free flight. The closed test is open."
+last_modified_at: 2026-12-31
 order: 1
-tester_cta: false
+tester_cta: true
+test_url: "/games/cyberpunk-3d/test/"
 page_id: "game-cyberpunk-3d"
 permalink: /games/cyberpunk-3d/
 lang: en
 specs:
   platform: "Wear OS (target)"
-  engine: "Unity 6 (6000.6.5f1, URP)"
+  engine: "Unity 6 (6000.7.1f1, URP)"
   performance: "Not yet published"
-  rotary: "Rotary controls"
-  status: "In testing (pilot project)"
+  rotary: "Crown or bezel, and touch"
+  status: "In closed testing"
+gallery_title: "Screenshots"
+gallery_first: true
+gallery_style: watch
+media_note: "Captured in the Unity Editor from the current development version and shown as on a round watch. The closed test may still have an earlier version that looks different."
 screenshots:
-  - type: video
-    src: "/assets/images/games/cyberpunk3d-video1.webm"
   - type: image
-    thumb: "/assets/images/games/cyberpunk3d-screen2-thumb.webp"
-    full: "/assets/images/games/cyberpunk3d-screen2-full.webp"
-  - type: video
-    src: "/assets/images/games/cyberpunk3d-video2.webm"
-  - type: video
-    src: "/assets/images/games/cyberpunk3d-video3.webm"
+    thumb: "/assets/images/games/cyberpunk3d-menu.webp"
+    full: "/assets/images/games/cyberpunk3d-menu.webp"
+    size: 908
+    title: "Main menu"
+    caption: "Five city signs. Turn the crown or swipe to fly to the next one."
+    alt: "Cyberpunk 3D main menu: a yellow Play sign over a wet street and an orange flying taxi"
   - type: image
-    thumb: "/assets/images/games/cyberpunk3d-screen3-thumb.webp"
-    full: "/assets/images/games/cyberpunk3d-screen3-full.webp"
+    thumb: "/assets/images/games/cyberpunk3d-city-card.webp"
+    full: "/assets/images/games/cyberpunk3d-city-card.webp"
+    size: 908
+    title: "The avenue"
+    caption: "Neon, rain and a road that reflects both."
+    alt: "A neon avenue in the rain with a flying car on a round screen"
   - type: image
-    thumb: "/assets/images/games/cyberpunk3d-screen4-thumb.webp"
-    full: "/assets/images/games/cyberpunk3d-screen4-full.webp"
+    thumb: "/assets/images/games/cyberpunk3d-rain.webp"
+    full: "/assets/images/games/cyberpunk3d-rain.webp"
+    size: 908
+    title: "Wet streets"
+    caption: "One side of the avenue is cyan, the other pink."
+    alt: "A wet street with pink and cyan light and signs in the distance"
   - type: image
-    thumb: "/assets/images/games/cyberpunk3d-screen5-thumb.webp"
-    full: "/assets/images/games/cyberpunk3d-screen5-full.webp"
+    thumb: "/assets/images/games/cyberpunk3d-traffic.webp"
+    full: "/assets/images/games/cyberpunk3d-traffic.webp"
+    size: 908
+    title: "Traffic"
+    caption: "A run starts with 45 flying vehicles."
+    alt: "Flying cars and a bus over the avenue"
+  - type: image
+    thumb: "/assets/images/games/cyberpunk3d-skyline.webp"
+    full: "/assets/images/games/cyberpunk3d-skyline.webp"
+    size: 908
+    title: "Skyline"
+    caption: "The camera passes over the roofs of the city."
+    alt: "A flying taxi beside a giant noodle box on a roof"
+  - type: image
+    thumb: "/assets/images/games/cyberpunk3d-market.webp"
+    full: "/assets/images/games/cyberpunk3d-market.webp"
+    size: 908
+    title: "Night market"
+    caption: "Warm light, stalls and signs above the street."
+    alt: "The night market with yellow windows and a parked car"
+  - type: image
+    thumb: "/assets/images/games/cyberpunk3d-freeplay-sign.webp"
+    full: "/assets/images/games/cyberpunk3d-freeplay-sign.webp"
+    size: 908
+    title: "Freeplay sign"
+    caption: "Tap the sign to start a free flight."
+    alt: "The cyan Freeplay sign in the main menu"
+  - type: image
+    thumb: "/assets/images/games/cyberpunk3d-freeplay.webp"
+    full: "/assets/images/games/cyberpunk3d-freeplay.webp"
+    size: 908
+    title: "Free flight"
+    caption: "Speed on the lower rim, height on the left."
+    alt: "Free flight over the city at 12 metres per second and 9 metres high"
 faq:
   - question: "What is Cyberpunk 3D?"
-    answer: "Cyberpunk 3D is a Wear OS 3D game set in a real-time neon city. It is the studio's pilot project for its Wear OS SDK. It is in active development and in testing, and it will come out of testing soon."
-  - question: "What kind of game is Cyberpunk 3D?"
-    answer: "It is built for short sessions on a round screen. The look is dark, high-contrast and neon-heavy, and the controls are designed around the rotary bezel and watch input."
+    answer: "Cyberpunk 3D is a real-time 3D benchmark for Wear OS that looks like a game. A camera flies through a neon city for 60 seconds while the traffic grows, and at the end you get a score."
+  - question: "What can I do in it?"
+    answer: "Start a benchmark run, compare it with your ten best scores, or fly through the city yourself in Freeplay: drag to look around, and turn the crown or bezel to change speed."
   - question: "What smartwatches are compatible with Cyberpunk 3D?"
     answer: "Wear OS is the intended platform. The minimum OS version and tested watch models for a public release have not been confirmed yet."
+  - question: "Are there ads or tracking?"
+    answer: "There are no ads and no in-app purchases. Analytics are optional, and the game asks before it sends anything."
   - question: "How do I get Cyberpunk 3D on my smartwatch?"
-    answer: "Cyberpunk 3D is still in testing and is not publicly available. No release date or store link has been announced. Follow Wrist & Pocket Studio for updates."
+    answer: "Cyberpunk 3D is in closed testing and is not publicly available yet. You can join the free test in three steps with the Become a Beta Tester button at the top of this page."
 ---
 
-Cyberpunk 3D is the studio's pilot project for its Wear OS SDK. It is a real-time 3D game set in a neon city on a watch-sized screen. It is in active development and in testing, and it will come out of testing soon.
+## A neon city on your wrist
 
-The development media below shows the visual scene and an on-screen performance overlay. We have not published device performance results or battery-life figures yet.
+**Cyberpunk 3D** is a benchmark for Wear OS that looks like a game. It draws a live 3D city on a round screen: wet streets, glowing signs, rain and flying cars.
+
+## What is inside
+
+- **Benchmark run.** 60 seconds, with a changing set of camera shots.
+- **Stress test.** A run starts with 45 flying vehicles and adds 20 more at a time while the watch keeps up.
+- **A score at the end.** The ten best stay on the watch with date and time.
+- **Freeplay.** Fly through the city yourself: drag to look around, turn the crown or bezel to change speed.
+- **15 languages.** No ads and no in-app purchases.
+
+We have not published device performance results or battery-life figures yet.
+
+## Join the test
+
+The closed test is open. The [tester page](/games/cyberpunk-3d/test/) has the three steps and what we would like you to check.
 
 ## Compatibility
 
-Wear OS is the intended platform. Minimum OS requirements and tested watch models have not been confirmed for a public release.
+Wear OS is the intended platform. Minimum OS requirements and tested watch models have not been confirmed for a public release, and no release date has been announced.
 
-## Updates & support
-
-Public download is not available. No release date has been announced.
+The city is built with base 3D models by Synty Studios. Music by Ovani Sound. Made with Unity.
 
 [Development notes](/blog/) · [Contact & support](/contact/)
