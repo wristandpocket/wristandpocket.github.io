@@ -9,34 +9,37 @@ permalink: /privacy/
 
 <div class="privacy-page fade-in">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 29, 2026</p>
-    <p><strong>Product configuration:</strong> This policy gives a studio-wide baseline. The services described below depend on the configuration, features, providers, and consent flow of each product. The presence of an SDK API alone does not confirm that data is collected or transmitted.</p>
+    <p class="updated">Last updated: December 31, 2026</p>
+    <p><strong>In short:</strong> Our games can tell us how they run and what watch or phone they run on, and only after you agree. We do not collect information about you as a person: no name, email, phone number, account, contacts, photos, microphone, camera or exact location.</p>
 
     <section>
         <h2>1. Scope</h2>
-        <p>This Privacy Policy explains how Wrist &amp; Pocket Studio handles data in our games, applications, and website. Products can differ in their features, providers, storage, audiences, and notices. A product-specific notice or store disclosure adds to this baseline and controls details for that product.</p>
+        <p>This policy covers all games and apps of Wrist &amp; Pocket Studio, including Cyberpunk 3D, GRIDBREAK, Neko, Kingdom Click (Pocket Game), Dish of Chaos and PulseDash, and this website. All our games use the same system, so the same rules apply to each of them. The Google Play page of a game may add details about that game.</p>
 
-        <h2>2. Studio-wide baseline</h2>
-        <p>Depending on a product's configuration, we may process limited technical, usage, support, or security information needed to operate and maintain that product. The exact data, purpose, retention, and provider are product-specific; examples in this policy are not a promise that every product collects the same information.</p>
-        <p>We do not use this page to claim universal anonymity, universal deletion, or one consent flow for every product. Please use the in-app and store disclosures for the product you use.</p>
+        <h2>2. Your choice</h2>
+        <p>On the first start a game asks if you want to help improve it. Until you agree, it sends us nothing. If you say no, you can still play everything, and you can change your mind at any time in the settings of the game.</p>
 
-        <h2>3. GRIDBREAK data and consent</h2>
-        <p>In the configured GRIDBREAK release path, the game does not require an account. Before its Analytics provider can receive Product events, the game presents an explicit choice: <strong>Allow Analytics</strong> or <strong>Play Without Analytics</strong>. Refusing does not block gameplay, and you can change the choice in Settings.</p>
-        <p>After opt-in, the configured GRIDBREAK Product path may send technical session and attempt identifiers, event time, active gameplay time, app/build and SDK version information, route steps, bounded gameplay progress, selected milestones, save schema/revision correlation, and allowlisted save-error information to Unity Analytics. It does not intentionally send your name, email address, precise location, contacts, microphone or camera content, or raw local save/world data.</p>
-        <p>The configured path is intended not to send these Product Analytics events before a choice or after refusal/revocation. The released product's actual configuration and notices control what applies. Local saves are independent of Analytics consent.</p>
-        <p>Other configured product paths, including Pocket Game, Dish of Chaos, and Cyberpunk 3D, may use the same explicit choice before a provider receives Product events. Depending on the product, those events may contain route steps, bounded gameplay progress, run results, or aggregate benchmark measurements such as frame-rate, memory, and battery summaries. Product event fields are designed not to include names, email addresses, precise location, contacts, microphone or camera content, raw save/world data, or device model identifiers. Exact fields and provider availability remain product- and release-specific.</p>
+        <h2>3. What a game sends if you agree</h2>
+        <ul>
+            <li>The device: model, Android version, processor, graphics, memory, screen, language, battery and sound volume.</li>
+            <li>The country, worked out from your IP address.</li>
+            <li>How the game runs: frame rate, loading time, memory, battery use, temperature state and error types (without the text of the error).</li>
+            <li>How the game is played: the screens you open, taps, settings you change, runs, results and progress.</li>
+            <li>Security checks: whether the app is genuine and which store installed it, whether the device is an emulator or rooted, and whether developer tools are on.</li>
+            <li>Two technical numbers: a random installation number and a number made from the Android ID of the device (a hash). They do not tell us who you are, but they stay the same between launches, so the law in some countries treats them as personal data.</li>
+        </ul>
+        <p>The exact list differs a little from game to game. Your saves, records and settings stay on your device.</p>
 
-        <h2>4. Service providers</h2>
-        <p>When enabled for a product, Unity Analytics may be used as its configured Analytics provider after you opt in. Unity may process data under its own terms. Learn more in the <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a>.</p>
-        <p>Our applications may also be distributed through Google Play, which may process store, installation, device, and diagnostic data under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. Platform processing is separate from the GRIDBREAK Product event fields described above and may vary by product and platform.</p>
+        <h2>4. Who processes the data</h2>
+        <p>The data goes to Unity Analytics, a service of Unity that processes it for us. Read the <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a>.</p>
+        <p>Our games are distributed through Google Play. Google processes store, installation and diagnostic data itself, under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
 
-        <h2>5. How we use data</h2>
-        <p>For a particular product, we use data for the purposes described in its configuration and notices, such as operating features, support, security, reliability, or understanding usage. For configured products, opted-in Analytics data may be used to understand sessions, route progression, bounded gameplay progress, run outcomes, benchmark summaries, compatibility, and stability. These Product Analytics paths are not used for advertising or to sell personal data.</p>
+        <h2>5. How we use the data</h2>
+        <p>We use it to find and fix problems, to see which devices a game runs well on, to make the games better and to protect them from tampering. We do not use it for advertising and we do not sell it.</p>
 
-        <h2>6. Storage, sharing, and deletion</h2>
-        <p>Storage and account features vary by product. In GRIDBREAK, saves are local to the supported device or browser storage and independent of Analytics consent. GRIDBREAK does not create an account for saving, provide cloud saves, or provide cross-device save transfer.</p>
-        <p>Provider retention periods, regions, exports, backups, and deletion completion depend on the configured service and account. When you disable Analytics in Settings in a configured product, future Product Analytics event collection stops; a later explicit opt-in may resume collection. Withdrawing consent in the app does not automatically delete previously transmitted data, and aggregated or anonymized data may not be individually deletable.</p>
-        <p>You can request review or deletion of data associated with our applications at <a href="mailto:wristandpocket.studio@gmail.com">wristandpocket.studio@gmail.com</a>. Include the app name and relevant details that may help us locate the data. We may need additional information to verify or process the request.</p>
+        <h2>6. Storage and deletion</h2>
+        <p>By default Unity <a href="https://docs.unity.com/en-us/analytics/privacy-and-consent/privacy-overview" target="_blank" rel="noopener noreferrer">keeps personal data for 13 months</a> and then deletes it. When you turn the help off in the settings, the game stops sending data. What was sent before is not deleted automatically.</p>
+        <p>To ask us to delete data, write to <a href="mailto:wristandpocket.studio@gmail.com">wristandpocket.studio@gmail.com</a>. Name the game, your device model and roughly when you played: we do not know who you are, so this helps us find the right data. The games have no accounts, so there is no account to delete.</p>
 
         <h2>7. Security</h2>
         <p>We use reasonable technical and organizational measures for the data we process. Online services cannot guarantee complete security, and this policy does not promise a particular security or deletion result from a third-party provider.</p>
