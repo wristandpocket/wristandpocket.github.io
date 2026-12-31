@@ -56,7 +56,7 @@
     "games_hub_body": [
       "I build small games for Wear OS smartwatches. I design them for short sessions, the round screen and rotary input. On my priority list, battery use and watch UX come before raw graphics. A watch screen has only a few seconds of attention to earn, so every screen has to explain itself at a glance.",
       "My rule is no shovelware: native Wear OS builds, round-display ergonomics and offline gameplay, not bundles of tiny filler games.",
-      "The projects on this page are at different stages. Cyberpunk 3D is the studio's pilot project for its Wear OS SDK. It is a real-time 3D game set in a neon city. It is in active development and in testing, and it will come out of testing soon. There is no public download yet, and I do not have a release date to share.",
+      "The projects on this page are at different stages. Cyberpunk 3D is the one you can try now: a rainy neon city that you fly around yourself, with a 3D benchmark inside. It is in closed testing and I need people with Wear OS watches. <a href=\"/games/cyberpunk-3d/test/\">Joining takes three steps</a> and it is free. There is no public download yet, and I do not have a release date to share.",
       "Feed Me, Loser! is a satirical virtual pet that you feed, look after and exercise with the rotary bezel. It is archived in legacy maintenance, which means no new work without a separate decision. Its pages keep the design notes and development media, but it is not a current tester build.",
       "More games are in development. I am not naming them on this page yet. I will share news about each one in the studio's development notes once there is something worth showing.",
       "Each game page shows its current status, the development media I have, and an FAQ. Where a fact is not confirmed yet, such as the minimum Wear OS version or the tested watch models, the page says so instead of guessing.",
@@ -121,8 +121,8 @@
     "studio_more": "More about Ihor",
     "studio_write": "Email the studio",
     "tester_title": "Test Cyberpunk 3D on your watch",
-    "tester_lead": "Cyberpunk 3D is in closed testing on Google Play. Join in three steps, play it on your Wear OS watch and help shape the game before it goes public. The test is free.",
-    "tester_meta": "Join the free closed test of Cyberpunk 3D, a real-time 3D game for Wear OS watches: three steps to join, what to check and how to send feedback.",
+    "tester_lead": "Cyberpunk 3D is in closed testing on Google Play. Join in three steps, fly around a neon city on your Wear OS watch and tell me what feels wrong before everyone else gets it. The test is free.",
+    "tester_meta": "Fly around a neon city on your Wear OS watch before the release: join the free closed test of Cyberpunk 3D in three steps and tell me what to fix.",
     "tester_steps_heading": "How to join",
     "tester_step1": "Join the Wrist & Pocket Beta Testers Google group with the Google account you use on your watch.",
     "tester_step1_cta": "Open the Google group",
@@ -133,7 +133,7 @@
     "tester_checks": [
       "How smooth the game feels on your watch.",
       "Whether the text is easy to read on a round screen.",
-      "Whether the bezel or crown controls feel natural."
+      "Whether flying in Freeplay feels right, with a finger and with the bezel or crown."
     ],
     "tester_stay": "Please keep the game installed for 14 days and open it a few times, not just once. Google lets a new studio release a game to everyone only after 12 testers have stayed in the test for 14 days.",
     "tester_feedback_heading": "How to send feedback",
@@ -198,7 +198,7 @@
       "Я створюю невеликі ігри для смарт-годинників на Wear OS. Я проєктую їх для коротких сесій, круглого екрана й обертового керування. У моєму списку пріоритетів витрата батареї та UX годинника стоять вище за графіку.",
       "На годиннику немає місця для довгих пояснень, тому кожен екран має бути зрозумілим з першого погляду. Саме це я перевіряю першим у кожній грі.",
       "Моє правило: жодних порожніх одноденок. Нативні збірки для Wear OS, ергономіка круглого екрана та офлайн-геймплей, а не пачки дрібних мініігор.",
-      "Проєкти на цій сторінці перебувають на різних етапах. Cyberpunk 3D — пілотний проєкт студії для Wear OS SDK. Це 3D-гра в реальному часі, дія якої відбувається в неоновому місті. Вона перебуває в активній розробці та тестуванні й незабаром вийде з тестування. Публічного завантаження поки немає, і дати релізу я назвати не можу.",
+      "Проєкти на цій сторінці перебувають на різних етапах. Cyberpunk 3D можна спробувати вже зараз: це дощове неонове місто, яким ви літаєте самі, а всередині є ще й 3D-бенчмарк. Гра в закритому тестуванні, і мені потрібні люди з годинниками на Wear OS. <a href=\"/uk/games/cyberpunk-3d/test/\">Приєднатися можна за три кроки</a>, це безкоштовно. Публічного завантаження поки немає, і дати релізу я назвати не можу.",
       "Feed Me, Loser! — сатиричний віртуальний вихованець, якого ви годуєте, доглядаєте й тренуєте обертанням безеля. Гра в архіві, у режимі підтримки застарілого проєкту: нова робота без окремого рішення не ведеться. Сторінки зберігають нотатки з дизайну та матеріали розробки, але це не актуальна тестова збірка.",
       "Ще кілька ігор у розробці. Поки що я не називаю їх на цій сторінці. Новини про кожну з них з'являтимуться в нотатках про розробку студії, коли буде що показати.",
       "Кожна сторінка гри показує поточний статус, матеріали розробки та FAQ. Якщо якогось факту ще немає в підтвердженому вигляді, наприклад мінімальної версії Wear OS або перевірених моделей годинників, сторінка прямо про це пише, а не вгадує.",
@@ -263,8 +263,8 @@
     "studio_more": "Більше про Ігоря",
     "studio_write": "Написати студії",
     "tester_title": "Протестуйте Cyberpunk 3D на своєму годиннику",
-    "tester_lead": "Cyberpunk 3D проходить закрите тестування в Google Play. Приєднайтеся за три кроки, пограйте на годиннику з Wear OS і допоможіть зробити гру кращою до публічного випуску. Тест безкоштовний.",
-    "tester_meta": "Приєднайтеся до безкоштовного закритого тесту Cyberpunk 3D, 3D-гри в реальному часі для годинників на Wear OS: три кроки, що перевірити і як надіслати відгук.",
+    "tester_lead": "Cyberpunk 3D проходить закрите тестування в Google Play. Приєднайтеся за три кроки, політайте неоновим містом на годиннику з Wear OS і напишіть, що не так, поки гра не вийшла для всіх. Тест безкоштовний.",
+    "tester_meta": "Політайте неоновим містом на годиннику з Wear OS ще до релізу: приєднайтеся до безкоштовного закритого тесту Cyberpunk 3D за три кроки.",
     "tester_steps_heading": "Як приєднатися",
     "tester_step1": "Вступіть у Google-групу Wrist & Pocket Beta Testers з тим акаунтом Google, який використовуєте на годиннику.",
     "tester_step1_cta": "Відкрити Google-групу",
@@ -275,7 +275,7 @@
     "tester_checks": [
       "Наскільки плавно гра працює на вашому годиннику.",
       "Чи легко читати текст на круглому екрані.",
-      "Чи зручно керувати безелем або коронкою."
+      "Чи зручно літати у Freeplay пальцем і безелем або коронкою."
     ],
     "tester_stay": "Будь ласка, тримайте гру встановленою 14 днів і відкривайте її кілька разів, а не один. Google дозволяє новій студії випустити гру для всіх лише після того, як 12 тестерів пробудуть у тесті протягом 14 днів.",
     "tester_feedback_heading": "Як надіслати відгук",
@@ -340,7 +340,7 @@
       "Я делаю небольшие игры для смарт-часов на Wear OS. Я проектирую их для коротких сессий, круглого экрана и вращающегося безеля. В моём списке приоритетов расход батареи и UX часов стоят выше графики.",
       "На часах нет места для длинных объяснений, поэтому каждый экран должен быть понятен с первого взгляда. Именно это я проверяю первым в каждой игре.",
       "Моё правило: никаких проходных пустышек. Нативные сборки для Wear OS, эргономика круглого экрана и офлайн-геймплей, а не наборы мелких мини-игр.",
-      "Проекты на этой странице находятся на разных этапах. Cyberpunk 3D — пилотный проект студии для Wear OS SDK. Это 3D-игра в реальном времени, действие которой происходит в неоновом городе. Она находится в активной разработке и тестировании и скоро выйдет из тестирования. Публичной загрузки пока нет, и дату релиза я назвать не могу.",
+      "Проекты на этой странице находятся на разных этапах. Cyberpunk 3D можно попробовать уже сейчас: это дождливый неоновый город, по которому вы летаете сами, а внутри есть ещё и 3D-бенчмарк. Игра в закрытом тестировании, и мне нужны люди с часами на Wear OS. <a href=\"/ru/games/cyberpunk-3d/test/\">Присоединиться можно за три шага</a>, это бесплатно. Публичной загрузки пока нет, и дату релиза я назвать не могу.",
       "Feed Me, Loser! — сатирический виртуальный питомец, которого нужно кормить, заботиться о нём и тренировать вращением безеля. Игра в архиве, в режиме поддержки устаревшего проекта: новая работа без отдельного решения не ведётся. Страницы сохраняют заметки о дизайне и материалы разработки, но это не актуальная тестовая сборка.",
       "Ещё несколько игр в разработке. Пока я не называю их на этой странице. Новости о каждой появятся в заметках о разработке студии, когда будет что показать.",
       "Каждая страница игры показывает текущий статус, материалы разработки и FAQ. Если какого-то факта ещё нет в подтверждённом виде, например минимальной версии Wear OS или проверенных моделей часов, страница прямо об этом пишет, а не угадывает.",
@@ -405,8 +405,8 @@
     "studio_more": "Подробнее об Игоре",
     "studio_write": "Написать студии",
     "tester_title": "Протестируйте Cyberpunk 3D на своих часах",
-    "tester_lead": "Cyberpunk 3D проходит закрытое тестирование в Google Play. Присоединяйтесь за три шага, поиграйте на часах с Wear OS и помогите улучшить игру до публичного выпуска. Тест бесплатный.",
-    "tester_meta": "Присоединяйтесь к бесплатному закрытому тесту Cyberpunk 3D, 3D-игры в реальном времени для часов на Wear OS: три шага, что проверить и как отправить отзыв.",
+    "tester_lead": "Cyberpunk 3D проходит закрытое тестирование в Google Play. Присоединяйтесь за три шага, полетайте по неоновому городу на часах с Wear OS и напишите, что не так, пока игра не вышла для всех. Тест бесплатный.",
+    "tester_meta": "Полетайте по неоновому городу на часах с Wear OS ещё до релиза: присоединяйтесь к бесплатному закрытому тесту Cyberpunk 3D за три шага.",
     "tester_steps_heading": "Как присоединиться",
     "tester_step1": "Вступите в Google-группу Wrist & Pocket Beta Testers с тем аккаунтом Google, который используете на часах.",
     "tester_step1_cta": "Открыть Google-группу",
@@ -417,7 +417,7 @@
     "tester_checks": [
       "Насколько плавно игра работает на ваших часах.",
       "Легко ли читать текст на круглом экране.",
-      "Удобно ли управлять безелем или колёсиком."
+      "Удобно ли летать во Freeplay пальцем и безелем или коронкой."
     ],
     "tester_stay": "Пожалуйста, держите игру установленной 14 дней и открывайте её несколько раз, а не один. Google разрешает новой студии выпустить игру для всех только после того, как 12 тестировщиков пробудут в тесте в течение 14 дней.",
     "tester_feedback_heading": "Как отправить отзыв",
@@ -482,7 +482,7 @@
       "저는 Wear OS 스마트워치용 작은 게임을 만듭니다. 짧은 플레이 세션, 둥근 화면, 회전 베젤 입력을 기준으로 설계합니다. 제 우선순위 목록에서는 그래픽보다 배터리 사용과 워치 UX가 먼저입니다.",
       "시계 화면에는 긴 설명을 넣을 자리가 없어서, 모든 화면은 한눈에 이해되어야 한다고 생각합니다. 저는 게임을 만들 때 이 점을 가장 먼저 확인합니다.",
       "제 원칙은 얇은 콘텐츠를 억지로 채운 게임 묶음을 만들지 않는 것입니다. 네이티브 Wear OS 빌드, 둥근 화면에 맞춘 인체공학, 오프라인 플레이를 지향합니다.",
-      "이 페이지의 프로젝트들은 서로 다른 단계에 있습니다. Cyberpunk 3D는 Wear OS SDK를 위한 스튜디오의 파일럿 프로젝트입니다. 네온 도시를 배경으로 한 실시간 3D 게임이며, 현재 활발히 개발 중이고 테스트 단계에 있어 곧 테스트를 마칠 예정입니다. 아직 공개 다운로드는 없고, 제가 공유할 수 있는 출시일도 없습니다.",
+      "이 페이지의 프로젝트들은 서로 다른 단계에 있습니다. Cyberpunk 3D는 지금 해 볼 수 있습니다. 비 내리는 네온 도시를 직접 날아다니는 게임이고, 안에 3D 벤치마크도 있습니다. 현재 비공개 테스트 중이며 Wear OS 워치를 가진 분들이 필요합니다. <a href=\"/ko/games/cyberpunk-3d/test/\">세 단계로 무료로 참여할 수 있습니다</a>. 아직 공개 다운로드는 없고, 제가 공유할 수 있는 출시일도 없습니다.",
       "Feed Me, Loser!는 먹이를 주고 돌보며 회전 베젤로 운동을 시키는 풍자적인 가상 반려동물 게임입니다. 현재 레거시 유지보수 상태로 보관되어 있어, 별도 결정 없이 새 작업은 진행하지 않습니다. 페이지에는 설계 노트와 개발 자료가 남아 있지만 현재 테스트 빌드는 아닙니다.",
       "그 밖에도 여러 게임을 개발 중입니다. 아직 이 페이지에서 이름을 밝히지는 않겠습니다. 보여 드릴 만한 단계가 되면 스튜디오 개발 기록에서 소식을 전하겠습니다.",
       "각 게임 페이지에는 현재 상태, 개발 자료, FAQ가 있습니다. 최소 Wear OS 버전이나 테스트된 시계 모델처럼 아직 확인되지 않은 사실은 추측하지 않고 그렇다고 적어 둡니다.",
@@ -547,8 +547,8 @@
     "studio_more": "이호르 더 알아보기",
     "studio_write": "스튜디오에 문의하기",
     "tester_title": "내 워치에서 Cyberpunk 3D 테스트하기",
-    "tester_lead": "Cyberpunk 3D는 Google Play에서 비공개 테스트 중입니다. 세 단계로 참여해 Wear OS 워치에서 플레이하고, 공개 출시 전에 게임을 함께 다듬어 주세요. 테스트는 무료입니다.",
-    "tester_meta": "Wear OS 워치용 실시간 3D 게임 Cyberpunk 3D의 무료 비공개 테스트에 참여하세요. 참여 방법 세 단계, 확인할 점, 피드백 보내는 방법을 안내합니다.",
+    "tester_lead": "Cyberpunk 3D는 Google Play에서 비공개 테스트 중입니다. 세 단계로 참여해 Wear OS 워치에서 네온 도시를 날아 보고, 모두에게 공개되기 전에 이상한 점을 알려 주세요. 테스트는 무료입니다.",
+    "tester_meta": "출시 전에 Wear OS 워치에서 네온 도시를 날아 보세요. Cyberpunk 3D 무료 비공개 테스트에 세 단계로 참여하고 고칠 점을 알려 주세요.",
     "tester_steps_heading": "참여 방법",
     "tester_step1": "워치에서 사용하는 Google 계정으로 Wrist & Pocket Beta Testers Google 그룹에 가입하세요.",
     "tester_step1_cta": "Google 그룹 열기",
@@ -559,7 +559,7 @@
     "tester_checks": [
       "게임이 내 워치에서 얼마나 부드럽게 느껴지는지.",
       "원형 화면에서 글자를 읽기 쉬운지.",
-      "베젤이나 크라운 조작이 자연스러운지."
+      "Freeplay에서 손가락과 베젤 또는 크라운으로 나는 느낌이 자연스러운지."
     ],
     "tester_stay": "14일 동안 게임을 삭제하지 말고 한 번이 아니라 여러 번 실행해 주세요. Google은 12명의 테스터가 14일 동안 테스트에 남아 있어야 새 스튜디오가 게임을 모두에게 출시할 수 있도록 합니다.",
     "tester_feedback_heading": "피드백 보내는 방법",
@@ -623,7 +623,7 @@
     "games_hub_body": [
       "Tworzę niewielkie gry na smartwatche z Wear OS. Projektuję je z myślą o krótkich sesjach, okrągłym ekranie i sterowaniu obrotowym. Na mojej liście priorytetów czas pracy na baterii i wygoda obsługi zegarka stoją wyżej niż sama grafika. Ekran zegarka ma tylko kilka sekund uwagi użytkownika, więc każdy widok musi tłumaczyć się sam na pierwszy rzut oka.",
       "Moja zasada to zero tandety: natywne kompilacje na Wear OS, ergonomia okrągłego wyświetlacza i rozgrywka offline, a nie zbiory drobnych zapychaczy.",
-      "Projekty na tej stronie znajdują się na różnych etapach. Cyberpunk 3D to pilotażowy projekt studia dla Wear OS SDK. Jest to gra 3D czasu rzeczywistego osadzona w neonowym mieście. Trwają aktywne prace i testy, które wkrótce się zakończą. Publiczne pobieranie nie jest jeszcze dostępne i nie mogę podać daty premiery.",
+      "Projekty na tej stronie znajdują się na różnych etapach. Cyberpunk 3D możesz wypróbować już teraz: to deszczowe neonowe miasto, po którym latasz samodzielnie, a w środku jest też benchmark 3D. Gra jest w testach zamkniętych i potrzebuję osób z zegarkami z Wear OS. <a href=\"/pl/games/cyberpunk-3d/test/\">Dołączysz w trzech krokach</a>, bezpłatnie. Publiczne pobieranie nie jest jeszcze dostępne i nie mogę podać daty premiery.",
       "Feed Me, Loser! to satyryczny wirtualny zwierzak, którego karmisz, pielęgnujesz i trenujesz obrotowym bezelem. Gra trafiła do archiwum w trybie wsparcia archiwalnego, co oznacza brak nowych prac bez osobnej decyzji. Strony zachowują notatki projektowe i materiały rozwojowe, ale nie jest to aktualna wersja testowa.",
       "Kolejne gry są w produkcji. Na tej stronie jeszcze nie podaję ich tytułów. Informacje o każdej z nich pojawią się w notatkach deweloperskich studia, gdy będzie co pokazać.",
       "Każda strona gry zawiera aktualny status, dostępne materiały z prac oraz FAQ. Tam, gdzie dany fakt nie został jeszcze potwierdzony — na przykład minimalna wersja Wear OS czy przetestowane modele zegarków — strona mówi o tym wprost zamiast zgadywać.",
@@ -688,8 +688,8 @@
     "studio_more": "Więcej o Ihorze",
     "studio_write": "Napisz do studia",
     "tester_title": "Przetestuj Cyberpunk 3D na swoim zegarku",
-    "tester_lead": "Cyberpunk 3D jest w zamkniętych testach w Google Play. Dołącz w trzech krokach, zagraj na zegarku z Wear OS i pomóż ulepszyć grę przed publiczną premierą. Test jest bezpłatny.",
-    "tester_meta": "Dołącz do bezpłatnego zamkniętego testu Cyberpunk 3D, gry 3D w czasie rzeczywistym na zegarki z Wear OS: trzy kroki, co sprawdzić i jak wysłać opinię.",
+    "tester_lead": "Cyberpunk 3D jest w zamkniętych testach w Google Play. Dołącz w trzech krokach, polataj po neonowym mieście na zegarku z Wear OS i napisz, co jest nie tak, zanim gra trafi do wszystkich. Test jest bezpłatny.",
+    "tester_meta": "Polataj po neonowym mieście na zegarku z Wear OS jeszcze przed premierą: dołącz do bezpłatnych testów zamkniętych Cyberpunk 3D w trzech krokach.",
     "tester_steps_heading": "Jak dołączyć",
     "tester_step1": "Dołącz do grupy Google Wrist & Pocket Beta Testers kontem Google, którego używasz na zegarku.",
     "tester_step1_cta": "Otwórz grupę Google",
@@ -700,7 +700,7 @@
     "tester_checks": [
       "Jak płynnie gra działa na Twoim zegarku.",
       "Czy tekst jest czytelny na okrągłym ekranie.",
-      "Czy sterowanie pierścieniem lub koronką jest wygodne."
+      "Czy wygodnie się lata w trybie Freeplay palcem oraz bezelem lub koronką."
     ],
     "tester_stay": "Prosimy, nie odinstalowuj gry przez 14 dni i otwórz ją kilka razy, a nie tylko raz. Google pozwala nowemu studiu wydać grę dla wszystkich dopiero wtedy, gdy 12 testerów pozostanie w teście przez 14 dni.",
     "tester_feedback_heading": "Jak wysłać opinię",

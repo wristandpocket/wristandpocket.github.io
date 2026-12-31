@@ -15,6 +15,7 @@
 const fs = require('fs');
 const path = require('path');
 const cp = require('child_process');
+const { checkGameStyle } = require('./game-style');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const LANGS = ['en', 'uk', 'ru', 'ko', 'pl'];
@@ -203,6 +204,9 @@ const SCAFFOLD_PLACEHOLDERS = [
   'Write the English source copy first, then translate this version.',
   'Write the game pitch and feature sections.',
   'Write page content.',
+  'Say where the pictures were captured and from which version.',
+  'One sentence: what the player does here.',
+  'Write the answer.',
   'Translate content.',
   '<!-- Translate from ',
   '[TRANSLATE]'
@@ -224,6 +228,7 @@ function contentFiles() {
 function validateFrontMatter() {
   const byPageId = new Map();
   const byPrivacyPermalink = new Map();
+  const games = [];
 
   for (const file of contentFiles()) {
     const text = read(file);
@@ -284,7 +289,8 @@ function validateFrontMatter() {
       if (!fm.description || /TODO/i.test(fm.description)) {
         addError(`${file} game description must be publication-ready.`);
       }
-      const assetKeys = ['banner', 'thumbnail', 'game_icon', 'image'];
+      games.push({ file, fm });
+      const assetKeys = ['thumbnail', 'game_icon', 'image'];
       for (const key of assetKeys) {
         if (!fm[key]) {
           addError(`${file} game page is missing ${key}.`);
@@ -331,6 +337,8 @@ function validateFrontMatter() {
       }
     }
   }
+
+  for (const problem of checkGameStyle(games, ROOT)) addError(problem);
 
   for (const [pageId, entries] of byPageId) {
     const langs = new Set(entries.map(entry => entry.fm.lang));

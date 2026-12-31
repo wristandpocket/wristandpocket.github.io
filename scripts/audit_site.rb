@@ -73,7 +73,7 @@ docs.each do |file, doc|
         check.call(objects.none? { |object| object['@type'] == 'BreadcrumbList' }, route, 'homepage emits self-referential BreadcrumbList')
       end
       objects.each do |object|
-        if %w[CreativeWork BlogPosting CollectionPage WebPage AboutPage].include?(object['@type'])
+        if %w[CreativeWork VideoGame BlogPosting CollectionPage WebPage AboutPage].include?(object['@type'])
           identity = object['url'] || object.dig('mainEntityOfPage', '@id')
           check.call(identity == url, route, 'JSON-LD identity differs from canonical')
         elsif object['@type'] == 'SoftwareApplication'

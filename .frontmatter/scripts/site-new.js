@@ -14,7 +14,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..', '..');
-const LANGS = ['en', 'uk', 'ru', 'ko'];
+const LANGS = ['en', 'uk', 'ru', 'ko', 'pl'];
 const DEFAULT_LANG = 'en';
 
 function usage() {
@@ -169,12 +169,15 @@ function createGame(args) {
       '---',
       'layout: game',
       'title: ' + yamlString(localizedTitle(title, lang)),
+      'seo_title: ' + yamlString(title + ': '),
       'badge: ' + yamlString(badge),
-      'banner: "/assets/images/default-social-card.webp"',
-      'image: "/assets/images/default-social-card.webp"',
-      'thumbnail: "/assets/images/default-social-card.webp"',
-      'game_icon: "/assets/images/icons/beta.png"',
+      'status_label: "In development"',
+      'image: "/assets/images/games/' + slug + '-og.webp"',
+      'image_alt: "Describe the social preview image."',
+      'thumbnail: "/assets/images/games/' + slug + '-1.webp"',
+      'game_icon: "/assets/images/icons/game-' + slug + '.png"',
       'description: "Write a concise game description for search and listings."',
+      'seo_description: "Write a 120-160 character search description."',
       'order: ' + order,
       'tester_cta: false',
       'page_id: "game-' + slug + '"',
@@ -182,14 +185,29 @@ function createGame(args) {
       'lang: ' + lang,
       'specs:',
       '  platform: "Wear OS (target)"',
-      '  engine: "Unity 6 (6000.6.5f1, URP)"',
+      '  engine: "Unity 6"',
       '  performance: "In development"',
-      '  rotary: "Rotary controls"',
+      '  rotary: "Crown or bezel, and touch"',
       '  status: "In development"',
+      'gallery_title: "Screenshots"',
+      'gallery_first: true',
+      'gallery_style: watch',
+      'media_note: "Say where the pictures were captured and from which version."',
       'screenshots:',
-      '  - type: image',
-      '    thumb: "/assets/images/default-social-card.webp"',
-      '    full: "/assets/images/default-social-card.webp"',
+      ...[1, 2, 3, 4].flatMap(n => [
+        '  - type: image',
+        '    thumb: "/assets/images/games/' + slug + '-' + n + '.webp"',
+        '    full: "/assets/images/games/' + slug + '-' + n + '.webp"',
+        '    size: 908',
+        '    title: "Screenshot title"',
+        '    caption: "One sentence: what the player does here."',
+        '    alt: "What is in the picture."'
+      ]),
+      'faq:',
+      ...['What is ' + title + '?', 'When can I play it?', 'Which watches is it made for?', 'Are there ads or tracking?'].flatMap(q => [
+        '  - question: ' + yamlString(q),
+        '    answer: "Write the answer."'
+      ]),
       'fmContentType: "Game"',
       '---'
     ].join('\n');

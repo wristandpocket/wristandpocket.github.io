@@ -1,14 +1,7 @@
 {% assign game = include.game %}
 <a href="{{ game.url | relative_url }}" class="game-item" data-goatcounter-click="game-card-{{ game.page_id }}">
     <div class="game-item__media">
-        <img
-            src="{{ game.thumbnail | relative_url }}"
-            alt="{{ game.title }}"
-            class="game-item__screenshot"
-            width="1024"
-            height="1024"
-            loading="{{ include.loading | default: 'lazy' }}"
-            decoding="async">
+        {% include watch-shot.html src=game.thumbnail alt=game.title loading=include.loading %}
     </div>
     <div class="game-item__body">
         <{{ include.heading | default: "h3" }}>
@@ -18,7 +11,7 @@
                 {% endif %}
                 {{ game.title }}
             </span>
-            <span class="game-item__badge {% if game.badge_style == 'tamagotchi' %}game-item__badge--tamagotchi{% endif %}">{{ game.badge }}</span>
+            <span class="game-item__badge">{{ game.badge }}</span>
         </{{ include.heading | default: "h3" }}>
         <p>{{ game.description }}</p>
     </div>
